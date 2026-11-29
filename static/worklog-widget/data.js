@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-11-28T10:22:58+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-11-29T11:05:57+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -107775,552 +107775,552 @@
         "weekend": false
       },
       {
-        "key": "2026-11-26",
-        "dayNum": 26,
-        "dow": 4,
-        "weekend": false,
-        "dateShort": "Thu, Nov 26",
         "dateLong": "Thursday, November 26",
-        "dayStart": "10:33",
+        "dateShort": "Thu, Nov 26",
         "dayEnd": "22:18",
+        "dayNum": 26,
+        "dayStart": "10:33",
+        "deep": 127,
+        "dow": 4,
         "events": [
           {
-            "start": "10:33",
+            "cat": "admin",
             "end": "10:38",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "10:33",
+            "title": "Outlook"
           },
           {
-            "start": "10:40",
+            "cat": "personal",
             "end": "10:41",
-            "cat": "personal",
+            "note": "ralphlauren.com.au",
             "src": "macos",
-            "title": "Ralph Lauren Women's Designer Sale | Black Friday & Cyber We",
-            "note": "ralphlauren.com.au"
+            "start": "10:40",
+            "title": "Ralph Lauren Women's Designer Sale | Black Friday & Cyber We"
           },
           {
-            "start": "10:41",
+            "cat": "admin",
             "end": "10:45",
-            "cat": "admin",
+            "note": "file:///Users/ada/Library/Containers/com",
             "src": "macos",
-            "title": "LA46636178_4079555484368619813.pdf",
-            "note": "file:///Users/ada/Library/Containers/com"
+            "start": "10:41",
+            "title": "LA46636178_4079555484368619813.pdf"
           },
           {
-            "start": "10:45",
+            "cat": "coding",
             "end": "10:46",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "10:45",
+            "title": "VSCode"
           },
           {
-            "start": "10:46",
+            "cat": "admin",
             "end": "10:51",
-            "cat": "admin",
+            "note": "accounts.google.com",
             "src": "macos",
-            "title": "Sign in to continue to Gemini Code Assist and Gemini CLI",
-            "note": "accounts.google.com"
+            "start": "10:46",
+            "title": "Sign in to continue to Gemini Code Assist and Gemini CLI"
           },
           {
-            "start": "10:52",
+            "cat": "personal",
             "end": "10:54",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "(1) YouTube",
-            "note": "youtube.com"
+            "start": "10:52",
+            "title": "(1) YouTube"
           },
           {
-            "start": "10:59",
+            "cat": "personal",
             "end": "11:02",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "We made it to the finalist at MIT AI Conference to pitch Wak",
-            "note": "youtube.com"
+            "start": "10:59",
+            "title": "We made it to the finalist at MIT AI Conference to pitch Wak"
           },
           {
-            "start": "11:04",
+            "cat": "coding",
             "end": "11:06",
-            "cat": "coding",
+            "note": "github.com",
             "src": "macos",
-            "title": "poteto/hiring-without-whiteboards: ⭐️ Companies that don't h",
-            "note": "github.com"
+            "start": "11:04",
+            "title": "poteto/hiring-without-whiteboards: ⭐️ Companies that don't h"
           },
           {
-            "start": "11:06",
+            "cat": "personal",
             "end": "11:07",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "(1) The Rise Of AI Coworkers - YouTube",
-            "note": "youtube.com"
+            "start": "11:06",
+            "title": "(1) The Rise Of AI Coworkers - YouTube"
           },
           {
-            "start": "11:07",
+            "cat": "coding",
             "end": "11:11",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "11:07",
+            "title": "VSCode"
           },
           {
-            "start": "11:13",
+            "cat": "coding",
             "end": "11:15",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "11:13",
+            "title": "VSCode"
           },
           {
-            "start": "11:18",
+            "cat": "coding",
             "end": "11:26",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "11:18",
+            "title": "VSCode"
           },
           {
-            "start": "11:27",
+            "cat": "coding",
             "end": "11:28",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "11:27",
+            "title": "VSCode"
           },
           {
-            "start": "11:28",
+            "cat": "coding",
             "end": "11:34",
-            "cat": "coding",
+            "note": "github.com",
             "src": "macos",
-            "title": "thinking-machines-lab/tinker-cookbook: Post-training with Ti",
-            "note": "github.com"
+            "start": "11:28",
+            "title": "thinking-machines-lab/tinker-cookbook: Post-training with Ti"
           },
           {
-            "start": "11:37",
+            "cat": "coding",
             "end": "11:42",
-            "cat": "coding",
+            "note": "github.com",
             "src": "macos",
-            "title": "thinking-machines-lab/tinker-cookbook: Post-training with Ti",
-            "note": "github.com"
+            "start": "11:37",
+            "title": "thinking-machines-lab/tinker-cookbook: Post-training with Ti"
           },
           {
-            "start": "11:42",
+            "cat": "admin",
             "end": "11:47",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-            "note": "sport.mq.edu.au"
+            "start": "11:42",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
           },
           {
-            "start": "11:49",
+            "cat": "personal",
             "end": "11:50",
-            "cat": "personal",
+            "note": "amazon.com.au",
             "src": "macos",
-            "title": "Your Amazon Prime Membership",
-            "note": "amazon.com.au"
+            "start": "11:49",
+            "title": "Your Amazon Prime Membership"
           },
           {
-            "start": "13:08",
+            "cat": "personal",
             "end": "13:09",
-            "cat": "personal",
+            "note": "charlottetilbury.com",
             "src": "macos",
-            "title": "Airbrush Flawless Finish - 1 Fair - Makeup Finishing Powder ",
-            "note": "charlottetilbury.com"
+            "start": "13:08",
+            "title": "Airbrush Flawless Finish - 1 Fair - Makeup Finishing Powder "
           },
           {
-            "start": "13:09",
+            "cat": "research",
             "end": "13:24",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Attention Residuals",
-            "note": "arxiv.org"
+            "start": "13:09",
+            "title": "Attention Residuals"
           },
           {
-            "start": "13:24",
+            "cat": "research",
             "end": "13:25",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Attention Residuals",
-            "note": "arxiv.org"
+            "start": "13:24",
+            "title": "Attention Residuals"
           },
           {
-            "start": "13:25",
+            "cat": "admin",
             "end": "13:27",
-            "cat": "admin",
+            "note": "translate.google.com",
             "src": "macos",
-            "title": "Google Translate",
-            "note": "translate.google.com"
+            "start": "13:25",
+            "title": "Google Translate"
           },
           {
-            "start": "13:28",
+            "cat": "personal",
             "end": "13:32",
-            "cat": "personal",
+            "note": "lululemon.com.au",
             "src": "macos",
-            "title": "technical apparel + athletic shoes | lululemon AU",
-            "note": "lululemon.com.au"
+            "start": "13:28",
+            "title": "technical apparel + athletic shoes | lululemon AU"
           },
           {
-            "start": "13:33",
+            "cat": "personal",
             "end": "13:35",
-            "cat": "personal",
+            "note": "charlottetilbury.com",
             "src": "macos",
-            "title": "Face Makeup: Foundation, Concealer, Powder & Primer | Charlo",
-            "note": "charlottetilbury.com"
+            "start": "13:33",
+            "title": "Face Makeup: Foundation, Concealer, Powder & Primer | Charlo"
           },
           {
-            "start": "13:37",
+            "cat": "personal",
             "end": "13:38",
-            "cat": "personal",
+            "note": "charlottetilbury.com",
             "src": "macos",
-            "title": "Beauty Best Sellers - Best-selling Makeup & Skincare | Charl",
-            "note": "charlottetilbury.com"
+            "start": "13:37",
+            "title": "Beauty Best Sellers - Best-selling Makeup & Skincare | Charl"
           },
           {
-            "start": "13:39",
+            "cat": "admin",
             "end": "13:42",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Daily papers of 25 Nov 2026 - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "13:39",
+            "title": "Daily papers of 25 Nov 2026 - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "13:42",
+            "cat": "research",
             "end": "13:47",
-            "cat": "research",
+            "note": "thinkingmachines.ai",
             "src": "macos",
-            "title": "Introducing Inkling 2 Mini - Thinking Machines Lab",
-            "note": "thinkingmachines.ai"
+            "start": "13:42",
+            "title": "Introducing Inkling 2 Mini - Thinking Machines Lab"
           },
           {
-            "start": "13:49",
+            "cat": "personal",
             "end": "13:51",
-            "cat": "personal",
+            "note": "ikea.com",
             "src": "macos",
-            "title": "VESTMARKA sprung mattress, firm/light blue, Queen - IKEA",
-            "note": "ikea.com"
+            "start": "13:49",
+            "title": "VESTMARKA sprung mattress, firm/light blue, Queen - IKEA"
           },
           {
-            "start": "13:52",
+            "cat": "personal",
             "end": "13:55",
-            "cat": "personal",
+            "note": "ikea.com",
             "src": "macos",
-            "title": "Search for \"matress\" - IKEA",
-            "note": "ikea.com"
+            "start": "13:52",
+            "title": "Search for \"matress\" - IKEA"
           },
           {
-            "start": "13:55",
+            "cat": "research",
             "end": "14:18",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Chain of Thought Monitorability: A New and Fragile Opportuni",
-            "note": "arxiv.org"
+            "start": "13:55",
+            "title": "Chain of Thought Monitorability: A New and Fragile Opportuni"
           },
           {
-            "start": "14:18",
+            "cat": "personal",
             "end": "14:22",
-            "cat": "personal",
+            "note": "ikea.com",
             "src": "macos",
-            "title": "Affordable Furniture and Home Inspiration - IKEA Australia",
-            "note": "ikea.com"
+            "start": "14:18",
+            "title": "Affordable Furniture and Home Inspiration - IKEA Australia"
           },
           {
-            "start": "14:23",
+            "cat": "admin",
             "end": "14:25",
-            "cat": "admin",
+            "note": "google.com",
             "src": "macos",
-            "title": "112 Talavera Rd - Google Maps",
-            "note": "google.com"
+            "start": "14:23",
+            "title": "112 Talavera Rd - Google Maps"
           },
           {
-            "start": "14:27",
+            "cat": "personal",
             "end": "14:28",
-            "cat": "personal",
+            "note": "ikea.com",
             "src": "macos",
-            "title": "Comparison - IKEA",
-            "note": "ikea.com"
+            "start": "14:27",
+            "title": "Comparison - IKEA"
           },
           {
-            "start": "14:34",
+            "cat": "research",
             "end": "14:41",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Think Fast: Estimating No-CoT Task-Completion Time Horizons ",
-            "note": "arxiv.org"
+            "start": "14:34",
+            "title": "Think Fast: Estimating No-CoT Task-Completion Time Horizons "
           },
           {
-            "start": "14:41",
+            "cat": "admin",
             "end": "14:42",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "14:41",
+            "title": "Outlook"
           },
           {
-            "start": "14:42",
-            "end": "14:45",
             "cat": "research",
+            "end": "14:45",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Think Fast: Estimating No-CoT Task-Completion Time Horizons ",
-            "note": "arxiv.org"
+            "start": "14:42",
+            "title": "Think Fast: Estimating No-CoT Task-Completion Time Horizons "
           },
           {
-            "start": "14:46",
+            "cat": "admin",
             "end": "14:51",
-            "cat": "admin",
+            "note": "discord.com",
             "src": "macos",
-            "title": "(53) Discord | #frontier-physics | BenchFlow",
-            "note": "discord.com"
+            "start": "14:46",
+            "title": "(53) Discord | #frontier-physics | BenchFlow"
           },
           {
-            "start": "14:55",
+            "cat": "admin",
             "end": "15:03",
-            "cat": "admin",
+            "note": "discord.com",
             "src": "macos",
-            "title": "(53) Discord | #frontier-physics | BenchFlow",
-            "note": "discord.com"
+            "start": "14:55",
+            "title": "(53) Discord | #frontier-physics | BenchFlow"
           },
           {
-            "start": "15:06",
+            "cat": "admin",
             "end": "15:09",
-            "cat": "admin",
+            "note": "discord.com",
             "src": "macos",
-            "title": "(53) Discord | #frontier-physics | BenchFlow",
-            "note": "discord.com"
+            "start": "15:06",
+            "title": "(53) Discord | #frontier-physics | BenchFlow"
           },
           {
-            "start": "15:11",
+            "cat": "writing",
             "end": "15:12",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Reading - Google Slides",
-            "note": "docs.google.com"
+            "start": "15:11",
+            "title": "Reading - Google Slides"
           },
           {
-            "start": "15:12",
+            "cat": "writing",
             "end": "15:18",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Reading - Google Slides",
-            "note": "docs.google.com"
+            "start": "15:12",
+            "title": "Reading - Google Slides"
           },
           {
-            "start": "15:18",
+            "cat": "writing",
             "end": "15:32",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Reading - Google Slides",
-            "note": "docs.google.com"
+            "start": "15:18",
+            "title": "Reading - Google Slides"
           },
           {
-            "start": "15:33",
+            "cat": "admin",
             "end": "15:41",
-            "cat": "admin",
+            "note": "translate.google.com",
             "src": "macos",
-            "title": "Google Translate",
-            "note": "translate.google.com"
+            "start": "15:33",
+            "title": "Google Translate"
           },
           {
-            "start": "15:41",
+            "cat": "writing",
             "end": "15:49",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Reading - Google Slides",
-            "note": "docs.google.com"
+            "start": "15:41",
+            "title": "Reading - Google Slides"
           },
           {
-            "start": "15:50",
+            "cat": "admin",
             "end": "15:58",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,486) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "15:50",
+            "title": "Inbox (3,486) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "16:02",
+            "cat": "admin",
             "end": "16:18",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,486) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "16:02",
+            "title": "Inbox (3,486) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "16:18",
+            "cat": "admin",
             "end": "16:22",
-            "cat": "admin",
+            "note": "translate.google.com",
             "src": "macos",
-            "title": "Google Translate",
-            "note": "translate.google.com"
+            "start": "16:18",
+            "title": "Google Translate"
           },
           {
-            "start": "16:22",
+            "cat": "personal",
             "end": "16:33",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "(1) Graham Neubig - YouTube",
-            "note": "youtube.com"
+            "start": "16:22",
+            "title": "(1) Graham Neubig - YouTube"
           },
           {
-            "start": "16:34",
-            "end": "16:43",
             "cat": "writing",
+            "end": "16:43",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Reading - Google Slides",
-            "note": "docs.google.com"
+            "start": "16:34",
+            "title": "Reading - Google Slides"
           },
           {
-            "start": "21:11",
+            "cat": "personal",
             "end": "21:13",
-            "cat": "personal",
+            "note": "primevideo.com",
             "src": "macos",
-            "title": "Prime Video: Watch Top TV",
-            "note": "primevideo.com"
+            "start": "21:11",
+            "title": "Prime Video: Watch Top TV"
           },
           {
-            "start": "21:13",
-            "end": "21:18",
             "cat": "admin",
+            "end": "21:18",
+            "note": "mywastecollections.com.au",
             "src": "macos",
-            "title": "Booking Portal",
-            "note": "mywastecollections.com.au"
+            "start": "21:13",
+            "title": "Booking Portal"
           },
           {
-            "start": "21:23",
+            "cat": "coding",
             "end": "21:24",
-            "cat": "coding",
+            "note": "apkmirror.com",
             "src": "macos",
-            "title": "Amazon Prime Video 3.0.477 APK Download by Amazon Mobile LLC",
-            "note": "apkmirror.com"
+            "start": "21:23",
+            "title": "Amazon Prime Video 3.0.477 APK Download by Amazon Mobile LLC"
           },
           {
-            "start": "21:26",
+            "cat": "coding",
             "end": "21:27",
-            "cat": "coding",
+            "note": "apkmirror.com",
             "src": "macos",
-            "title": "Download Prime Video APKs for Android - APKMirror",
-            "note": "apkmirror.com"
+            "start": "21:26",
+            "title": "Download Prime Video APKs for Android - APKMirror"
           },
           {
-            "start": "21:49",
+            "cat": "coding",
             "end": "21:50",
-            "cat": "coding",
+            "note": "apkmirror.com",
             "src": "macos",
-            "title": "Prime Video (Android TV) (arm64-v8a + arm-v7a) (320dpi) APKs",
-            "note": "apkmirror.com"
+            "start": "21:49",
+            "title": "Prime Video (Android TV) (arm64-v8a + arm-v7a) (320dpi) APKs"
           },
           {
-            "start": "21:51",
+            "cat": "coding",
             "end": "21:53",
-            "cat": "coding",
+            "note": "apkpure.com",
             "src": "macos",
-            "title": "Prime Video APK for Android Download",
-            "note": "apkpure.com"
+            "start": "21:51",
+            "title": "Prime Video APK for Android Download"
           },
           {
-            "start": "21:59",
+            "cat": "coding",
             "end": "22:00",
-            "cat": "coding",
+            "note": "apkmirror.com",
             "src": "macos",
-            "title": "You searched for hbo max - APKMirror",
-            "note": "apkmirror.com"
+            "start": "21:59",
+            "title": "You searched for hbo max - APKMirror"
           },
           {
-            "start": "22:00",
+            "cat": "personal",
             "end": "22:06",
-            "cat": "personal",
+            "note": "primevideo.com",
             "src": "macos",
-            "title": "Prime Video: Shelter",
-            "note": "primevideo.com"
+            "start": "22:00",
+            "title": "Prime Video: Shelter"
           },
           {
-            "start": "22:06",
+            "cat": "personal",
             "end": "22:10",
-            "cat": "personal",
+            "note": "primevideo.com",
             "src": "macos",
-            "title": "Prime Video: Fleabag",
-            "note": "primevideo.com"
+            "start": "22:06",
+            "title": "Prime Video: Fleabag"
           },
           {
-            "start": "22:10",
+            "cat": "personal",
             "end": "22:12",
-            "cat": "personal",
+            "note": "primevideo.com",
             "src": "macos",
-            "title": "Prime Video: 2 Broke Girls: The Complete First Season",
-            "note": "primevideo.com"
+            "start": "22:10",
+            "title": "Prime Video: 2 Broke Girls: The Complete First Season"
           },
           {
-            "start": "22:12",
-            "end": "22:18",
             "cat": "personal",
+            "end": "22:18",
+            "note": "primevideo.com",
             "src": "macos",
-            "title": "Prime Video: Watch, rent, or buy TV shows online",
-            "note": "primevideo.com"
+            "start": "22:12",
+            "title": "Prime Video: Watch, rent, or buy TV shows online"
           }
         ],
+        "key": "2026-11-26",
         "logged": 268,
-        "real": 127,
-        "deep": 127,
         "ratio": 0.4740029161318555,
+        "real": 127,
         "stats": {
           "contextSwitches": 34,
-          "tabsOpened": 0,
+          "justOneMoreThing": 3,
           "longestFocus": "25m",
-          "justOneMoreThing": 3
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
-        "key": "2026-11-27",
-        "dayNum": 27,
-        "dow": 5,
-        "weekend": false,
-        "dateShort": "Fri, Nov 27",
         "dateLong": "Friday, November 27",
-        "dayStart": "19:39",
+        "dateShort": "Fri, Nov 27",
         "dayEnd": "20:05",
+        "dayNum": 27,
+        "dayStart": "19:39",
+        "deep": 0,
+        "dow": 5,
         "events": [
           {
-            "start": "19:39",
+            "cat": "personal",
             "end": "19:44",
-            "cat": "personal",
+            "note": "primevideo.com",
             "src": "macos",
-            "title": "Prime Video: Watch Top-rated TV series on IMDb",
-            "note": "primevideo.com"
+            "start": "19:39",
+            "title": "Prime Video: Watch Top-rated TV series on IMDb"
           },
           {
-            "start": "19:44",
+            "cat": "personal",
             "end": "19:48",
-            "cat": "personal",
+            "note": "primevideo.com",
             "src": "macos",
-            "title": "Prime Video: Browse",
-            "note": "primevideo.com"
+            "start": "19:44",
+            "title": "Prime Video: Browse"
           },
           {
-            "start": "19:54",
+            "cat": "personal",
             "end": "19:55",
-            "cat": "personal",
+            "note": "hbomax.com",
             "src": "macos",
-            "title": "⁨Mom⁩ • HBO Max",
-            "note": "hbomax.com"
+            "start": "19:54",
+            "title": "⁨Mom⁩ • HBO Max"
           },
           {
-            "start": "19:55",
-            "end": "20:05",
             "cat": "personal",
+            "end": "20:05",
+            "note": "hbomax.com",
             "src": "macos",
-            "title": "⁨Leather Cribs and a Medieval Rack⁩ • HBO Max",
-            "note": "hbomax.com"
+            "start": "19:55",
+            "title": "⁨Leather Cribs and a Medieval Rack⁩ • HBO Max"
           }
         ],
+        "key": "2026-11-27",
         "logged": 20,
-        "real": 0,
-        "deep": 0,
         "ratio": 0.0,
+        "real": 0,
         "stats": {
           "contextSwitches": 0,
-          "tabsOpened": 0,
+          "justOneMoreThing": 0,
           "longestFocus": "0m",
-          "justOneMoreThing": 0
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
         "key": "2026-11-28",
@@ -108329,17 +108329,370 @@
         "weekend": true,
         "dateShort": "Sat, Nov 28",
         "dateLong": "Saturday, November 28",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "11:06",
+        "dayEnd": "15:01",
+        "events": [
+          {
+            "start": "11:06",
+            "end": "11:11",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Feed | LinkedIn",
+            "note": "linkedin.com"
+          },
+          {
+            "start": "11:12",
+            "end": "11:13",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Outlook",
+            "note": "com.microsoft.Outlook"
+          },
+          {
+            "start": "11:13",
+            "end": "11:14",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "11:16",
+            "end": "11:23",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "11:26",
+            "end": "11:29",
+            "cat": "research",
+            "src": "macos",
+            "title": "Harness Engineering: Anatomy, Architecture, and Evolution of",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "11:29",
+            "end": "11:44",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "11:45",
+            "end": "11:50",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "11:50",
+            "end": "11:58",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "11:58",
+            "end": "12:00",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "12:00",
+            "end": "12:01",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "12:02",
+            "end": "12:03",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "12:03",
+            "end": "12:07",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "12:07",
+            "end": "12:10",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "12:11",
+            "end": "12:12",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "12:13",
+            "end": "12:32",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "12:32",
+            "end": "12:34",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "12:34",
+            "end": "12:39",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "12:39",
+            "end": "12:42",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "12:42",
+            "end": "12:45",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "12:48",
+            "end": "12:49",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Your projects - Overleaf, Online LaTeX Editor",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "12:51",
+            "end": "12:53",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Your projects - Overleaf, Online LaTeX Editor",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "12:53",
+            "end": "13:03",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "13:10",
+            "end": "13:18",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "13:18",
+            "end": "13:19",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "13:20",
+            "end": "13:21",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "13:21",
+            "end": "13:22",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "13:24",
+            "end": "13:26",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "13:26",
+            "end": "13:28",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "13:28",
+            "end": "13:31",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "13:31",
+            "end": "13:33",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "13:34",
+            "end": "13:36",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "13:37",
+            "end": "13:42",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "13:42",
+            "end": "13:44",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "14:22",
+            "end": "14:24",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "14:24",
+            "end": "14:27",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "14:27",
+            "end": "14:33",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "14:33",
+            "end": "14:34",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "14:34",
+            "end": "14:36",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "14:36",
+            "end": "14:37",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "14:37",
+            "end": "14:40",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "14:41",
+            "end": "14:43",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "14:44",
+            "end": "14:58",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "14:58",
+            "end": "15:00",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "15:00",
+            "end": "15:01",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          }
+        ],
+        "logged": 169,
+        "real": 163,
+        "deep": 163,
+        "ratio": 0.9635723704268387,
         "stats": {
-          "contextSwitches": 0,
+          "contextSwitches": 27,
           "tabsOpened": 0,
-          "longestFocus": "0m",
+          "longestFocus": "2h 43m",
           "justOneMoreThing": 0
         }
       },
@@ -116354,552 +116707,552 @@
       "weekend": false
     },
     {
-      "key": "2026-11-26",
-      "dayNum": 26,
-      "dow": 4,
-      "weekend": false,
-      "dateShort": "Thu, Nov 26",
       "dateLong": "Thursday, November 26",
-      "dayStart": "10:33",
+      "dateShort": "Thu, Nov 26",
       "dayEnd": "22:18",
+      "dayNum": 26,
+      "dayStart": "10:33",
+      "deep": 127,
+      "dow": 4,
       "events": [
         {
-          "start": "10:33",
+          "cat": "admin",
           "end": "10:38",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "10:33",
+          "title": "Outlook"
         },
         {
-          "start": "10:40",
+          "cat": "personal",
           "end": "10:41",
-          "cat": "personal",
+          "note": "ralphlauren.com.au",
           "src": "macos",
-          "title": "Ralph Lauren Women's Designer Sale | Black Friday & Cyber We",
-          "note": "ralphlauren.com.au"
+          "start": "10:40",
+          "title": "Ralph Lauren Women's Designer Sale | Black Friday & Cyber We"
         },
         {
-          "start": "10:41",
+          "cat": "admin",
           "end": "10:45",
-          "cat": "admin",
+          "note": "file:///Users/ada/Library/Containers/com",
           "src": "macos",
-          "title": "LA46636178_4079555484368619813.pdf",
-          "note": "file:///Users/ada/Library/Containers/com"
+          "start": "10:41",
+          "title": "LA46636178_4079555484368619813.pdf"
         },
         {
-          "start": "10:45",
+          "cat": "coding",
           "end": "10:46",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "10:45",
+          "title": "VSCode"
         },
         {
-          "start": "10:46",
+          "cat": "admin",
           "end": "10:51",
-          "cat": "admin",
+          "note": "accounts.google.com",
           "src": "macos",
-          "title": "Sign in to continue to Gemini Code Assist and Gemini CLI",
-          "note": "accounts.google.com"
+          "start": "10:46",
+          "title": "Sign in to continue to Gemini Code Assist and Gemini CLI"
         },
         {
-          "start": "10:52",
+          "cat": "personal",
           "end": "10:54",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "(1) YouTube",
-          "note": "youtube.com"
+          "start": "10:52",
+          "title": "(1) YouTube"
         },
         {
-          "start": "10:59",
+          "cat": "personal",
           "end": "11:02",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "We made it to the finalist at MIT AI Conference to pitch Wak",
-          "note": "youtube.com"
+          "start": "10:59",
+          "title": "We made it to the finalist at MIT AI Conference to pitch Wak"
         },
         {
-          "start": "11:04",
+          "cat": "coding",
           "end": "11:06",
-          "cat": "coding",
+          "note": "github.com",
           "src": "macos",
-          "title": "poteto/hiring-without-whiteboards: ⭐️ Companies that don't h",
-          "note": "github.com"
+          "start": "11:04",
+          "title": "poteto/hiring-without-whiteboards: ⭐️ Companies that don't h"
         },
         {
-          "start": "11:06",
+          "cat": "personal",
           "end": "11:07",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "(1) The Rise Of AI Coworkers - YouTube",
-          "note": "youtube.com"
+          "start": "11:06",
+          "title": "(1) The Rise Of AI Coworkers - YouTube"
         },
         {
-          "start": "11:07",
+          "cat": "coding",
           "end": "11:11",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "11:07",
+          "title": "VSCode"
         },
         {
-          "start": "11:13",
+          "cat": "coding",
           "end": "11:15",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "11:13",
+          "title": "VSCode"
         },
         {
-          "start": "11:18",
+          "cat": "coding",
           "end": "11:26",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "11:18",
+          "title": "VSCode"
         },
         {
-          "start": "11:27",
+          "cat": "coding",
           "end": "11:28",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "11:27",
+          "title": "VSCode"
         },
         {
-          "start": "11:28",
+          "cat": "coding",
           "end": "11:34",
-          "cat": "coding",
+          "note": "github.com",
           "src": "macos",
-          "title": "thinking-machines-lab/tinker-cookbook: Post-training with Ti",
-          "note": "github.com"
+          "start": "11:28",
+          "title": "thinking-machines-lab/tinker-cookbook: Post-training with Ti"
         },
         {
-          "start": "11:37",
+          "cat": "coding",
           "end": "11:42",
-          "cat": "coding",
+          "note": "github.com",
           "src": "macos",
-          "title": "thinking-machines-lab/tinker-cookbook: Post-training with Ti",
-          "note": "github.com"
+          "start": "11:37",
+          "title": "thinking-machines-lab/tinker-cookbook: Post-training with Ti"
         },
         {
-          "start": "11:42",
+          "cat": "admin",
           "end": "11:47",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-          "note": "sport.mq.edu.au"
+          "start": "11:42",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
         },
         {
-          "start": "11:49",
+          "cat": "personal",
           "end": "11:50",
-          "cat": "personal",
+          "note": "amazon.com.au",
           "src": "macos",
-          "title": "Your Amazon Prime Membership",
-          "note": "amazon.com.au"
+          "start": "11:49",
+          "title": "Your Amazon Prime Membership"
         },
         {
-          "start": "13:08",
+          "cat": "personal",
           "end": "13:09",
-          "cat": "personal",
+          "note": "charlottetilbury.com",
           "src": "macos",
-          "title": "Airbrush Flawless Finish - 1 Fair - Makeup Finishing Powder ",
-          "note": "charlottetilbury.com"
+          "start": "13:08",
+          "title": "Airbrush Flawless Finish - 1 Fair - Makeup Finishing Powder "
         },
         {
-          "start": "13:09",
+          "cat": "research",
           "end": "13:24",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Attention Residuals",
-          "note": "arxiv.org"
+          "start": "13:09",
+          "title": "Attention Residuals"
         },
         {
-          "start": "13:24",
+          "cat": "research",
           "end": "13:25",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Attention Residuals",
-          "note": "arxiv.org"
+          "start": "13:24",
+          "title": "Attention Residuals"
         },
         {
-          "start": "13:25",
+          "cat": "admin",
           "end": "13:27",
-          "cat": "admin",
+          "note": "translate.google.com",
           "src": "macos",
-          "title": "Google Translate",
-          "note": "translate.google.com"
+          "start": "13:25",
+          "title": "Google Translate"
         },
         {
-          "start": "13:28",
+          "cat": "personal",
           "end": "13:32",
-          "cat": "personal",
+          "note": "lululemon.com.au",
           "src": "macos",
-          "title": "technical apparel + athletic shoes | lululemon AU",
-          "note": "lululemon.com.au"
+          "start": "13:28",
+          "title": "technical apparel + athletic shoes | lululemon AU"
         },
         {
-          "start": "13:33",
+          "cat": "personal",
           "end": "13:35",
-          "cat": "personal",
+          "note": "charlottetilbury.com",
           "src": "macos",
-          "title": "Face Makeup: Foundation, Concealer, Powder & Primer | Charlo",
-          "note": "charlottetilbury.com"
+          "start": "13:33",
+          "title": "Face Makeup: Foundation, Concealer, Powder & Primer | Charlo"
         },
         {
-          "start": "13:37",
+          "cat": "personal",
           "end": "13:38",
-          "cat": "personal",
+          "note": "charlottetilbury.com",
           "src": "macos",
-          "title": "Beauty Best Sellers - Best-selling Makeup & Skincare | Charl",
-          "note": "charlottetilbury.com"
+          "start": "13:37",
+          "title": "Beauty Best Sellers - Best-selling Makeup & Skincare | Charl"
         },
         {
-          "start": "13:39",
+          "cat": "admin",
           "end": "13:42",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Daily papers of 25 Nov 2026 - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "13:39",
+          "title": "Daily papers of 25 Nov 2026 - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "13:42",
+          "cat": "research",
           "end": "13:47",
-          "cat": "research",
+          "note": "thinkingmachines.ai",
           "src": "macos",
-          "title": "Introducing Inkling 2 Mini - Thinking Machines Lab",
-          "note": "thinkingmachines.ai"
+          "start": "13:42",
+          "title": "Introducing Inkling 2 Mini - Thinking Machines Lab"
         },
         {
-          "start": "13:49",
+          "cat": "personal",
           "end": "13:51",
-          "cat": "personal",
+          "note": "ikea.com",
           "src": "macos",
-          "title": "VESTMARKA sprung mattress, firm/light blue, Queen - IKEA",
-          "note": "ikea.com"
+          "start": "13:49",
+          "title": "VESTMARKA sprung mattress, firm/light blue, Queen - IKEA"
         },
         {
-          "start": "13:52",
+          "cat": "personal",
           "end": "13:55",
-          "cat": "personal",
+          "note": "ikea.com",
           "src": "macos",
-          "title": "Search for \"matress\" - IKEA",
-          "note": "ikea.com"
+          "start": "13:52",
+          "title": "Search for \"matress\" - IKEA"
         },
         {
-          "start": "13:55",
+          "cat": "research",
           "end": "14:18",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Chain of Thought Monitorability: A New and Fragile Opportuni",
-          "note": "arxiv.org"
+          "start": "13:55",
+          "title": "Chain of Thought Monitorability: A New and Fragile Opportuni"
         },
         {
-          "start": "14:18",
+          "cat": "personal",
           "end": "14:22",
-          "cat": "personal",
+          "note": "ikea.com",
           "src": "macos",
-          "title": "Affordable Furniture and Home Inspiration - IKEA Australia",
-          "note": "ikea.com"
+          "start": "14:18",
+          "title": "Affordable Furniture and Home Inspiration - IKEA Australia"
         },
         {
-          "start": "14:23",
+          "cat": "admin",
           "end": "14:25",
-          "cat": "admin",
+          "note": "google.com",
           "src": "macos",
-          "title": "112 Talavera Rd - Google Maps",
-          "note": "google.com"
+          "start": "14:23",
+          "title": "112 Talavera Rd - Google Maps"
         },
         {
-          "start": "14:27",
+          "cat": "personal",
           "end": "14:28",
-          "cat": "personal",
+          "note": "ikea.com",
           "src": "macos",
-          "title": "Comparison - IKEA",
-          "note": "ikea.com"
+          "start": "14:27",
+          "title": "Comparison - IKEA"
         },
         {
-          "start": "14:34",
+          "cat": "research",
           "end": "14:41",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Think Fast: Estimating No-CoT Task-Completion Time Horizons ",
-          "note": "arxiv.org"
+          "start": "14:34",
+          "title": "Think Fast: Estimating No-CoT Task-Completion Time Horizons "
         },
         {
-          "start": "14:41",
+          "cat": "admin",
           "end": "14:42",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "14:41",
+          "title": "Outlook"
         },
         {
-          "start": "14:42",
-          "end": "14:45",
           "cat": "research",
+          "end": "14:45",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Think Fast: Estimating No-CoT Task-Completion Time Horizons ",
-          "note": "arxiv.org"
+          "start": "14:42",
+          "title": "Think Fast: Estimating No-CoT Task-Completion Time Horizons "
         },
         {
-          "start": "14:46",
+          "cat": "admin",
           "end": "14:51",
-          "cat": "admin",
+          "note": "discord.com",
           "src": "macos",
-          "title": "(53) Discord | #frontier-physics | BenchFlow",
-          "note": "discord.com"
+          "start": "14:46",
+          "title": "(53) Discord | #frontier-physics | BenchFlow"
         },
         {
-          "start": "14:55",
+          "cat": "admin",
           "end": "15:03",
-          "cat": "admin",
+          "note": "discord.com",
           "src": "macos",
-          "title": "(53) Discord | #frontier-physics | BenchFlow",
-          "note": "discord.com"
+          "start": "14:55",
+          "title": "(53) Discord | #frontier-physics | BenchFlow"
         },
         {
-          "start": "15:06",
+          "cat": "admin",
           "end": "15:09",
-          "cat": "admin",
+          "note": "discord.com",
           "src": "macos",
-          "title": "(53) Discord | #frontier-physics | BenchFlow",
-          "note": "discord.com"
+          "start": "15:06",
+          "title": "(53) Discord | #frontier-physics | BenchFlow"
         },
         {
-          "start": "15:11",
+          "cat": "writing",
           "end": "15:12",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Reading - Google Slides",
-          "note": "docs.google.com"
+          "start": "15:11",
+          "title": "Reading - Google Slides"
         },
         {
-          "start": "15:12",
+          "cat": "writing",
           "end": "15:18",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Reading - Google Slides",
-          "note": "docs.google.com"
+          "start": "15:12",
+          "title": "Reading - Google Slides"
         },
         {
-          "start": "15:18",
+          "cat": "writing",
           "end": "15:32",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Reading - Google Slides",
-          "note": "docs.google.com"
+          "start": "15:18",
+          "title": "Reading - Google Slides"
         },
         {
-          "start": "15:33",
+          "cat": "admin",
           "end": "15:41",
-          "cat": "admin",
+          "note": "translate.google.com",
           "src": "macos",
-          "title": "Google Translate",
-          "note": "translate.google.com"
+          "start": "15:33",
+          "title": "Google Translate"
         },
         {
-          "start": "15:41",
+          "cat": "writing",
           "end": "15:49",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Reading - Google Slides",
-          "note": "docs.google.com"
+          "start": "15:41",
+          "title": "Reading - Google Slides"
         },
         {
-          "start": "15:50",
+          "cat": "admin",
           "end": "15:58",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,486) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "15:50",
+          "title": "Inbox (3,486) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "16:02",
+          "cat": "admin",
           "end": "16:18",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,486) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "16:02",
+          "title": "Inbox (3,486) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "16:18",
+          "cat": "admin",
           "end": "16:22",
-          "cat": "admin",
+          "note": "translate.google.com",
           "src": "macos",
-          "title": "Google Translate",
-          "note": "translate.google.com"
+          "start": "16:18",
+          "title": "Google Translate"
         },
         {
-          "start": "16:22",
+          "cat": "personal",
           "end": "16:33",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "(1) Graham Neubig - YouTube",
-          "note": "youtube.com"
+          "start": "16:22",
+          "title": "(1) Graham Neubig - YouTube"
         },
         {
-          "start": "16:34",
-          "end": "16:43",
           "cat": "writing",
+          "end": "16:43",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Reading - Google Slides",
-          "note": "docs.google.com"
+          "start": "16:34",
+          "title": "Reading - Google Slides"
         },
         {
-          "start": "21:11",
+          "cat": "personal",
           "end": "21:13",
-          "cat": "personal",
+          "note": "primevideo.com",
           "src": "macos",
-          "title": "Prime Video: Watch Top TV",
-          "note": "primevideo.com"
+          "start": "21:11",
+          "title": "Prime Video: Watch Top TV"
         },
         {
-          "start": "21:13",
-          "end": "21:18",
           "cat": "admin",
+          "end": "21:18",
+          "note": "mywastecollections.com.au",
           "src": "macos",
-          "title": "Booking Portal",
-          "note": "mywastecollections.com.au"
+          "start": "21:13",
+          "title": "Booking Portal"
         },
         {
-          "start": "21:23",
+          "cat": "coding",
           "end": "21:24",
-          "cat": "coding",
+          "note": "apkmirror.com",
           "src": "macos",
-          "title": "Amazon Prime Video 3.0.477 APK Download by Amazon Mobile LLC",
-          "note": "apkmirror.com"
+          "start": "21:23",
+          "title": "Amazon Prime Video 3.0.477 APK Download by Amazon Mobile LLC"
         },
         {
-          "start": "21:26",
+          "cat": "coding",
           "end": "21:27",
-          "cat": "coding",
+          "note": "apkmirror.com",
           "src": "macos",
-          "title": "Download Prime Video APKs for Android - APKMirror",
-          "note": "apkmirror.com"
+          "start": "21:26",
+          "title": "Download Prime Video APKs for Android - APKMirror"
         },
         {
-          "start": "21:49",
+          "cat": "coding",
           "end": "21:50",
-          "cat": "coding",
+          "note": "apkmirror.com",
           "src": "macos",
-          "title": "Prime Video (Android TV) (arm64-v8a + arm-v7a) (320dpi) APKs",
-          "note": "apkmirror.com"
+          "start": "21:49",
+          "title": "Prime Video (Android TV) (arm64-v8a + arm-v7a) (320dpi) APKs"
         },
         {
-          "start": "21:51",
+          "cat": "coding",
           "end": "21:53",
-          "cat": "coding",
+          "note": "apkpure.com",
           "src": "macos",
-          "title": "Prime Video APK for Android Download",
-          "note": "apkpure.com"
+          "start": "21:51",
+          "title": "Prime Video APK for Android Download"
         },
         {
-          "start": "21:59",
+          "cat": "coding",
           "end": "22:00",
-          "cat": "coding",
+          "note": "apkmirror.com",
           "src": "macos",
-          "title": "You searched for hbo max - APKMirror",
-          "note": "apkmirror.com"
+          "start": "21:59",
+          "title": "You searched for hbo max - APKMirror"
         },
         {
-          "start": "22:00",
+          "cat": "personal",
           "end": "22:06",
-          "cat": "personal",
+          "note": "primevideo.com",
           "src": "macos",
-          "title": "Prime Video: Shelter",
-          "note": "primevideo.com"
+          "start": "22:00",
+          "title": "Prime Video: Shelter"
         },
         {
-          "start": "22:06",
+          "cat": "personal",
           "end": "22:10",
-          "cat": "personal",
+          "note": "primevideo.com",
           "src": "macos",
-          "title": "Prime Video: Fleabag",
-          "note": "primevideo.com"
+          "start": "22:06",
+          "title": "Prime Video: Fleabag"
         },
         {
-          "start": "22:10",
+          "cat": "personal",
           "end": "22:12",
-          "cat": "personal",
+          "note": "primevideo.com",
           "src": "macos",
-          "title": "Prime Video: 2 Broke Girls: The Complete First Season",
-          "note": "primevideo.com"
+          "start": "22:10",
+          "title": "Prime Video: 2 Broke Girls: The Complete First Season"
         },
         {
-          "start": "22:12",
-          "end": "22:18",
           "cat": "personal",
+          "end": "22:18",
+          "note": "primevideo.com",
           "src": "macos",
-          "title": "Prime Video: Watch, rent, or buy TV shows online",
-          "note": "primevideo.com"
+          "start": "22:12",
+          "title": "Prime Video: Watch, rent, or buy TV shows online"
         }
       ],
+      "key": "2026-11-26",
       "logged": 268,
-      "real": 127,
-      "deep": 127,
       "ratio": 0.4740029161318555,
+      "real": 127,
       "stats": {
         "contextSwitches": 34,
-        "tabsOpened": 0,
+        "justOneMoreThing": 3,
         "longestFocus": "25m",
-        "justOneMoreThing": 3
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
-      "key": "2026-11-27",
-      "dayNum": 27,
-      "dow": 5,
-      "weekend": false,
-      "dateShort": "Fri, Nov 27",
       "dateLong": "Friday, November 27",
-      "dayStart": "19:39",
+      "dateShort": "Fri, Nov 27",
       "dayEnd": "20:05",
+      "dayNum": 27,
+      "dayStart": "19:39",
+      "deep": 0,
+      "dow": 5,
       "events": [
         {
-          "start": "19:39",
+          "cat": "personal",
           "end": "19:44",
-          "cat": "personal",
+          "note": "primevideo.com",
           "src": "macos",
-          "title": "Prime Video: Watch Top-rated TV series on IMDb",
-          "note": "primevideo.com"
+          "start": "19:39",
+          "title": "Prime Video: Watch Top-rated TV series on IMDb"
         },
         {
-          "start": "19:44",
+          "cat": "personal",
           "end": "19:48",
-          "cat": "personal",
+          "note": "primevideo.com",
           "src": "macos",
-          "title": "Prime Video: Browse",
-          "note": "primevideo.com"
+          "start": "19:44",
+          "title": "Prime Video: Browse"
         },
         {
-          "start": "19:54",
+          "cat": "personal",
           "end": "19:55",
-          "cat": "personal",
+          "note": "hbomax.com",
           "src": "macos",
-          "title": "⁨Mom⁩ • HBO Max",
-          "note": "hbomax.com"
+          "start": "19:54",
+          "title": "⁨Mom⁩ • HBO Max"
         },
         {
-          "start": "19:55",
-          "end": "20:05",
           "cat": "personal",
+          "end": "20:05",
+          "note": "hbomax.com",
           "src": "macos",
-          "title": "⁨Leather Cribs and a Medieval Rack⁩ • HBO Max",
-          "note": "hbomax.com"
+          "start": "19:55",
+          "title": "⁨Leather Cribs and a Medieval Rack⁩ • HBO Max"
         }
       ],
+      "key": "2026-11-27",
       "logged": 20,
-      "real": 0,
-      "deep": 0,
       "ratio": 0.0,
+      "real": 0,
       "stats": {
         "contextSwitches": 0,
-        "tabsOpened": 0,
+        "justOneMoreThing": 0,
         "longestFocus": "0m",
-        "justOneMoreThing": 0
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
       "key": "2026-11-28",
@@ -116908,17 +117261,370 @@
       "weekend": true,
       "dateShort": "Sat, Nov 28",
       "dateLong": "Saturday, November 28",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "11:06",
+      "dayEnd": "15:01",
+      "events": [
+        {
+          "start": "11:06",
+          "end": "11:11",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Feed | LinkedIn",
+          "note": "linkedin.com"
+        },
+        {
+          "start": "11:12",
+          "end": "11:13",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Outlook",
+          "note": "com.microsoft.Outlook"
+        },
+        {
+          "start": "11:13",
+          "end": "11:14",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "11:16",
+          "end": "11:23",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "11:26",
+          "end": "11:29",
+          "cat": "research",
+          "src": "macos",
+          "title": "Harness Engineering: Anatomy, Architecture, and Evolution of",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "11:29",
+          "end": "11:44",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "11:45",
+          "end": "11:50",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "11:50",
+          "end": "11:58",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "11:58",
+          "end": "12:00",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "12:00",
+          "end": "12:01",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "12:02",
+          "end": "12:03",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "12:03",
+          "end": "12:07",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "12:07",
+          "end": "12:10",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "12:11",
+          "end": "12:12",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "12:13",
+          "end": "12:32",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "12:32",
+          "end": "12:34",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "12:34",
+          "end": "12:39",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "12:39",
+          "end": "12:42",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "12:42",
+          "end": "12:45",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "12:48",
+          "end": "12:49",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Your projects - Overleaf, Online LaTeX Editor",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "12:51",
+          "end": "12:53",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Your projects - Overleaf, Online LaTeX Editor",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "12:53",
+          "end": "13:03",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "13:10",
+          "end": "13:18",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "13:18",
+          "end": "13:19",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "13:20",
+          "end": "13:21",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "13:21",
+          "end": "13:22",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "13:24",
+          "end": "13:26",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "13:26",
+          "end": "13:28",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "13:28",
+          "end": "13:31",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "13:31",
+          "end": "13:33",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "13:34",
+          "end": "13:36",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "13:37",
+          "end": "13:42",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "13:42",
+          "end": "13:44",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "14:22",
+          "end": "14:24",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "14:24",
+          "end": "14:27",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "14:27",
+          "end": "14:33",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "14:33",
+          "end": "14:34",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "14:34",
+          "end": "14:36",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "14:36",
+          "end": "14:37",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "14:37",
+          "end": "14:40",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "14:41",
+          "end": "14:43",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "14:44",
+          "end": "14:58",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "14:58",
+          "end": "15:00",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "15:00",
+          "end": "15:01",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        }
+      ],
+      "logged": 169,
+      "real": 163,
+      "deep": 163,
+      "ratio": 0.9635723704268387,
       "stats": {
-        "contextSwitches": 0,
+        "contextSwitches": 27,
         "tabsOpened": 0,
-        "longestFocus": "0m",
+        "longestFocus": "2h 43m",
         "justOneMoreThing": 0
       }
     },
