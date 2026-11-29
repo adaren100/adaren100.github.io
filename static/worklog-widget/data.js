@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-11-29T11:05:57+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-11-30T10:20:15+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -108323,378 +108323,378 @@
         "weekend": false
       },
       {
-        "key": "2026-11-28",
-        "dayNum": 28,
-        "dow": 6,
-        "weekend": true,
-        "dateShort": "Sat, Nov 28",
         "dateLong": "Saturday, November 28",
-        "dayStart": "11:06",
+        "dateShort": "Sat, Nov 28",
         "dayEnd": "15:01",
+        "dayNum": 28,
+        "dayStart": "11:06",
+        "deep": 163,
+        "dow": 6,
         "events": [
           {
-            "start": "11:06",
+            "cat": "admin",
             "end": "11:11",
-            "cat": "admin",
+            "note": "linkedin.com",
             "src": "macos",
-            "title": "Feed | LinkedIn",
-            "note": "linkedin.com"
+            "start": "11:06",
+            "title": "Feed | LinkedIn"
           },
           {
-            "start": "11:12",
+            "cat": "admin",
             "end": "11:13",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "11:12",
+            "title": "Outlook"
           },
           {
-            "start": "11:13",
+            "cat": "research",
             "end": "11:14",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "11:13",
+            "title": "zotero"
           },
           {
-            "start": "11:16",
+            "cat": "research",
             "end": "11:23",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "11:16",
+            "title": "zotero"
           },
           {
-            "start": "11:26",
+            "cat": "research",
             "end": "11:29",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Harness Engineering: Anatomy, Architecture, and Evolution of",
-            "note": "arxiv.org"
+            "start": "11:26",
+            "title": "Harness Engineering: Anatomy, Architecture, and Evolution of"
           },
           {
-            "start": "11:29",
+            "cat": "research",
             "end": "11:44",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "11:29",
+            "title": "zotero"
           },
           {
-            "start": "11:45",
+            "cat": "coding",
             "end": "11:50",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "11:45",
+            "title": "codex"
           },
           {
-            "start": "11:50",
+            "cat": "research",
             "end": "11:58",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "11:50",
+            "title": "zotero"
           },
           {
-            "start": "11:58",
+            "cat": "research",
             "end": "12:00",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "11:58",
+            "title": "zotero"
           },
           {
-            "start": "12:00",
+            "cat": "coding",
             "end": "12:01",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "12:00",
+            "title": "codex"
           },
           {
-            "start": "12:02",
+            "cat": "research",
             "end": "12:03",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "12:02",
+            "title": "zotero"
           },
           {
-            "start": "12:03",
+            "cat": "coding",
             "end": "12:07",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "12:03",
+            "title": "codex"
           },
           {
-            "start": "12:07",
+            "cat": "coding",
             "end": "12:10",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "12:07",
+            "title": "codex"
           },
           {
-            "start": "12:11",
+            "cat": "coding",
             "end": "12:12",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "12:11",
+            "title": "codex"
           },
           {
-            "start": "12:13",
+            "cat": "research",
             "end": "12:32",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "12:13",
+            "title": "zotero"
           },
           {
-            "start": "12:32",
+            "cat": "coding",
             "end": "12:34",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "12:32",
+            "title": "codex"
           },
           {
-            "start": "12:34",
+            "cat": "research",
             "end": "12:39",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "12:34",
+            "title": "zotero"
           },
           {
-            "start": "12:39",
+            "cat": "coding",
             "end": "12:42",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "12:39",
+            "title": "codex"
           },
           {
-            "start": "12:42",
+            "cat": "research",
             "end": "12:45",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "12:42",
+            "title": "zotero"
           },
           {
-            "start": "12:48",
+            "cat": "writing",
             "end": "12:49",
-            "cat": "writing",
+            "note": "overleaf.com",
             "src": "macos",
-            "title": "Your projects - Overleaf, Online LaTeX Editor",
-            "note": "overleaf.com"
+            "start": "12:48",
+            "title": "Your projects - Overleaf, Online LaTeX Editor"
           },
           {
-            "start": "12:51",
+            "cat": "writing",
             "end": "12:53",
-            "cat": "writing",
+            "note": "overleaf.com",
             "src": "macos",
-            "title": "Your projects - Overleaf, Online LaTeX Editor",
-            "note": "overleaf.com"
+            "start": "12:51",
+            "title": "Your projects - Overleaf, Online LaTeX Editor"
           },
           {
-            "start": "12:53",
+            "cat": "research",
             "end": "13:03",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "12:53",
+            "title": "zotero"
           },
           {
-            "start": "13:10",
+            "cat": "research",
             "end": "13:18",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "13:10",
+            "title": "zotero"
           },
           {
-            "start": "13:18",
+            "cat": "coding",
             "end": "13:19",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "13:18",
+            "title": "codex"
           },
           {
-            "start": "13:20",
+            "cat": "research",
             "end": "13:21",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "13:20",
+            "title": "zotero"
           },
           {
-            "start": "13:21",
+            "cat": "coding",
             "end": "13:22",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "13:21",
+            "title": "codex"
           },
           {
-            "start": "13:24",
+            "cat": "research",
             "end": "13:26",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "13:24",
+            "title": "zotero"
           },
           {
-            "start": "13:26",
+            "cat": "research",
             "end": "13:28",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "13:26",
+            "title": "zotero"
           },
           {
-            "start": "13:28",
+            "cat": "coding",
             "end": "13:31",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "13:28",
+            "title": "codex"
           },
           {
-            "start": "13:31",
+            "cat": "research",
             "end": "13:33",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "13:31",
+            "title": "zotero"
           },
           {
-            "start": "13:34",
+            "cat": "research",
             "end": "13:36",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "13:34",
+            "title": "zotero"
           },
           {
-            "start": "13:37",
+            "cat": "research",
             "end": "13:42",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "13:37",
+            "title": "zotero"
           },
           {
-            "start": "13:42",
+            "cat": "coding",
             "end": "13:44",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "13:42",
+            "title": "codex"
           },
           {
-            "start": "14:22",
+            "cat": "writing",
             "end": "14:24",
-            "cat": "writing",
+            "note": "overleaf.com",
             "src": "macos",
-            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
-            "note": "overleaf.com"
+            "start": "14:22",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
           },
           {
-            "start": "14:24",
+            "cat": "research",
             "end": "14:27",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "14:24",
+            "title": "zotero"
           },
           {
-            "start": "14:27",
+            "cat": "research",
             "end": "14:33",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "14:27",
+            "title": "zotero"
           },
           {
-            "start": "14:33",
-            "end": "14:34",
             "cat": "writing",
+            "end": "14:34",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "14:33",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "14:34",
+            "cat": "research",
             "end": "14:36",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "14:34",
+            "title": "zotero"
           },
           {
-            "start": "14:36",
+            "cat": "coding",
             "end": "14:37",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "14:36",
+            "title": "codex"
           },
           {
-            "start": "14:37",
+            "cat": "coding",
             "end": "14:40",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "14:37",
+            "title": "codex"
           },
           {
-            "start": "14:41",
+            "cat": "coding",
             "end": "14:43",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "14:41",
+            "title": "codex"
           },
           {
-            "start": "14:44",
-            "end": "14:58",
             "cat": "research",
+            "end": "14:58",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "14:44",
+            "title": "zotero"
           },
           {
-            "start": "14:58",
+            "cat": "coding",
             "end": "15:00",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "14:58",
+            "title": "codex"
           },
           {
-            "start": "15:00",
-            "end": "15:01",
             "cat": "coding",
+            "end": "15:01",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "15:00",
+            "title": "codex"
           }
         ],
+        "key": "2026-11-28",
         "logged": 169,
-        "real": 163,
-        "deep": 163,
         "ratio": 0.9635723704268387,
+        "real": 163,
         "stats": {
           "contextSwitches": 27,
-          "tabsOpened": 0,
+          "justOneMoreThing": 0,
           "longestFocus": "2h 43m",
-          "justOneMoreThing": 0
-        }
+          "tabsOpened": 0
+        },
+        "weekend": true
       },
       {
         "key": "2026-11-29",
@@ -108703,18 +108703,275 @@
         "weekend": true,
         "dateShort": "Sun, Nov 29",
         "dateLong": "Sunday, November 29",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "13:12",
+        "dayEnd": "17:57",
+        "events": [
+          {
+            "start": "13:12",
+            "end": "13:13",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "13:13",
+            "end": "13:17",
+            "cat": "research",
+            "src": "macos",
+            "title": "English Reading Practice",
+            "note": "ada-english-reading-practice.dicedabode5.chatgpt.site"
+          },
+          {
+            "start": "13:17",
+            "end": "13:19",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "13:19",
+            "end": "13:22",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "13:22",
+            "end": "13:23",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "13:25",
+            "end": "13:45",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "13:45",
+            "end": "13:56",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "13:56",
+            "end": "14:50",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "14:55",
+            "end": "14:59",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "15:00",
+            "end": "15:01",
+            "cat": "personal",
+            "src": "macos",
+            "title": "Studio Staples | Yoga Leggings | 30% Off Sitewide | ALO",
+            "note": "aloyoga.com"
+          },
+          {
+            "start": "15:03",
+            "end": "15:05",
+            "cat": "personal",
+            "src": "macos",
+            "title": "Shop All Women | 30% Off Sitewide | ALO",
+            "note": "aloyoga.com"
+          },
+          {
+            "start": "15:05",
+            "end": "15:07",
+            "cat": "personal",
+            "src": "macos",
+            "title": "Tops | 30% Off Sitewide | ALO",
+            "note": "aloyoga.com"
+          },
+          {
+            "start": "15:10",
+            "end": "15:14",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "66 hits"
+          },
+          {
+            "start": "15:15",
+            "end": "16:10",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "16:10",
+            "end": "16:14",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "838 hits"
+          },
+          {
+            "start": "16:14",
+            "end": "16:15",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Outlook",
+            "note": "com.microsoft.Outlook"
+          },
+          {
+            "start": "16:15",
+            "end": "16:47",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "16:50",
+            "end": "16:50",
+            "cat": "admin",
+            "src": "macos",
+            "title": "On Demand Delivery",
+            "note": "del.dhl.com"
+          },
+          {
+            "start": "16:51",
+            "end": "16:52",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "135 hits"
+          },
+          {
+            "start": "16:52",
+            "end": "16:54",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "135 hits"
+          },
+          {
+            "start": "16:54",
+            "end": "16:55",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "135 hits"
+          },
+          {
+            "start": "16:56",
+            "end": "17:01",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "135 hits"
+          },
+          {
+            "start": "17:01",
+            "end": "17:27",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "135 hits"
+          },
+          {
+            "start": "17:28",
+            "end": "17:32",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "197 hits"
+          },
+          {
+            "start": "17:32",
+            "end": "17:37",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "197 hits"
+          },
+          {
+            "start": "17:37",
+            "end": "17:38",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "197 hits"
+          },
+          {
+            "start": "17:38",
+            "end": "17:40",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "197 hits"
+          },
+          {
+            "start": "17:41",
+            "end": "17:41",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "197 hits"
+          },
+          {
+            "start": "17:41",
+            "end": "17:43",
+            "cat": "research",
+            "src": "macos",
+            "title": "How a PhD Can Survive? | Ada's Notes",
+            "note": "adaren100.github.io"
+          },
+          {
+            "start": "17:43",
+            "end": "17:48",
+            "cat": "coding",
+            "src": "macos",
+            "title": "public_sql_88 · ask_human",
+            "note": "file:///private/tmp/claude-501/-Users-ad"
+          },
+          {
+            "start": "17:49",
+            "end": "17:52",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "34 hits"
+          },
+          {
+            "start": "17:52",
+            "end": "17:57",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "34 hits"
+          }
+        ],
+        "logged": 265,
+        "real": 259,
+        "deep": 259,
+        "ratio": 0.976728319217099,
         "stats": {
-          "contextSwitches": 0,
+          "contextSwitches": 12,
           "tabsOpened": 0,
-          "longestFocus": "0m",
-          "justOneMoreThing": 0
+          "longestFocus": "1h 40m",
+          "justOneMoreThing": 2
         }
       },
       {
@@ -108724,17 +108981,58 @@
         "weekend": false,
         "dateShort": "Mon, Nov 30",
         "dateLong": "Monday, November 30",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "10:00",
+        "dayEnd": "10:31",
+        "events": [
+          {
+            "start": "10:00",
+            "end": "10:11",
+            "cat": "admin",
+            "src": "chrome",
+            "title": "ALTA Monthly Seminars: Thank You and See You Next Year - ada",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "10:11",
+            "end": "10:18",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "33 hits"
+          },
+          {
+            "start": "10:18",
+            "end": "10:26",
+            "cat": "admin",
+            "src": "chrome",
+            "title": "ALTA Monthly Seminars: Thank You and See You Next Year - ada",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "10:26",
+            "end": "10:28",
+            "cat": "personal",
+            "src": "chrome",
+            "title": "Affordable Furniture and Home Inspiration - IKEA Australia",
+            "note": "ikea.com.au"
+          },
+          {
+            "start": "10:28",
+            "end": "10:31",
+            "cat": "admin",
+            "src": "chrome",
+            "title": "AI teammates that finish the work | Grok Bot",
+            "note": "google.com"
+          }
+        ],
+        "logged": 31,
+        "real": 7,
+        "deep": 7,
+        "ratio": 0.21146869660925544,
         "stats": {
-          "contextSwitches": 0,
-          "tabsOpened": 0,
-          "longestFocus": "0m",
+          "contextSwitches": 4,
+          "tabsOpened": 12,
+          "longestFocus": "7m",
           "justOneMoreThing": 0
         }
       }
@@ -117255,378 +117553,378 @@
       "weekend": false
     },
     {
-      "key": "2026-11-28",
-      "dayNum": 28,
-      "dow": 6,
-      "weekend": true,
-      "dateShort": "Sat, Nov 28",
       "dateLong": "Saturday, November 28",
-      "dayStart": "11:06",
+      "dateShort": "Sat, Nov 28",
       "dayEnd": "15:01",
+      "dayNum": 28,
+      "dayStart": "11:06",
+      "deep": 163,
+      "dow": 6,
       "events": [
         {
-          "start": "11:06",
+          "cat": "admin",
           "end": "11:11",
-          "cat": "admin",
+          "note": "linkedin.com",
           "src": "macos",
-          "title": "Feed | LinkedIn",
-          "note": "linkedin.com"
+          "start": "11:06",
+          "title": "Feed | LinkedIn"
         },
         {
-          "start": "11:12",
+          "cat": "admin",
           "end": "11:13",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "11:12",
+          "title": "Outlook"
         },
         {
-          "start": "11:13",
+          "cat": "research",
           "end": "11:14",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "11:13",
+          "title": "zotero"
         },
         {
-          "start": "11:16",
+          "cat": "research",
           "end": "11:23",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "11:16",
+          "title": "zotero"
         },
         {
-          "start": "11:26",
+          "cat": "research",
           "end": "11:29",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Harness Engineering: Anatomy, Architecture, and Evolution of",
-          "note": "arxiv.org"
+          "start": "11:26",
+          "title": "Harness Engineering: Anatomy, Architecture, and Evolution of"
         },
         {
-          "start": "11:29",
+          "cat": "research",
           "end": "11:44",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "11:29",
+          "title": "zotero"
         },
         {
-          "start": "11:45",
+          "cat": "coding",
           "end": "11:50",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "11:45",
+          "title": "codex"
         },
         {
-          "start": "11:50",
+          "cat": "research",
           "end": "11:58",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "11:50",
+          "title": "zotero"
         },
         {
-          "start": "11:58",
+          "cat": "research",
           "end": "12:00",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "11:58",
+          "title": "zotero"
         },
         {
-          "start": "12:00",
+          "cat": "coding",
           "end": "12:01",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "12:00",
+          "title": "codex"
         },
         {
-          "start": "12:02",
+          "cat": "research",
           "end": "12:03",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "12:02",
+          "title": "zotero"
         },
         {
-          "start": "12:03",
+          "cat": "coding",
           "end": "12:07",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "12:03",
+          "title": "codex"
         },
         {
-          "start": "12:07",
+          "cat": "coding",
           "end": "12:10",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "12:07",
+          "title": "codex"
         },
         {
-          "start": "12:11",
+          "cat": "coding",
           "end": "12:12",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "12:11",
+          "title": "codex"
         },
         {
-          "start": "12:13",
+          "cat": "research",
           "end": "12:32",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "12:13",
+          "title": "zotero"
         },
         {
-          "start": "12:32",
+          "cat": "coding",
           "end": "12:34",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "12:32",
+          "title": "codex"
         },
         {
-          "start": "12:34",
+          "cat": "research",
           "end": "12:39",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "12:34",
+          "title": "zotero"
         },
         {
-          "start": "12:39",
+          "cat": "coding",
           "end": "12:42",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "12:39",
+          "title": "codex"
         },
         {
-          "start": "12:42",
+          "cat": "research",
           "end": "12:45",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "12:42",
+          "title": "zotero"
         },
         {
-          "start": "12:48",
+          "cat": "writing",
           "end": "12:49",
-          "cat": "writing",
+          "note": "overleaf.com",
           "src": "macos",
-          "title": "Your projects - Overleaf, Online LaTeX Editor",
-          "note": "overleaf.com"
+          "start": "12:48",
+          "title": "Your projects - Overleaf, Online LaTeX Editor"
         },
         {
-          "start": "12:51",
+          "cat": "writing",
           "end": "12:53",
-          "cat": "writing",
+          "note": "overleaf.com",
           "src": "macos",
-          "title": "Your projects - Overleaf, Online LaTeX Editor",
-          "note": "overleaf.com"
+          "start": "12:51",
+          "title": "Your projects - Overleaf, Online LaTeX Editor"
         },
         {
-          "start": "12:53",
+          "cat": "research",
           "end": "13:03",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "12:53",
+          "title": "zotero"
         },
         {
-          "start": "13:10",
+          "cat": "research",
           "end": "13:18",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "13:10",
+          "title": "zotero"
         },
         {
-          "start": "13:18",
+          "cat": "coding",
           "end": "13:19",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "13:18",
+          "title": "codex"
         },
         {
-          "start": "13:20",
+          "cat": "research",
           "end": "13:21",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "13:20",
+          "title": "zotero"
         },
         {
-          "start": "13:21",
+          "cat": "coding",
           "end": "13:22",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "13:21",
+          "title": "codex"
         },
         {
-          "start": "13:24",
+          "cat": "research",
           "end": "13:26",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "13:24",
+          "title": "zotero"
         },
         {
-          "start": "13:26",
+          "cat": "research",
           "end": "13:28",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "13:26",
+          "title": "zotero"
         },
         {
-          "start": "13:28",
+          "cat": "coding",
           "end": "13:31",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "13:28",
+          "title": "codex"
         },
         {
-          "start": "13:31",
+          "cat": "research",
           "end": "13:33",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "13:31",
+          "title": "zotero"
         },
         {
-          "start": "13:34",
+          "cat": "research",
           "end": "13:36",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "13:34",
+          "title": "zotero"
         },
         {
-          "start": "13:37",
+          "cat": "research",
           "end": "13:42",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "13:37",
+          "title": "zotero"
         },
         {
-          "start": "13:42",
+          "cat": "coding",
           "end": "13:44",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "13:42",
+          "title": "codex"
         },
         {
-          "start": "14:22",
+          "cat": "writing",
           "end": "14:24",
-          "cat": "writing",
+          "note": "overleaf.com",
           "src": "macos",
-          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
-          "note": "overleaf.com"
+          "start": "14:22",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
         },
         {
-          "start": "14:24",
+          "cat": "research",
           "end": "14:27",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "14:24",
+          "title": "zotero"
         },
         {
-          "start": "14:27",
+          "cat": "research",
           "end": "14:33",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "14:27",
+          "title": "zotero"
         },
         {
-          "start": "14:33",
-          "end": "14:34",
           "cat": "writing",
+          "end": "14:34",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "14:33",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "14:34",
+          "cat": "research",
           "end": "14:36",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "14:34",
+          "title": "zotero"
         },
         {
-          "start": "14:36",
+          "cat": "coding",
           "end": "14:37",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "14:36",
+          "title": "codex"
         },
         {
-          "start": "14:37",
+          "cat": "coding",
           "end": "14:40",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "14:37",
+          "title": "codex"
         },
         {
-          "start": "14:41",
+          "cat": "coding",
           "end": "14:43",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "14:41",
+          "title": "codex"
         },
         {
-          "start": "14:44",
-          "end": "14:58",
           "cat": "research",
+          "end": "14:58",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "14:44",
+          "title": "zotero"
         },
         {
-          "start": "14:58",
+          "cat": "coding",
           "end": "15:00",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "14:58",
+          "title": "codex"
         },
         {
-          "start": "15:00",
-          "end": "15:01",
           "cat": "coding",
+          "end": "15:01",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "15:00",
+          "title": "codex"
         }
       ],
+      "key": "2026-11-28",
       "logged": 169,
-      "real": 163,
-      "deep": 163,
       "ratio": 0.9635723704268387,
+      "real": 163,
       "stats": {
         "contextSwitches": 27,
-        "tabsOpened": 0,
+        "justOneMoreThing": 0,
         "longestFocus": "2h 43m",
-        "justOneMoreThing": 0
-      }
+        "tabsOpened": 0
+      },
+      "weekend": true
     },
     {
       "key": "2026-11-29",
@@ -117635,18 +117933,275 @@
       "weekend": true,
       "dateShort": "Sun, Nov 29",
       "dateLong": "Sunday, November 29",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "13:12",
+      "dayEnd": "17:57",
+      "events": [
+        {
+          "start": "13:12",
+          "end": "13:13",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "13:13",
+          "end": "13:17",
+          "cat": "research",
+          "src": "macos",
+          "title": "English Reading Practice",
+          "note": "ada-english-reading-practice.dicedabode5.chatgpt.site"
+        },
+        {
+          "start": "13:17",
+          "end": "13:19",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "13:19",
+          "end": "13:22",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "13:22",
+          "end": "13:23",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "13:25",
+          "end": "13:45",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "13:45",
+          "end": "13:56",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "13:56",
+          "end": "14:50",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "14:55",
+          "end": "14:59",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "15:00",
+          "end": "15:01",
+          "cat": "personal",
+          "src": "macos",
+          "title": "Studio Staples | Yoga Leggings | 30% Off Sitewide | ALO",
+          "note": "aloyoga.com"
+        },
+        {
+          "start": "15:03",
+          "end": "15:05",
+          "cat": "personal",
+          "src": "macos",
+          "title": "Shop All Women | 30% Off Sitewide | ALO",
+          "note": "aloyoga.com"
+        },
+        {
+          "start": "15:05",
+          "end": "15:07",
+          "cat": "personal",
+          "src": "macos",
+          "title": "Tops | 30% Off Sitewide | ALO",
+          "note": "aloyoga.com"
+        },
+        {
+          "start": "15:10",
+          "end": "15:14",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "66 hits"
+        },
+        {
+          "start": "15:15",
+          "end": "16:10",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "16:10",
+          "end": "16:14",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "838 hits"
+        },
+        {
+          "start": "16:14",
+          "end": "16:15",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Outlook",
+          "note": "com.microsoft.Outlook"
+        },
+        {
+          "start": "16:15",
+          "end": "16:47",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "16:50",
+          "end": "16:50",
+          "cat": "admin",
+          "src": "macos",
+          "title": "On Demand Delivery",
+          "note": "del.dhl.com"
+        },
+        {
+          "start": "16:51",
+          "end": "16:52",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "135 hits"
+        },
+        {
+          "start": "16:52",
+          "end": "16:54",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "135 hits"
+        },
+        {
+          "start": "16:54",
+          "end": "16:55",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "135 hits"
+        },
+        {
+          "start": "16:56",
+          "end": "17:01",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "135 hits"
+        },
+        {
+          "start": "17:01",
+          "end": "17:27",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "135 hits"
+        },
+        {
+          "start": "17:28",
+          "end": "17:32",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "197 hits"
+        },
+        {
+          "start": "17:32",
+          "end": "17:37",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "197 hits"
+        },
+        {
+          "start": "17:37",
+          "end": "17:38",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "197 hits"
+        },
+        {
+          "start": "17:38",
+          "end": "17:40",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "197 hits"
+        },
+        {
+          "start": "17:41",
+          "end": "17:41",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "197 hits"
+        },
+        {
+          "start": "17:41",
+          "end": "17:43",
+          "cat": "research",
+          "src": "macos",
+          "title": "How a PhD Can Survive? | Ada's Notes",
+          "note": "adaren100.github.io"
+        },
+        {
+          "start": "17:43",
+          "end": "17:48",
+          "cat": "coding",
+          "src": "macos",
+          "title": "public_sql_88 · ask_human",
+          "note": "file:///private/tmp/claude-501/-Users-ad"
+        },
+        {
+          "start": "17:49",
+          "end": "17:52",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "34 hits"
+        },
+        {
+          "start": "17:52",
+          "end": "17:57",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "34 hits"
+        }
+      ],
+      "logged": 265,
+      "real": 259,
+      "deep": 259,
+      "ratio": 0.976728319217099,
       "stats": {
-        "contextSwitches": 0,
+        "contextSwitches": 12,
         "tabsOpened": 0,
-        "longestFocus": "0m",
-        "justOneMoreThing": 0
+        "longestFocus": "1h 40m",
+        "justOneMoreThing": 2
       }
     },
     {
@@ -117656,17 +118211,58 @@
       "weekend": false,
       "dateShort": "Mon, Nov 30",
       "dateLong": "Monday, November 30",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "10:00",
+      "dayEnd": "10:31",
+      "events": [
+        {
+          "start": "10:00",
+          "end": "10:11",
+          "cat": "admin",
+          "src": "chrome",
+          "title": "ALTA Monthly Seminars: Thank You and See You Next Year - ada",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "10:11",
+          "end": "10:18",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "33 hits"
+        },
+        {
+          "start": "10:18",
+          "end": "10:26",
+          "cat": "admin",
+          "src": "chrome",
+          "title": "ALTA Monthly Seminars: Thank You and See You Next Year - ada",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "10:26",
+          "end": "10:28",
+          "cat": "personal",
+          "src": "chrome",
+          "title": "Affordable Furniture and Home Inspiration - IKEA Australia",
+          "note": "ikea.com.au"
+        },
+        {
+          "start": "10:28",
+          "end": "10:31",
+          "cat": "admin",
+          "src": "chrome",
+          "title": "AI teammates that finish the work | Grok Bot",
+          "note": "google.com"
+        }
+      ],
+      "logged": 31,
+      "real": 7,
+      "deep": 7,
+      "ratio": 0.21146869660925544,
       "stats": {
-        "contextSwitches": 0,
-        "tabsOpened": 0,
-        "longestFocus": "0m",
+        "contextSwitches": 4,
+        "tabsOpened": 12,
+        "longestFocus": "7m",
         "justOneMoreThing": 0
       }
     }
