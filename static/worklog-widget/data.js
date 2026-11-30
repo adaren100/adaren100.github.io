@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-11-30T10:20:15+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-01T10:20:31+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -108697,354 +108697,1566 @@
         "weekend": true
       },
       {
-        "key": "2026-11-29",
-        "dayNum": 29,
-        "dow": 0,
-        "weekend": true,
-        "dateShort": "Sun, Nov 29",
         "dateLong": "Sunday, November 29",
-        "dayStart": "13:12",
+        "dateShort": "Sun, Nov 29",
         "dayEnd": "17:57",
+        "dayNum": 29,
+        "dayStart": "13:12",
+        "deep": 259,
+        "dow": 0,
         "events": [
           {
-            "start": "13:12",
+            "cat": "coding",
             "end": "13:13",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "13:12",
+            "title": "codex"
           },
           {
-            "start": "13:13",
+            "cat": "research",
             "end": "13:17",
-            "cat": "research",
+            "note": "ada-english-reading-practice.dicedabode5.chatgpt.site",
             "src": "macos",
-            "title": "English Reading Practice",
-            "note": "ada-english-reading-practice.dicedabode5.chatgpt.site"
+            "start": "13:13",
+            "title": "English Reading Practice"
           },
           {
-            "start": "13:17",
+            "cat": "coding",
             "end": "13:19",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "13:17",
+            "title": "codex"
           },
           {
-            "start": "13:19",
+            "cat": "coding",
             "end": "13:22",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "13:19",
+            "title": "codex"
           },
           {
-            "start": "13:22",
+            "cat": "research",
             "end": "13:23",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "13:22",
+            "title": "zotero"
           },
           {
-            "start": "13:25",
+            "cat": "research",
             "end": "13:45",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "13:25",
+            "title": "zotero"
           },
           {
-            "start": "13:45",
+            "cat": "coding",
             "end": "13:56",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "13:45",
+            "title": "VSCode"
           },
           {
-            "start": "13:56",
+            "cat": "coding",
             "end": "14:50",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "13:56",
+            "title": "codex"
           },
           {
-            "start": "14:55",
+            "cat": "coding",
             "end": "14:59",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "14:55",
+            "title": "codex"
           },
           {
-            "start": "15:00",
+            "cat": "personal",
             "end": "15:01",
-            "cat": "personal",
+            "note": "aloyoga.com",
             "src": "macos",
-            "title": "Studio Staples | Yoga Leggings | 30% Off Sitewide | ALO",
-            "note": "aloyoga.com"
+            "start": "15:00",
+            "title": "Studio Staples | Yoga Leggings | 30% Off Sitewide | ALO"
           },
           {
-            "start": "15:03",
+            "cat": "personal",
             "end": "15:05",
-            "cat": "personal",
+            "note": "aloyoga.com",
             "src": "macos",
-            "title": "Shop All Women | 30% Off Sitewide | ALO",
-            "note": "aloyoga.com"
+            "start": "15:03",
+            "title": "Shop All Women | 30% Off Sitewide | ALO"
           },
           {
-            "start": "15:05",
+            "cat": "personal",
             "end": "15:07",
-            "cat": "personal",
+            "note": "aloyoga.com",
             "src": "macos",
-            "title": "Tops | 30% Off Sitewide | ALO",
-            "note": "aloyoga.com"
+            "start": "15:05",
+            "title": "Tops | 30% Off Sitewide | ALO"
           },
           {
-            "start": "15:10",
+            "cat": "coding",
             "end": "15:14",
-            "cat": "coding",
+            "note": "66 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "66 hits"
+            "start": "15:10",
+            "title": "Claude session · bench"
           },
           {
-            "start": "15:15",
+            "cat": "coding",
             "end": "16:10",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "15:15",
+            "title": "VSCode"
           },
           {
-            "start": "16:10",
+            "cat": "coding",
             "end": "16:14",
-            "cat": "coding",
+            "note": "838 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "838 hits"
+            "start": "16:10",
+            "title": "Claude session · bench"
           },
           {
-            "start": "16:14",
+            "cat": "admin",
             "end": "16:15",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "16:14",
+            "title": "Outlook"
           },
           {
-            "start": "16:15",
+            "cat": "coding",
             "end": "16:47",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "16:15",
+            "title": "VSCode"
           },
           {
-            "start": "16:50",
-            "end": "16:50",
             "cat": "admin",
+            "end": "16:50",
+            "note": "del.dhl.com",
             "src": "macos",
-            "title": "On Demand Delivery",
-            "note": "del.dhl.com"
+            "start": "16:50",
+            "title": "On Demand Delivery"
           },
           {
-            "start": "16:51",
+            "cat": "coding",
             "end": "16:52",
-            "cat": "coding",
+            "note": "135 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "135 hits"
+            "start": "16:51",
+            "title": "Claude session · bench"
           },
           {
-            "start": "16:52",
+            "cat": "coding",
             "end": "16:54",
-            "cat": "coding",
+            "note": "135 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "135 hits"
+            "start": "16:52",
+            "title": "Claude session · bench"
           },
           {
-            "start": "16:54",
+            "cat": "coding",
             "end": "16:55",
-            "cat": "coding",
+            "note": "135 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "135 hits"
+            "start": "16:54",
+            "title": "Claude session · bench"
           },
           {
-            "start": "16:56",
+            "cat": "coding",
             "end": "17:01",
-            "cat": "coding",
+            "note": "135 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "135 hits"
+            "start": "16:56",
+            "title": "Claude session · bench"
           },
           {
-            "start": "17:01",
+            "cat": "coding",
             "end": "17:27",
-            "cat": "coding",
+            "note": "135 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "135 hits"
+            "start": "17:01",
+            "title": "Claude session · bench"
           },
           {
-            "start": "17:28",
+            "cat": "coding",
             "end": "17:32",
-            "cat": "coding",
+            "note": "197 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "197 hits"
+            "start": "17:28",
+            "title": "Claude session · bench"
           },
           {
-            "start": "17:32",
+            "cat": "coding",
             "end": "17:37",
-            "cat": "coding",
+            "note": "197 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "197 hits"
+            "start": "17:32",
+            "title": "Claude session · bench"
           },
           {
-            "start": "17:37",
+            "cat": "coding",
             "end": "17:38",
-            "cat": "coding",
+            "note": "197 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "197 hits"
+            "start": "17:37",
+            "title": "Claude session · bench"
           },
           {
-            "start": "17:38",
+            "cat": "coding",
             "end": "17:40",
-            "cat": "coding",
+            "note": "197 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "197 hits"
+            "start": "17:38",
+            "title": "Claude session · bench"
           },
           {
-            "start": "17:41",
+            "cat": "coding",
             "end": "17:41",
-            "cat": "coding",
+            "note": "197 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "197 hits"
-          },
-          {
             "start": "17:41",
-            "end": "17:43",
+            "title": "Claude session · bench"
+          },
+          {
             "cat": "research",
+            "end": "17:43",
+            "note": "adaren100.github.io",
             "src": "macos",
-            "title": "How a PhD Can Survive? | Ada's Notes",
-            "note": "adaren100.github.io"
+            "start": "17:41",
+            "title": "How a PhD Can Survive? | Ada's Notes"
           },
           {
-            "start": "17:43",
+            "cat": "coding",
             "end": "17:48",
-            "cat": "coding",
+            "note": "file:///private/tmp/claude-501/-Users-ad",
             "src": "macos",
-            "title": "public_sql_88 · ask_human",
-            "note": "file:///private/tmp/claude-501/-Users-ad"
+            "start": "17:43",
+            "title": "public_sql_88 · ask_human"
           },
           {
-            "start": "17:49",
+            "cat": "coding",
             "end": "17:52",
-            "cat": "coding",
+            "note": "34 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "34 hits"
+            "start": "17:49",
+            "title": "Claude session · bench"
           },
           {
-            "start": "17:52",
-            "end": "17:57",
             "cat": "coding",
+            "end": "17:57",
+            "note": "34 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "34 hits"
+            "start": "17:52",
+            "title": "Claude session · bench"
           }
         ],
+        "key": "2026-11-29",
         "logged": 265,
-        "real": 259,
-        "deep": 259,
         "ratio": 0.976728319217099,
+        "real": 259,
         "stats": {
           "contextSwitches": 12,
-          "tabsOpened": 0,
+          "justOneMoreThing": 2,
           "longestFocus": "1h 40m",
-          "justOneMoreThing": 2
-        }
+          "tabsOpened": 0
+        },
+        "weekend": true
       },
       {
-        "key": "2026-11-30",
-        "dayNum": 30,
-        "dow": 1,
-        "weekend": false,
-        "dateShort": "Mon, Nov 30",
         "dateLong": "Monday, November 30",
-        "dayStart": "10:00",
-        "dayEnd": "10:31",
+        "dateShort": "Mon, Nov 30",
+        "dayEnd": "19:49",
+        "dayNum": 30,
+        "dayStart": "09:59",
+        "deep": 394,
+        "dow": 1,
         "events": [
           {
-            "start": "10:00",
-            "end": "10:11",
-            "cat": "admin",
-            "src": "chrome",
-            "title": "ALTA Monthly Seminars: Thank You and See You Next Year - ada",
-            "note": "mail.google.com"
+            "cat": "coding",
+            "end": "10:01",
+            "note": "com.microsoft.VSCode",
+            "src": "macos",
+            "start": "09:59",
+            "title": "VSCode"
           },
           {
+            "cat": "coding",
+            "end": "10:06",
+            "note": "com.microsoft.VSCode",
+            "src": "macos",
+            "start": "10:04",
+            "title": "VSCode"
+          },
+          {
+            "cat": "admin",
+            "end": "10:07",
+            "note": "com.microsoft.Outlook",
+            "src": "macos",
+            "start": "10:06",
+            "title": "Outlook"
+          },
+          {
+            "cat": "coding",
+            "end": "10:10",
+            "note": "com.openai.codex",
+            "src": "macos",
+            "start": "10:08",
+            "title": "codex"
+          },
+          {
+            "cat": "admin",
+            "end": "10:11",
+            "note": "sport.mq.edu.au",
+            "src": "macos",
+            "start": "10:10",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
+          },
+          {
+            "cat": "coding",
+            "end": "10:47",
+            "note": "33 hits",
+            "src": "claude",
             "start": "10:11",
-            "end": "10:18",
+            "title": "Claude session · bench"
+          },
+          {
+            "cat": "coding",
+            "end": "11:06",
+            "note": "com.microsoft.VSCode",
+            "src": "macos",
+            "start": "10:47",
+            "title": "VSCode"
+          },
+          {
+            "cat": "coding",
+            "end": "11:09",
+            "note": "anthropic.com",
+            "src": "macos",
+            "start": "11:07",
+            "title": "Patterns and problems in multiagent systems \\ Anthropic"
+          },
+          {
+            "cat": "research",
+            "end": "11:12",
+            "note": "chatgpt.com",
+            "src": "macos",
+            "start": "11:09",
+            "title": "ChatGPT"
+          },
+          {
+            "cat": "coding",
+            "end": "11:35",
+            "note": "145 hits",
+            "src": "claude",
+            "start": "11:12",
+            "title": "Claude session · bench"
+          },
+          {
+            "cat": "coding",
+            "end": "11:38",
+            "note": "145 hits",
+            "src": "claude",
+            "start": "11:35",
+            "title": "Claude session · bench"
+          },
+          {
+            "cat": "admin",
+            "end": "11:38",
+            "note": "com.tinyspeck.slackmacgap",
+            "src": "macos",
+            "start": "11:38",
+            "title": "slackmacgap"
+          },
+          {
+            "cat": "admin",
+            "end": "11:42",
+            "note": "transfernow.net",
+            "src": "macos",
+            "start": "11:40",
+            "title": "125 files are available for download"
+          },
+          {
+            "cat": "personal",
+            "end": "11:46",
+            "note": "x.com",
+            "src": "macos",
+            "start": "11:43",
+            "title": "(5) X 上的 Andrew Trask：“This is a bigger deal than people rea"
+          },
+          {
+            "cat": "admin",
+            "end": "11:48",
+            "note": "com.tinyspeck.slackmacgap",
+            "src": "macos",
+            "start": "11:46",
+            "title": "slackmacgap"
+          },
+          {
+            "cat": "personal",
+            "end": "11:51",
+            "note": "x.com",
+            "src": "macos",
+            "start": "11:48",
+            "title": "(5) X 上的 Andrew Trask：“This is a bigger deal than people rea"
+          },
+          {
+            "cat": "coding",
+            "end": "11:59",
+            "note": "com.microsoft.VSCode",
+            "src": "macos",
+            "start": "11:51",
+            "title": "VSCode"
+          },
+          {
+            "cat": "coding",
+            "end": "12:01",
+            "note": "23 hits",
+            "src": "claude",
+            "start": "11:59",
+            "title": "Claude session · bench"
+          },
+          {
+            "cat": "coding",
+            "end": "12:09",
+            "note": "com.microsoft.VSCode",
+            "src": "macos",
+            "start": "12:02",
+            "title": "VSCode"
+          },
+          {
+            "cat": "research",
+            "end": "12:10",
+            "note": "org.zotero.zotero",
+            "src": "macos",
+            "start": "12:09",
+            "title": "zotero"
+          },
+          {
+            "cat": "coding",
+            "end": "12:20",
+            "note": "com.microsoft.VSCode",
+            "src": "macos",
+            "start": "12:10",
+            "title": "VSCode"
+          },
+          {
+            "cat": "coding",
+            "end": "13:16",
+            "note": "1 hit",
+            "src": "claude",
+            "start": "13:13",
+            "title": "Claude session · bench"
+          },
+          {
+            "cat": "research",
+            "end": "13:27",
+            "note": "apate.ai",
+            "src": "macos",
+            "start": "13:26",
+            "title": "Apate.ai raises US$8.15M taking its autonomous fleet of AI a"
+          },
+          {
+            "cat": "admin",
+            "end": "13:36",
+            "note": "lobby.vc",
+            "src": "macos",
+            "start": "13:27",
+            "title": "Portfolio – Lobby Capital"
+          },
+          {
+            "cat": "research",
+            "end": "13:38",
+            "note": "scholar.google.com",
+            "src": "macos",
+            "start": "13:37",
+            "title": "‪Scott Aaronson‬ - ‪Google Scholar‬"
+          },
+          {
+            "cat": "research",
+            "end": "13:40",
+            "note": "alignmentforum.org",
+            "src": "macos",
+            "start": "13:39",
+            "title": "AI Alignment Forum"
+          },
+          {
+            "cat": "meeting",
+            "end": "13:45",
+            "note": "com.microsoft.teams2",
+            "src": "macos",
+            "start": "13:44",
+            "title": "teams2"
+          },
+          {
+            "cat": "admin",
+            "end": "13:45",
+            "note": "wd3.myworkday.com",
+            "src": "macos",
+            "start": "13:45",
+            "title": "Enter Time - Workday"
+          },
+          {
+            "cat": "research",
+            "end": "13:49",
+            "note": "alignmentforum.org",
+            "src": "macos",
+            "start": "13:46",
+            "title": "AI Alignment Forum"
+          },
+          {
+            "cat": "coding",
+            "end": "14:13",
+            "note": "com.microsoft.VSCode",
+            "src": "macos",
+            "start": "13:50",
+            "title": "VSCode"
+          },
+          {
+            "cat": "coding",
+            "end": "14:33",
+            "note": "developers.google.com",
+            "src": "macos",
+            "start": "14:15",
+            "title": "Colab  |  Google for Developers"
+          },
+          {
+            "cat": "research",
+            "end": "14:34",
+            "note": "scholar.google.com",
+            "src": "macos",
+            "start": "14:33",
+            "title": "‪Scott Aaronson‬ - ‪Google Scholar‬"
+          },
+          {
+            "cat": "coding",
+            "end": "14:35",
+            "note": "com.microsoft.VSCode",
+            "src": "macos",
+            "start": "14:34",
+            "title": "VSCode"
+          },
+          {
+            "cat": "coding",
+            "end": "14:47",
+            "note": "30 hits",
+            "src": "claude",
+            "start": "14:35",
+            "title": "Claude session · bench"
+          },
+          {
+            "cat": "admin",
+            "end": "14:50",
+            "note": "translate.google.com",
+            "src": "macos",
+            "start": "14:47",
+            "title": "Google Translate"
+          },
+          {
+            "cat": "coding",
+            "end": "15:02",
+            "note": "46 hits",
+            "src": "claude",
+            "start": "14:54",
+            "title": "Claude session · bench"
+          },
+          {
+            "cat": "coding",
+            "end": "15:35",
+            "note": "com.microsoft.VSCode",
+            "src": "macos",
+            "start": "15:31",
+            "title": "VSCode"
+          },
+          {
+            "cat": "admin",
+            "end": "15:37",
+            "note": "com.microsoft.Outlook",
+            "src": "macos",
+            "start": "15:36",
+            "title": "Outlook"
+          },
+          {
+            "cat": "coding",
+            "end": "15:38",
+            "note": "compete.parsewave.ai",
+            "src": "macos",
+            "start": "15:37",
+            "title": "Challenges · Starlight Arena"
+          },
+          {
+            "cat": "coding",
+            "end": "15:42",
+            "note": "com.microsoft.VSCode",
+            "src": "macos",
+            "start": "15:41",
+            "title": "VSCode"
+          },
+          {
+            "cat": "personal",
+            "end": "15:48",
+            "note": "x.com",
+            "src": "macos",
+            "start": "15:45",
+            "title": "X 上的 Choblin：“Holy shit. It's Over. Anthropic engineer Steve"
+          },
+          {
+            "cat": "personal",
+            "end": "15:51",
+            "note": "x.com",
+            "src": "macos",
+            "start": "15:48",
+            "title": "主页 / X"
+          },
+          {
+            "cat": "research",
+            "end": "15:56",
+            "note": "org.zotero.zotero",
+            "src": "macos",
+            "start": "15:52",
+            "title": "zotero"
+          },
+          {
+            "cat": "personal",
+            "end": "16:05",
+            "note": "youtube.com",
+            "src": "macos",
+            "start": "15:56",
+            "title": "(4) YouTube"
+          },
+          {
+            "cat": "writing",
+            "end": "16:09",
+            "note": "overleaf.com",
+            "src": "macos",
+            "start": "16:05",
+            "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf"
+          },
+          {
+            "cat": "coding",
+            "end": "16:14",
+            "note": "91 hits",
+            "src": "claude",
+            "start": "16:09",
+            "title": "Claude session · bench"
+          },
+          {
+            "cat": "research",
+            "end": "16:16",
+            "note": "openreview.net",
+            "src": "macos",
+            "start": "16:15",
+            "title": "11869_Towards_Autonomous_Data_.pdf"
+          },
+          {
+            "cat": "coding",
+            "end": "16:30",
+            "note": "com.microsoft.VSCode",
+            "src": "macos",
+            "start": "16:16",
+            "title": "VSCode"
+          },
+          {
+            "cat": "coding",
+            "end": "16:31",
+            "note": "117 hits",
+            "src": "claude",
+            "start": "16:30",
+            "title": "Claude session · bench"
+          },
+          {
+            "cat": "coding",
+            "end": "16:34",
+            "note": "117 hits",
+            "src": "claude",
+            "start": "16:31",
+            "title": "Claude session · bench"
+          },
+          {
+            "cat": "coding",
+            "end": "16:43",
+            "note": "com.microsoft.VSCode",
+            "src": "macos",
+            "start": "16:35",
+            "title": "VSCode"
+          },
+          {
+            "cat": "coding",
+            "end": "16:47",
+            "note": "file:///Users/ada/Documents/MQ/repo/hil-",
+            "src": "macos",
+            "start": "16:44",
+            "title": "public_sql_97 · baseline"
+          },
+          {
+            "cat": "coding",
+            "end": "17:14",
+            "note": "11 hits",
+            "src": "claude",
+            "start": "16:48",
+            "title": "Claude session · bench"
+          },
+          {
+            "cat": "admin",
+            "end": "17:15",
+            "note": "com.microsoft.Outlook",
+            "src": "macos",
+            "start": "17:14",
+            "title": "Outlook"
+          },
+          {
+            "cat": "coding",
+            "end": "17:29",
+            "note": "file:///Users/ada/Documents/MQ/repo/hil-",
+            "src": "macos",
+            "start": "17:15",
+            "title": "public_sql_97 · baseline"
+          },
+          {
+            "cat": "coding",
+            "end": "17:38",
+            "note": "40 hits",
+            "src": "claude",
+            "start": "17:29",
+            "title": "Claude session · bench"
+          },
+          {
+            "cat": "personal",
+            "end": "17:50",
+            "note": "lululemon.com.au",
+            "src": "macos",
+            "start": "17:38",
+            "title": "technical apparel + athletic shoes | lululemon AU"
+          },
+          {
+            "cat": "personal",
+            "end": "18:06",
+            "note": "lululemon.com.au",
+            "src": "macos",
+            "start": "17:52",
+            "title": "technical apparel + athletic shoes | lululemon AU"
+          },
+          {
+            "cat": "coding",
+            "end": "18:11",
+            "note": "44 hits",
+            "src": "claude",
+            "start": "18:07",
+            "title": "Claude session · bench"
+          },
+          {
+            "cat": "coding",
+            "end": "18:13",
+            "note": "com.microsoft.VSCode",
+            "src": "macos",
+            "start": "18:11",
+            "title": "VSCode"
+          },
+          {
+            "cat": "coding",
+            "end": "19:45",
+            "note": "9 hits",
+            "src": "claude",
+            "start": "18:13",
+            "title": "Claude session · bench"
+          },
+          {
+            "cat": "coding",
+            "end": "19:49",
+            "note": "104 hits",
+            "src": "claude",
+            "start": "19:45",
+            "title": "Claude session · bench"
+          }
+        ],
+        "key": "2026-11-30",
+        "logged": 466,
+        "ratio": 0.8451351652421536,
+        "real": 394,
+        "stats": {
+          "contextSwitches": 37,
+          "justOneMoreThing": 8,
+          "longestFocus": "1h 42m",
+          "tabsOpened": 0
+        },
+        "weekend": false
+      }
+    ]
+  },
+  "2026-12": {
+    "month": "December 2026",
+    "year": 2026,
+    "monthIndex": 11,
+    "key": "2026-12",
+    "cats": {
+      "research": {
+        "label": "Reading",
+        "short": "reading",
+        "color": "#3f9d6f"
+      },
+      "coding": {
+        "label": "Coding",
+        "short": "coding",
+        "color": "#3b6fa0"
+      },
+      "writing": {
+        "label": "Writing",
+        "short": "writing",
+        "color": "#2f8e8a"
+      },
+      "meeting": {
+        "label": "Meeting",
+        "short": "meeting",
+        "color": "#7b6cd9"
+      },
+      "admin": {
+        "label": "Slacking",
+        "short": "admin",
+        "color": "#d99a3c"
+      },
+      "personal": {
+        "label": "Doomscrolling",
+        "short": "scroll",
+        "color": "#cf5670"
+      }
+    },
+    "days": [
+      {
+        "key": "2026-12-1",
+        "dayNum": 1,
+        "dow": 2,
+        "weekend": false,
+        "dateShort": "Tue, Dec 1",
+        "dateLong": "Tuesday, December 1",
+        "dayStart": "09:07",
+        "dayEnd": "10:25",
+        "events": [
+          {
+            "start": "09:07",
+            "end": "09:27",
             "cat": "coding",
             "src": "claude",
             "title": "Claude session · bench",
-            "note": "33 hits"
+            "note": "18 hits"
+          },
+          {
+            "start": "09:39",
+            "end": "10:01",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "325 hits"
+          },
+          {
+            "start": "10:01",
+            "end": "10:02",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "325 hits"
+          },
+          {
+            "start": "10:02",
+            "end": "10:06",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "325 hits"
+          },
+          {
+            "start": "10:06",
+            "end": "10:07",
+            "cat": "coding",
+            "src": "local",
+            "title": "report_judge.py",
+            "note": "2 hits"
+          },
+          {
+            "start": "10:07",
+            "end": "10:08",
+            "cat": "writing",
+            "src": "local",
+            "title": "2026-11-30-people-must-remain-in-control-of-the-future.md",
+            "note": "3 hits"
+          },
+          {
+            "start": "10:09",
+            "end": "10:12",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "7 hits"
           },
           {
             "start": "10:18",
-            "end": "10:26",
-            "cat": "admin",
-            "src": "chrome",
-            "title": "ALTA Monthly Seminars: Thank You and See You Next Year - ada",
-            "note": "mail.google.com"
-          },
-          {
-            "start": "10:26",
-            "end": "10:28",
-            "cat": "personal",
-            "src": "chrome",
-            "title": "Affordable Furniture and Home Inspiration - IKEA Australia",
-            "note": "ikea.com.au"
-          },
-          {
-            "start": "10:28",
-            "end": "10:31",
-            "cat": "admin",
-            "src": "chrome",
-            "title": "AI teammates that finish the work | Grok Bot",
-            "note": "google.com"
+            "end": "10:25",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "6 hits"
           }
         ],
-        "logged": 31,
-        "real": 7,
-        "deep": 7,
-        "ratio": 0.21146869660925544,
+        "logged": 57,
+        "real": 57,
+        "deep": 57,
+        "ratio": 1.0,
         "stats": {
-          "contextSwitches": 4,
-          "tabsOpened": 12,
-          "longestFocus": "7m",
+          "contextSwitches": 2,
+          "tabsOpened": 0,
+          "longestFocus": "57m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-2",
+        "dayNum": 2,
+        "dow": 3,
+        "weekend": false,
+        "dateShort": "Wed, Dec 2",
+        "dateLong": "Wednesday, December 2",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-3",
+        "dayNum": 3,
+        "dow": 4,
+        "weekend": false,
+        "dateShort": "Thu, Dec 3",
+        "dateLong": "Thursday, December 3",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-4",
+        "dayNum": 4,
+        "dow": 5,
+        "weekend": false,
+        "dateShort": "Fri, Dec 4",
+        "dateLong": "Friday, December 4",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-5",
+        "dayNum": 5,
+        "dow": 6,
+        "weekend": true,
+        "dateShort": "Sat, Dec 5",
+        "dateLong": "Saturday, December 5",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-6",
+        "dayNum": 6,
+        "dow": 0,
+        "weekend": true,
+        "dateShort": "Sun, Dec 6",
+        "dateLong": "Sunday, December 6",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-7",
+        "dayNum": 7,
+        "dow": 1,
+        "weekend": false,
+        "dateShort": "Mon, Dec 7",
+        "dateLong": "Monday, December 7",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-8",
+        "dayNum": 8,
+        "dow": 2,
+        "weekend": false,
+        "dateShort": "Tue, Dec 8",
+        "dateLong": "Tuesday, December 8",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-9",
+        "dayNum": 9,
+        "dow": 3,
+        "weekend": false,
+        "dateShort": "Wed, Dec 9",
+        "dateLong": "Wednesday, December 9",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-10",
+        "dayNum": 10,
+        "dow": 4,
+        "weekend": false,
+        "dateShort": "Thu, Dec 10",
+        "dateLong": "Thursday, December 10",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-11",
+        "dayNum": 11,
+        "dow": 5,
+        "weekend": false,
+        "dateShort": "Fri, Dec 11",
+        "dateLong": "Friday, December 11",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-12",
+        "dayNum": 12,
+        "dow": 6,
+        "weekend": true,
+        "dateShort": "Sat, Dec 12",
+        "dateLong": "Saturday, December 12",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-13",
+        "dayNum": 13,
+        "dow": 0,
+        "weekend": true,
+        "dateShort": "Sun, Dec 13",
+        "dateLong": "Sunday, December 13",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-14",
+        "dayNum": 14,
+        "dow": 1,
+        "weekend": false,
+        "dateShort": "Mon, Dec 14",
+        "dateLong": "Monday, December 14",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-15",
+        "dayNum": 15,
+        "dow": 2,
+        "weekend": false,
+        "dateShort": "Tue, Dec 15",
+        "dateLong": "Tuesday, December 15",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-16",
+        "dayNum": 16,
+        "dow": 3,
+        "weekend": false,
+        "dateShort": "Wed, Dec 16",
+        "dateLong": "Wednesday, December 16",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-17",
+        "dayNum": 17,
+        "dow": 4,
+        "weekend": false,
+        "dateShort": "Thu, Dec 17",
+        "dateLong": "Thursday, December 17",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-18",
+        "dayNum": 18,
+        "dow": 5,
+        "weekend": false,
+        "dateShort": "Fri, Dec 18",
+        "dateLong": "Friday, December 18",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-19",
+        "dayNum": 19,
+        "dow": 6,
+        "weekend": true,
+        "dateShort": "Sat, Dec 19",
+        "dateLong": "Saturday, December 19",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-20",
+        "dayNum": 20,
+        "dow": 0,
+        "weekend": true,
+        "dateShort": "Sun, Dec 20",
+        "dateLong": "Sunday, December 20",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-21",
+        "dayNum": 21,
+        "dow": 1,
+        "weekend": false,
+        "dateShort": "Mon, Dec 21",
+        "dateLong": "Monday, December 21",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-22",
+        "dayNum": 22,
+        "dow": 2,
+        "weekend": false,
+        "dateShort": "Tue, Dec 22",
+        "dateLong": "Tuesday, December 22",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-23",
+        "dayNum": 23,
+        "dow": 3,
+        "weekend": false,
+        "dateShort": "Wed, Dec 23",
+        "dateLong": "Wednesday, December 23",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-24",
+        "dayNum": 24,
+        "dow": 4,
+        "weekend": false,
+        "dateShort": "Thu, Dec 24",
+        "dateLong": "Thursday, December 24",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-25",
+        "dayNum": 25,
+        "dow": 5,
+        "weekend": false,
+        "dateShort": "Fri, Dec 25",
+        "dateLong": "Friday, December 25",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-26",
+        "dayNum": 26,
+        "dow": 6,
+        "weekend": true,
+        "dateShort": "Sat, Dec 26",
+        "dateLong": "Saturday, December 26",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-27",
+        "dayNum": 27,
+        "dow": 0,
+        "weekend": true,
+        "dateShort": "Sun, Dec 27",
+        "dateLong": "Sunday, December 27",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-28",
+        "dayNum": 28,
+        "dow": 1,
+        "weekend": false,
+        "dateShort": "Mon, Dec 28",
+        "dateLong": "Monday, December 28",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-29",
+        "dayNum": 29,
+        "dow": 2,
+        "weekend": false,
+        "dateShort": "Tue, Dec 29",
+        "dateLong": "Tuesday, December 29",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-30",
+        "dayNum": 30,
+        "dow": 3,
+        "weekend": false,
+        "dateShort": "Wed, Dec 30",
+        "dateLong": "Wednesday, December 30",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-31",
+        "dayNum": 31,
+        "dow": 4,
+        "weekend": false,
+        "dateShort": "Thu, Dec 31",
+        "dateLong": "Thursday, December 31",
+        "dayStart": "09:00",
+        "dayEnd": "17:00",
+        "events": [],
+        "logged": 0,
+        "real": 0,
+        "deep": 0,
+        "ratio": 0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "0m",
           "justOneMoreThing": 0
         }
       }
     ]
   }
 };
-  window.WORKLOG_DEFAULT_MONTH = "2026-11";
+  window.WORKLOG_DEFAULT_MONTH = "2026-12";
   window.WORKLOG_MONTH = {
-  "month": "November 2026",
+  "month": "December 2026",
   "year": 2026,
-  "monthIndex": 10,
-  "key": "2026-11",
+  "monthIndex": 11,
+  "key": "2026-12",
   "cats": {
     "research": {
       "label": "Reading",
@@ -109079,9190 +110291,718 @@
   },
   "days": [
     {
-      "dateLong": "Sunday, November 1",
-      "dateShort": "Sun, Nov 1",
-      "dayEnd": "00:14",
+      "key": "2026-12-1",
       "dayNum": 1,
-      "dayStart": "10:43",
-      "deep": 79,
-      "dow": 0,
-      "events": [
-        {
-          "cat": "coding",
-          "end": "11:09",
-          "note": "com.googlecode.iterm2",
-          "src": "macos",
-          "start": "10:43",
-          "title": "iterm2"
-        },
-        {
-          "cat": "coding",
-          "end": "11:20",
-          "note": "com.googlecode.iterm2",
-          "src": "macos",
-          "start": "11:15",
-          "title": "iterm2"
-        },
-        {
-          "cat": "coding",
-          "end": "11:29",
-          "note": "com.googlecode.iterm2",
-          "src": "macos",
-          "start": "11:27",
-          "title": "iterm2"
-        },
-        {
-          "cat": "coding",
-          "end": "11:36",
-          "note": "com.googlecode.iterm2",
-          "src": "macos",
-          "start": "11:32",
-          "title": "iterm2"
-        },
-        {
-          "cat": "coding",
-          "end": "11:55",
-          "note": "com.googlecode.iterm2",
-          "src": "macos",
-          "start": "11:46",
-          "title": "iterm2"
-        },
-        {
-          "cat": "coding",
-          "end": "12:00",
-          "note": "com.googlecode.iterm2",
-          "src": "macos",
-          "start": "11:58",
-          "title": "iterm2"
-        },
-        {
-          "cat": "coding",
-          "end": "12:38",
-          "note": "com.googlecode.iterm2",
-          "src": "macos",
-          "start": "12:07",
-          "title": "iterm2"
-        },
-        {
-          "cat": "admin",
-          "end": "21:49",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "21:47",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "admin",
-          "end": "21:56",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "21:50",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "admin",
-          "end": "00:14",
-          "note": "google.com",
-          "src": "macos",
-          "start": "00:11",
-          "title": "于和伟 高圆圆 - Google Search"
-        }
-      ],
-      "key": "2026-11-1",
-      "logged": 89,
-      "ratio": 0.883772125928488,
-      "real": 79,
-      "stats": {
-        "contextSwitches": 1,
-        "justOneMoreThing": 0,
-        "longestFocus": "1h 19m",
-        "tabsOpened": 0
-      },
-      "weekend": true
-    },
-    {
-      "dateLong": "Monday, November 2",
-      "dateShort": "Mon, Nov 2",
-      "dayEnd": "18:09",
-      "dayNum": 2,
-      "dayStart": "11:14",
-      "deep": 88,
-      "dow": 1,
-      "events": [
-        {
-          "cat": "admin",
-          "end": "11:17",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "11:14",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "11:20",
-          "note": "felixmobile.com.au",
-          "src": "macos",
-          "start": "11:19",
-          "title": "Switch Now | felix mobile"
-        },
-        {
-          "cat": "admin",
-          "end": "11:25",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "11:21",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "11:34",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "11:26",
-          "title": "Outlook"
-        },
-        {
-          "cat": "meeting",
-          "end": "11:36",
-          "note": "com.microsoft.teams2",
-          "src": "macos",
-          "start": "11:35",
-          "title": "teams2"
-        },
-        {
-          "cat": "meeting",
-          "end": "11:38",
-          "note": "com.microsoft.teams2",
-          "src": "macos",
-          "start": "11:36",
-          "title": "teams2"
-        },
-        {
-          "cat": "coding",
-          "end": "11:47",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:38",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "12:05",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "12:04",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "12:13",
-          "note": "28 hits",
-          "src": "claude",
-          "start": "12:05",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "personal",
-          "end": "12:27",
-          "note": "xreal.com",
-          "src": "macos",
-          "start": "12:25",
-          "title": "XREAL | Building Augmented Reality for Everyone"
-        },
-        {
-          "cat": "personal",
-          "end": "12:34",
-          "note": "au.shop.xreal.com",
-          "src": "macos",
-          "start": "12:28",
-          "title": "XREAL AURA – XREAL AU Shop"
-        },
-        {
-          "cat": "admin",
-          "end": "12:43",
-          "note": "opus.nci.org.au",
-          "src": "macos",
-          "start": "12:36",
-          "title": "What is Gadi?... - NCI Help - Opus - NCI Confluence"
-        },
-        {
-          "cat": "meeting",
-          "end": "13:07",
-          "note": "macquarie.zoom.us",
-          "src": "macos",
-          "start": "13:05",
-          "title": "Join from Zoom Workplace app - Zoom"
-        },
-        {
-          "cat": "admin",
-          "end": "13:18",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "13:07",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "meeting",
-          "end": "13:19",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "13:18",
-          "title": "xos"
-        },
-        {
-          "cat": "meeting",
-          "end": "13:26",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "13:19",
-          "title": "xos"
-        },
-        {
-          "cat": "meeting",
-          "end": "13:37",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "13:30",
-          "title": "xos"
-        },
-        {
-          "cat": "writing",
-          "end": "13:56",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "13:38",
-          "title": "Progress Updates - Google Sheets"
-        },
-        {
-          "cat": "meeting",
-          "end": "14:01",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "13:57",
-          "title": "xos"
-        },
-        {
-          "cat": "admin",
-          "end": "14:13",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "14:01",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "meeting",
-          "end": "14:18",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "14:15",
-          "title": "xos"
-        },
-        {
-          "cat": "admin",
-          "end": "14:44",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "14:40",
-          "title": "COMP2200 Data Science / COMP6200: Personal profile: Lauren A"
-        },
-        {
-          "cat": "personal",
-          "end": "14:49",
-          "note": "aloyoga.com",
-          "src": "macos",
-          "start": "14:47",
-          "title": "Your Shopping Cart | ALO"
-        },
-        {
-          "cat": "admin",
-          "end": "14:56",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "14:51",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "14:59",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "14:57",
-          "title": "Preview question: Customer Engagement Preprocessing and Anal"
-        },
-        {
-          "cat": "writing",
-          "end": "15:00",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "14:59",
-          "title": "Data Science - Assessments (S2-2026) - Google Sheets"
-        },
-        {
-          "cat": "admin",
-          "end": "15:01",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "15:00",
-          "title": "Grader report | COMP2200 Data Science / COMP6200 | iLearn"
-        },
-        {
-          "cat": "writing",
-          "end": "15:03",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "15:02",
-          "title": "Data Science - Assessments (S2-2026) - Google Sheets"
-        },
-        {
-          "cat": "admin",
-          "end": "15:06",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "15:04",
-          "title": "Outlook"
-        },
-        {
-          "cat": "writing",
-          "end": "15:13",
-          "note": "excalidraw.com",
-          "src": "macos",
-          "start": "15:11",
-          "title": "Excalidraw Whiteboard"
-        },
-        {
-          "cat": "research",
-          "end": "15:18",
-          "note": "en.wikipedia.org",
-          "src": "macos",
-          "start": "15:13",
-          "title": "Logistic regression - Wikipedia"
-        },
-        {
-          "cat": "admin",
-          "end": "15:32",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "15:18",
-          "title": "Practice Final Exam - S2 2026 (page 1 of 2) | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "15:38",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "15:36",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "15:42",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "15:41",
-          "title": "COMP2200_SHFYR_2026_ALL_U| / COMP6200: Week 11 Practical | i"
-        },
-        {
-          "cat": "coding",
-          "end": "15:46",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "15:42",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "15:48",
-          "note": "colab.research.google.com",
-          "src": "macos",
-          "start": "15:47",
-          "title": "Week_11_Practical.ipynb - Colab"
-        },
-        {
-          "cat": "coding",
-          "end": "15:52",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "15:49",
-          "title": "VSCode"
-        },
-        {
-          "cat": "admin",
-          "end": "16:49",
-          "note": "content.ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "15:53",
-          "title": "COMP2200/COMP6200 MQ Slides Template"
-        },
-        {
-          "cat": "writing",
-          "end": "16:54",
-          "note": "excalidraw.com",
-          "src": "macos",
-          "start": "16:50",
-          "title": "Excalidraw Whiteboard"
-        },
-        {
-          "cat": "admin",
-          "end": "16:56",
-          "note": "google.com",
-          "src": "macos",
-          "start": "16:54",
-          "title": "mean shift clustering - Google Search"
-        },
-        {
-          "cat": "admin",
-          "end": "18:02",
-          "note": "google.com",
-          "src": "macos",
-          "start": "16:56",
-          "title": "mean shift clustering - Google Search"
-        },
-        {
-          "cat": "admin",
-          "end": "18:04",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "18:03",
-          "title": "Outlook"
-        },
-        {
-          "cat": "writing",
-          "end": "18:09",
-          "note": "excalidraw.com",
-          "src": "macos",
-          "start": "18:04",
-          "title": "Excalidraw Whiteboard"
-        }
-      ],
-      "key": "2026-11-2",
-      "logged": 299,
-      "ratio": 0.2934054222828528,
-      "real": 88,
-      "stats": {
-        "contextSwitches": 26,
-        "justOneMoreThing": 2,
-        "longestFocus": "36m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Tuesday, November 3",
-      "dateShort": "Tue, Nov 3",
-      "dayEnd": "22:06",
-      "dayNum": 3,
-      "dayStart": "10:56",
-      "deep": 26,
       "dow": 2,
+      "weekend": false,
+      "dateShort": "Tue, Dec 1",
+      "dateLong": "Tuesday, December 1",
+      "dayStart": "09:07",
+      "dayEnd": "10:25",
       "events": [
         {
-          "cat": "writing",
-          "end": "10:58",
-          "note": "excalidraw.com",
-          "src": "macos",
-          "start": "10:56",
-          "title": "Excalidraw Whiteboard"
-        },
-        {
-          "cat": "admin",
-          "end": "11:03",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "10:58",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "11:07",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "11:05",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "11:10",
-          "note": "google.com",
-          "src": "macos",
-          "start": "11:08",
-          "title": "hurdels for unit - Google Search"
-        },
-        {
-          "cat": "writing",
-          "end": "11:16",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "11:11",
-          "title": "europe-trip-itinerary-v2 - Google Sheets"
-        },
-        {
-          "cat": "personal",
-          "end": "11:35",
-          "note": "primevideo.com",
-          "src": "macos",
-          "start": "11:33",
-          "title": "Prime Video: Watch movies, TV shows, sports, and live TV"
-        },
-        {
-          "cat": "personal",
-          "end": "11:38",
-          "note": "clubmed.com.au",
-          "src": "macos",
-          "start": "11:36",
-          "title": "Pragelato Sestriere, Italy All-Inclusive Club Med Ski Resort"
-        },
-        {
-          "cat": "personal",
-          "end": "11:45",
-          "note": "flights.booking.com",
-          "src": "macos",
-          "start": "11:43",
-          "title": "搜索航班：巴塞罗那 – 都灵 - Booking.com"
-        },
-        {
-          "cat": "writing",
-          "end": "11:51",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "11:45",
-          "title": "europe-trip-itinerary-v2 - Google Sheets"
-        },
-        {
-          "cat": "writing",
-          "end": "12:03",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "11:58",
-          "title": "europe-trip-itinerary-v2 - Google Sheets"
-        },
-        {
-          "cat": "writing",
-          "end": "14:10",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "14:08",
-          "title": "europe-trip-itinerary-v2 - Google Sheets"
-        },
-        {
+          "start": "09:07",
+          "end": "09:27",
           "cat": "coding",
-          "end": "14:11",
-          "note": "colab.research.google.com",
-          "src": "macos",
-          "start": "14:10",
-          "title": "circuit_tracing_tutorial.ipynb - Colab"
-        },
-        {
-          "cat": "admin",
-          "end": "14:17",
-          "note": "schmidtsciences.smapply.io",
-          "src": "macos",
-          "start": "14:11",
-          "title": "Scaling AI Safety for a Multi-Agent World - Schmidt Sciences"
-        },
-        {
-          "cat": "personal",
-          "end": "14:27",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "14:24",
-          "title": "(15) YouTube"
-        },
-        {
-          "cat": "writing",
-          "end": "14:31",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "14:30",
-          "title": "europe-trip-itinerary-v2 - Google Sheets"
-        },
-        {
-          "cat": "admin",
-          "end": "14:37",
-          "note": "secure.booking.com",
-          "src": "macos",
-          "start": "14:35",
-          "title": "付款"
-        },
-        {
-          "cat": "personal",
-          "end": "15:07",
-          "note": "au.trip.com",
-          "src": "macos",
-          "start": "15:01",
-          "title": "Flights from Barcelona to Turin | Trip.com"
-        },
-        {
-          "cat": "personal",
-          "end": "15:08",
-          "note": "clubmed.com.au",
-          "src": "macos",
-          "start": "15:07",
-          "title": "Pragelato Sestriere, Italy All-Inclusive Club Med Ski Resort"
-        },
-        {
-          "cat": "personal",
-          "end": "15:14",
-          "note": "clubmed.com.au",
-          "src": "macos",
-          "start": "15:08",
-          "title": "Pragelato Sestriere, Italy All-Inclusive Club Med Ski Resort"
-        },
-        {
-          "cat": "personal",
-          "end": "15:18",
-          "note": "thetrainline.com",
-          "src": "macos",
-          "start": "15:14",
-          "title": "Trainline: Train tickets, travel information, train times an"
-        },
-        {
-          "cat": "personal",
-          "end": "15:24",
-          "note": "thetrainline.com",
-          "src": "macos",
-          "start": "15:18",
-          "title": "Trainline: Train tickets, travel information, train times an"
-        },
-        {
-          "cat": "personal",
-          "end": "15:29",
-          "note": "thetrainline.com",
-          "src": "macos",
-          "start": "15:27",
-          "title": "Trainline: Train tickets, travel information, train times an"
-        },
-        {
-          "cat": "admin",
-          "end": "15:32",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "15:29",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "writing",
-          "end": "15:36",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "15:32",
-          "title": "europe-trip-itinerary-v2 - Google Sheets"
-        },
-        {
-          "cat": "personal",
-          "end": "15:44",
-          "note": "thetrainline.com",
-          "src": "macos",
-          "start": "15:42",
-          "title": "Trainline : Search, Compare & Buy Cheap Train Tickets"
-        },
-        {
-          "cat": "personal",
-          "end": "15:53",
-          "note": "thetrainline.com",
-          "src": "macos",
-          "start": "15:47",
-          "title": "Search Results | Trainline"
-        },
-        {
-          "cat": "personal",
-          "end": "15:58",
-          "note": "au.trip.com",
-          "src": "macos",
-          "start": "15:53",
-          "title": "Flights from Turin to Barcelona | Trip.com"
-        },
-        {
-          "cat": "personal",
-          "end": "16:10",
-          "note": "au.trip.com",
-          "src": "macos",
-          "start": "16:05",
-          "title": "Flights from Turin to Barcelona | Trip.com"
-        },
-        {
-          "cat": "personal",
-          "end": "16:20",
-          "note": "au.trip.com",
-          "src": "macos",
-          "start": "16:14",
-          "title": "Flights from Turin to Barcelona | Trip.com"
-        },
-        {
-          "cat": "personal",
-          "end": "16:26",
-          "note": "clubmed.com.au",
-          "src": "macos",
-          "start": "16:25",
-          "title": "Transfer"
-        },
-        {
-          "cat": "admin",
-          "end": "16:27",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "16:26",
-          "title": "Outlook"
-        },
-        {
-          "cat": "personal",
-          "end": "17:29",
-          "note": "au.trip.com",
-          "src": "macos",
-          "start": "17:27",
-          "title": "Barcelona Hotels - Where to stay in Barcelona | Trip.com"
-        },
-        {
-          "cat": "admin",
-          "end": "17:30",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "17:29",
-          "title": "Inbox (3,356) - ada.ren.cn@gmail.com - Gmail"
-        },
-        {
-          "cat": "admin",
-          "end": "17:33",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "17:31",
-          "title": "Inbox (3,362) - ada.ren.cn@gmail.com - Gmail"
-        },
-        {
-          "cat": "admin",
-          "end": "17:41",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "17:37",
-          "title": "Inbox (3,362) - ada.ren.cn@gmail.com - Gmail"
-        },
-        {
-          "cat": "personal",
-          "end": "20:42",
-          "note": "booking.com",
-          "src": "macos",
-          "start": "20:40",
-          "title": "搜索_酒店__酒店查询_Booking.com缤客"
-        },
-        {
-          "cat": "admin",
-          "end": "20:45",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "20:42",
-          "title": "Outlook"
-        },
-        {
-          "cat": "personal",
-          "end": "20:46",
-          "note": "booking.com",
-          "src": "macos",
-          "start": "20:45",
-          "title": "搜索_酒店__酒店查询_Booking.com缤客"
-        },
-        {
-          "cat": "personal",
-          "end": "20:51",
-          "note": "booking.com",
-          "src": "macos",
-          "start": "20:49",
-          "title": "马西莫达则格里奥贝托亚酒店，罗马（2027最新房价）"
-        },
-        {
-          "cat": "personal",
-          "end": "20:52",
-          "note": "booking.com",
-          "src": "macos",
-          "start": "20:51",
-          "title": "The Rome EDITION，罗马（2027最新房价）"
-        },
-        {
-          "cat": "personal",
-          "end": "20:55",
-          "note": "booking.com",
-          "src": "macos",
-          "start": "20:54",
-          "title": "自由精品酒店，罗马（2027最新房价）"
-        },
-        {
-          "cat": "personal",
-          "end": "21:01",
-          "note": "passport.ctrip.com",
-          "src": "macos",
-          "start": "20:59",
-          "title": "登录首页"
-        },
-        {
-          "cat": "personal",
-          "end": "21:37",
-          "note": "passport.ctrip.com",
-          "src": "macos",
-          "start": "21:35",
-          "title": "登录首页"
-        },
-        {
-          "cat": "personal",
-          "end": "21:40",
-          "note": "ctrip.com",
-          "src": "macos",
-          "start": "21:38",
-          "title": "携程旅行网:酒店预订,机票预订查询,旅游度假,商旅管理"
-        },
-        {
-          "cat": "personal",
-          "end": "21:43",
-          "note": "flights.ctrip.com",
-          "src": "macos",
-          "start": "21:41",
-          "title": "订单填写页-国际机票查询-国际航班预订-国际机票价格-国际特价机票-携程国际机票预订"
-        },
-        {
-          "cat": "personal",
-          "end": "21:46",
-          "note": "flights.ctrip.com",
-          "src": "macos",
-          "start": "21:43",
-          "title": "【携程机票】飞机票查询,机票预订,机票价格查询,打折特价机票"
-        },
-        {
-          "cat": "personal",
-          "end": "21:50",
-          "note": "flights.ctrip.com",
-          "src": "macos",
-          "start": "21:46",
-          "title": "悉尼(澳大利亚)出发机票预订-悉尼(澳大利亚)出发多程机票查询【携程国际机票】"
-        },
-        {
-          "cat": "personal",
-          "end": "21:56",
-          "note": "flights.ctrip.com",
-          "src": "macos",
-          "start": "21:50",
-          "title": "订单填写页-国际机票查询-国际航班预订-国际机票价格-国际特价机票-携程国际机票预订"
-        },
-        {
-          "cat": "personal",
-          "end": "22:01",
-          "note": "secure.ctrip.com",
-          "src": "macos",
-          "start": "21:59",
-          "title": "安全支付"
-        },
-        {
-          "cat": "personal",
-          "end": "22:06",
-          "note": "flights.ctrip.com",
-          "src": "macos",
-          "start": "22:01",
-          "title": "【携程机票】飞机票查询,机票预订,机票价格查询,打折特价机票"
-        }
-      ],
-      "key": "2026-11-3",
-      "logged": 151,
-      "ratio": 0.17133321799487758,
-      "real": 26,
-      "stats": {
-        "contextSwitches": 19,
-        "justOneMoreThing": 0,
-        "longestFocus": "14m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Wednesday, November 4",
-      "dateShort": "Wed, Nov 4",
-      "dayEnd": "21:05",
-      "dayNum": 4,
-      "dayStart": "10:07",
-      "deep": 151,
-      "dow": 3,
-      "events": [
-        {
-          "cat": "personal",
-          "end": "10:08",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "10:07",
-          "title": "(15) TamaGPT - YouTube"
-        },
-        {
-          "cat": "personal",
-          "end": "10:12",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "10:09",
-          "title": "(15) Qodo brings company context into Codex code review - Yo"
-        },
-        {
-          "cat": "personal",
-          "end": "10:19",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "10:12",
-          "title": "(15) ChatGPT Voice is now in Finances - YouTube"
-        },
-        {
-          "cat": "personal",
-          "end": "10:23",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "10:19",
-          "title": "(15) OpenAI - YouTube"
-        },
-        {
-          "cat": "personal",
-          "end": "10:25",
-          "note": "coinbase.com",
-          "src": "macos",
-          "start": "10:24",
-          "title": "Coinbase Australia - Buy & Sell Bitcoin, Ethereum, and more "
-        },
-        {
-          "cat": "admin",
-          "end": "10:29",
-          "note": "secure.booking.com",
-          "src": "macos",
-          "start": "10:26",
-          "title": "Booking.com: 确认"
-        },
-        {
-          "cat": "writing",
-          "end": "10:35",
-          "note": "file:///Users/ada/Documents/%E4%BA%94%E5",
-          "src": "macos",
-          "start": "10:34",
-          "title": "Statements20260731.pdf"
-        },
-        {
-          "cat": "admin",
-          "end": "10:38",
-          "note": "commbank.com.au",
-          "src": "macos",
-          "start": "10:37",
-          "title": "Netbank - Statements"
-        },
-        {
-          "cat": "writing",
-          "end": "10:44",
-          "note": "file:///Users/ada/Documents/%E4%BA%94%E5",
-          "src": "macos",
-          "start": "10:41",
-          "title": "italy-checklist-feb.pdf"
-        },
-        {
-          "cat": "writing",
-          "end": "10:47",
-          "note": "file:///Users/ada/Library/Mobile%20Docum",
-          "src": "macos",
-          "start": "10:46",
-          "title": "Ethan Frome"
-        },
-        {
-          "cat": "writing",
-          "end": "10:48",
-          "note": "file:///Users/ada/Library/Mobile%20Docum",
-          "src": "macos",
-          "start": "10:47",
-          "title": "annotated-530793784_%20530734684-1.pdf"
-        },
-        {
-          "cat": "admin",
-          "end": "11:00",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "10:50",
-          "title": "My home | iLearn"
-        },
-        {
-          "cat": "writing",
-          "end": "11:10",
-          "note": "file:///Users/ada/Documents/%E4%BA%94%E5",
-          "src": "macos",
-          "start": "11:08",
-          "title": "Macquarie University to Melbourne VIC, Australia - Google Ma"
-        },
-        {
-          "cat": "admin",
-          "end": "11:12",
-          "note": "iprint.mq.edu.au:9443",
-          "src": "macos",
-          "start": "11:10",
-          "title": "Dashboard"
-        },
-        {
-          "cat": "admin",
-          "end": "11:13",
-          "note": "commbank.com.au",
-          "src": "macos",
-          "start": "11:12",
-          "title": "NetBank - CommBank"
-        },
-        {
-          "cat": "admin",
-          "end": "11:16",
-          "note": "sport.mq.edu.au",
-          "src": "macos",
-          "start": "11:14",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
-        },
-        {
-          "cat": "admin",
-          "end": "11:20",
-          "note": "commbank.com.au",
-          "src": "macos",
-          "start": "11:17",
-          "title": "NetBank - Transfers & BPAY"
-        },
-        {
-          "cat": "writing",
-          "end": "11:22",
-          "note": "drive.google.com",
-          "src": "macos",
-          "start": "11:20",
-          "title": "South Europe 2026 - Google Drive"
-        },
-        {
-          "cat": "research",
-          "end": "11:27",
-          "note": "grok.com",
-          "src": "macos",
-          "start": "11:25",
-          "title": "Automations - Grok"
-        },
-        {
-          "cat": "research",
-          "end": "11:29",
-          "note": "grok.com",
-          "src": "macos",
-          "start": "11:28",
-          "title": "Automations - Grok"
-        },
-        {
-          "cat": "admin",
-          "end": "11:33",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "11:32",
-          "title": "Inbox (3,380) - ada.ren.cn@gmail.com - Gmail"
-        },
-        {
-          "cat": "admin",
-          "end": "11:40",
-          "note": "fastcover.com.au",
-          "src": "macos",
-          "start": "11:35",
-          "title": "Fast Cover Quote Q66446668"
-        },
-        {
-          "cat": "writing",
-          "end": "11:42",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "11:40",
-          "title": "europe-trip-itinerary-v2 - Google Sheets"
-        },
-        {
-          "cat": "writing",
-          "end": "11:46",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "11:42",
-          "title": "europe-trip-itinerary-v2 - Google Sheets"
-        },
-        {
-          "cat": "admin",
-          "end": "11:49",
-          "note": "iprint.mq.edu.au:9443",
-          "src": "macos",
-          "start": "11:46",
-          "title": "Login to YSoft SafeQ 6"
-        },
-        {
-          "cat": "admin",
-          "end": "11:51",
-          "note": "iprint.mq.edu.au:9443",
-          "src": "macos",
-          "start": "11:50",
-          "title": "Login to YSoft SafeQ 6"
-        },
-        {
-          "cat": "writing",
-          "end": "11:54",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "11:52",
-          "title": "europe-trip-itinerary-v2 - Google Sheets"
-        },
-        {
-          "cat": "admin",
-          "end": "12:00",
-          "note": "travel.allianz.com.au",
-          "src": "macos",
-          "start": "11:58",
-          "title": "Allianz Travel Insurance"
-        },
-        {
-          "cat": "research",
-          "end": "12:01",
-          "note": "cooperativeai.com",
-          "src": "macos",
-          "start": "12:00",
-          "title": "New Report: Multi-Agent Risks from Advanced AI"
-        },
-        {
-          "cat": "research",
-          "end": "12:10",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "12:03",
-          "title": "2502.14143v1.pdf"
-        },
-        {
-          "cat": "admin",
-          "end": "12:12",
-          "note": "travel.allianz.com.au",
-          "src": "macos",
-          "start": "12:11",
-          "title": "Allianz Travel Insurance"
-        },
-        {
-          "cat": "admin",
-          "end": "13:18",
-          "note": "travel.allianz.com.au",
-          "src": "macos",
-          "start": "13:15",
-          "title": "Allianz Travel Insurance"
-        },
-        {
-          "cat": "writing",
-          "end": "13:30",
-          "note": "file:///Users/ada/Documents/%E4%BA%94%E5",
-          "src": "macos",
-          "start": "13:29",
-          "title": "Certificate of Insurance.pdf"
-        },
-        {
-          "cat": "research",
-          "end": "13:33",
-          "note": "com.apple.Preview",
-          "src": "macos",
-          "start": "13:31",
-          "title": "Preview"
-        },
-        {
-          "cat": "admin",
-          "end": "13:40",
-          "note": "iprint.mq.edu.au:9443",
-          "src": "macos",
-          "start": "13:36",
-          "title": "Upload job"
-        },
-        {
-          "cat": "admin",
-          "end": "13:42",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "13:41",
-          "title": "Inbox (3,380) - ada.ren.cn@gmail.com - Gmail"
-        },
-        {
-          "cat": "admin",
-          "end": "13:48",
-          "note": "iprint.mq.edu.au:9443",
-          "src": "macos",
-          "start": "13:42",
-          "title": "Upload job"
-        },
-        {
-          "cat": "admin",
-          "end": "13:55",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "13:54",
-          "title": "Outlook"
-        },
-        {
-          "cat": "personal",
-          "end": "14:02",
-          "note": "booking.com",
-          "src": "macos",
-          "start": "14:00",
-          "title": "Radisson Blu 1882 Hotel, Barcelona Sagrada Familia，巴塞罗那（2027"
-        },
-        {
-          "cat": "admin",
-          "end": "14:07",
-          "note": "iprint.mq.edu.au:9443",
-          "src": "macos",
-          "start": "14:05",
-          "title": "Upload job"
-        },
-        {
-          "cat": "writing",
-          "end": "14:25",
-          "note": "drive.google.com",
-          "src": "macos",
-          "start": "14:18",
-          "title": "accomodation and transportation - Google Drive"
-        },
-        {
-          "cat": "admin",
-          "end": "14:28",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "14:25",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "14:44",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "14:28",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "admin",
-          "end": "14:49",
-          "note": "google.com",
-          "src": "macos",
-          "start": "14:44",
-          "title": "macquarie university address - Google Search"
-        },
-        {
-          "cat": "admin",
-          "end": "15:15",
-          "note": "secure.booking.com",
-          "src": "macos",
-          "start": "14:52",
-          "title": "Booking.com: Confirmation"
-        },
-        {
-          "cat": "coding",
-          "end": "15:21",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "15:15",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "15:23",
-          "note": "65 hits",
           "src": "claude",
-          "start": "15:21",
-          "title": "Claude session · ada"
+          "title": "Claude session · bench",
+          "note": "18 hits"
         },
         {
+          "start": "09:39",
+          "end": "10:01",
           "cat": "coding",
-          "end": "15:25",
-          "note": "65 hits",
           "src": "claude",
-          "start": "15:23",
-          "title": "Claude session · ada"
+          "title": "Claude session · bench",
+          "note": "325 hits"
         },
         {
-          "cat": "research",
-          "end": "15:26",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "15:25",
-          "title": "Algorithmic Collusion by Large Language Models"
-        },
-        {
-          "cat": "research",
-          "end": "15:34",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "15:26",
-          "title": "Algorithmic Collusion by Large Language Models"
-        },
-        {
-          "cat": "coding",
-          "end": "16:02",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "15:34",
-          "title": "VSCode"
-        },
-        {
-          "cat": "admin",
-          "end": "16:04",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "16:03",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "coding",
-          "end": "16:09",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "16:04",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "16:30",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "16:20",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "16:36",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "16:31",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "16:38",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "16:36",
-          "title": "VSCode"
-        },
-        {
-          "cat": "research",
-          "end": "16:40",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "16:38",
-          "title": "Algorithmic Collusion by Large Language Models"
-        },
-        {
-          "cat": "admin",
-          "end": "16:41",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "16:40",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "16:54",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "16:41",
-          "title": "Outlook"
-        },
-        {
-          "cat": "coding",
-          "end": "17:15",
-          "note": "desmos.com",
-          "src": "macos",
-          "start": "16:54",
-          "title": "y=e^x | Desmos"
-        },
-        {
-          "cat": "coding",
-          "end": "18:48",
-          "note": "desmos.com",
-          "src": "macos",
-          "start": "18:38",
-          "title": "y=e^x | Desmos"
-        },
-        {
-          "cat": "admin",
-          "end": "18:52",
-          "note": "schmidtsciences.smapply.io",
-          "src": "macos",
-          "start": "18:50",
-          "title": "Scaling AI Safety for a Multi-Agent World - Schmidt Sciences"
-        },
-        {
-          "cat": "research",
-          "end": "19:01",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "18:55",
-          "title": "Which Agent Causes Task Failures and When? On Automated Fail"
-        },
-        {
-          "cat": "admin",
-          "end": "19:02",
-          "note": "iprint.mq.edu.au:9443",
-          "src": "macos",
-          "start": "19:01",
-          "title": "Upload job"
-        },
-        {
-          "cat": "admin",
-          "end": "19:04",
-          "note": "iprint.mq.edu.au:9443",
-          "src": "macos",
-          "start": "19:02",
-          "title": "Dashboard"
-        },
-        {
-          "cat": "research",
-          "end": "20:30",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "20:29",
-          "title": "[2601.09923] CaMeLs Can Use Computers Too: System-level Secu"
-        },
-        {
-          "cat": "personal",
-          "end": "20:39",
-          "note": "reddit.com",
-          "src": "macos",
-          "start": "20:37",
-          "title": "Schengen Visa Italian Consulate of Sydney Experience : r/Sch"
-        },
-        {
-          "cat": "admin",
-          "end": "20:41",
-          "note": "google.com",
-          "src": "macos",
-          "start": "20:40",
-          "title": "sydney italy schengen visa where to submit documents - Googl"
-        },
-        {
-          "cat": "writing",
-          "end": "21:00",
-          "note": "file:///Users/ada/Documents/%E4%BA%94%E5",
-          "src": "macos",
-          "start": "20:58",
-          "title": "Regulation (EU) 2023/2667 of the European Parliament and of "
-        },
-        {
-          "cat": "admin",
-          "end": "21:05",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "21:00",
-          "title": "Google Translate"
-        }
-      ],
-      "key": "2026-11-4",
-      "logged": 295,
-      "ratio": 0.5108883167017059,
-      "real": 151,
-      "stats": {
-        "contextSwitches": 39,
-        "justOneMoreThing": 4,
-        "longestFocus": "47m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Thursday, November 5",
-      "dateShort": "Thu, Nov 5",
-      "dayEnd": "10:02",
-      "dayNum": 5,
-      "dayStart": "07:52",
-      "deep": 52,
-      "dow": 4,
-      "events": [
-        {
-          "cat": "admin",
-          "end": "07:56",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "07:52",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "meeting",
-          "end": "09:39",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "09:00",
-          "title": "xos"
-        },
-        {
-          "cat": "meeting",
-          "end": "09:48",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "09:43",
-          "title": "xos"
-        },
-        {
-          "cat": "meeting",
-          "end": "10:02",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "09:55",
-          "title": "xos"
-        }
-      ],
-      "key": "2026-11-5",
-      "logged": 56,
-      "ratio": 0.9283154121863799,
-      "real": 52,
-      "stats": {
-        "contextSwitches": 1,
-        "justOneMoreThing": 0,
-        "longestFocus": "52m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Friday, November 6",
-      "dateShort": "Fri, Nov 6",
-      "dayEnd": "19:50",
-      "dayNum": 6,
-      "dayStart": "09:36",
-      "deep": 53,
-      "dow": 5,
-      "events": [
-        {
-          "cat": "admin",
-          "end": "09:41",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "09:36",
-          "title": "Outlook"
-        },
-        {
-          "cat": "personal",
-          "end": "09:43",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "09:41",
-          "title": "(17) GPT-Image-2.6: Faster image generation with Flare and S"
-        },
-        {
-          "cat": "writing",
-          "end": "09:47",
-          "note": "file:///Users/ada/Documents/%E4%BA%94%E5",
-          "src": "macos",
-          "start": "09:44",
-          "title": "OMNI"
-        },
-        {
-          "cat": "admin",
-          "end": "09:50",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "09:48",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "09:57",
-          "note": "sport.mq.edu.au",
-          "src": "macos",
-          "start": "09:52",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
-        },
-        {
-          "cat": "admin",
-          "end": "10:09",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "09:58",
-          "title": "Preview question: Project descriptions: identify learning ty"
-        },
-        {
-          "cat": "research",
-          "end": "10:11",
-          "note": "adaren100.github.io",
-          "src": "macos",
-          "start": "10:10",
-          "title": "How a PhD Can Survive? | Ada's Notes"
-        },
-        {
-          "cat": "research",
-          "end": "10:13",
-          "note": "adaren100.github.io",
-          "src": "macos",
-          "start": "10:11",
-          "title": "Posts | Ada's Notes"
-        },
-        {
-          "cat": "admin",
-          "end": "10:23",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "10:20",
-          "title": "Editing a Multiple choice question | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "10:25",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "10:24",
-          "title": "Preview question: Money to the cent: modeling choice | iLear"
-        },
-        {
-          "cat": "admin",
-          "end": "10:28",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "10:25",
-          "title": "Preview question: Only categorical nominal bundle | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "10:34",
-          "note": "content.ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "10:33",
-          "title": "week1_combined.pdf"
-        },
-        {
-          "cat": "admin",
-          "end": "10:37",
-          "note": "content.ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "10:36",
-          "title": "COMP2200: Week 2"
-        },
-        {
-          "cat": "admin",
-          "end": "10:40",
-          "note": "content.ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "10:38",
-          "title": "COMP2200: Week 3"
-        },
-        {
-          "cat": "admin",
-          "end": "10:48",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "10:44",
-          "title": "Preview question: Choose model and metric: TF-IDF sentiment "
-        },
-        {
-          "cat": "admin",
-          "end": "11:09",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "10:55",
-          "title": "Preview question: Cross-validation and StandardScaler | iLea"
-        },
-        {
-          "cat": "admin",
-          "end": "11:19",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "11:13",
-          "title": "Edit questions | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "11:21",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "11:19",
-          "title": "Edit questions | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "11:33",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "11:24",
-          "title": "Preview question: 5-fold CV usage count | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "11:36",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "11:34",
-          "title": "Edit questions | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "11:45",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "11:43",
-          "title": "Preview question: CLT: core statement 1 | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "11:48",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "11:46",
-          "title": "Edit questions | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "11:55",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "11:53",
-          "title": "Edit questions | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "12:12",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "12:07",
-          "title": "Preview question: Visualisation V5: Library for least-square"
-        },
-        {
-          "cat": "admin",
-          "end": "13:13",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "13:06",
-          "title": "Preview question: Visualisation V5: Library for least-square"
-        },
-        {
-          "cat": "admin",
-          "end": "13:22",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "13:18",
-          "title": "Preview question: concept 5 | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "13:28",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "13:23",
-          "title": "Outlook"
-        },
-        {
-          "cat": "meeting",
-          "end": "13:34",
-          "note": "com.microsoft.teams2",
-          "src": "macos",
-          "start": "13:28",
-          "title": "teams2"
-        },
-        {
-          "cat": "admin",
-          "end": "13:35",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "13:34",
-          "title": "Outlook"
-        },
-        {
-          "cat": "coding",
-          "end": "13:48",
-          "note": "apps.powerapps.com",
-          "src": "macos",
-          "start": "13:37",
-          "title": "FSE Teaching Associate EOI - Power Apps"
-        },
-        {
-          "cat": "meeting",
-          "end": "13:56",
-          "note": "com.microsoft.teams2",
-          "src": "macos",
-          "start": "13:53",
-          "title": "teams2"
-        },
-        {
-          "cat": "admin",
-          "end": "14:03",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "13:56",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "14:11",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "14:04",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "14:21",
-          "note": "content.ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "14:12",
-          "title": "COMP2200/COMP6200 MQ Slides Template"
-        },
-        {
-          "cat": "admin",
-          "end": "14:23",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "14:21",
-          "title": "Preview question: concept 7 | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "14:29",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "14:27",
-          "title": "Edit questions | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "14:35",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "14:33",
-          "title": "Preview question: centroid_7 | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "14:53",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "14:50",
-          "title": "Preview question: KNN-Q6 — 3NN (Manhattan) | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "14:55",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "14:54",
-          "title": "Edit questions | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "15:00",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "14:58",
-          "title": "Preview question: KNN-Q6 — 3NN (Manhattan) | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "15:03",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "15:01",
-          "title": "Preview question: PCA Statements-3 | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "15:18",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "15:04",
-          "title": "Edit questions | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "15:23",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "15:22",
-          "title": "Preview question: PCA Statements-3 | iLearn"
-        },
-        {
-          "cat": "research",
-          "end": "15:26",
-          "note": "pmc.ncbi.nlm.nih.gov",
-          "src": "macos",
-          "start": "15:23",
-          "title": "Principal component analysis: a review and recent developmen"
-        },
-        {
-          "cat": "admin",
-          "end": "15:29",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "15:28",
-          "title": "Edit questions | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "15:33",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "15:31",
-          "title": "Preview question: calculate stats 6 | iLearn"
-        },
-        {
-          "cat": "coding",
-          "end": "15:42",
-          "note": "colab.research.google.com",
-          "src": "macos",
-          "start": "15:41",
-          "title": "Untitled0.ipynb - Colab"
-        },
-        {
-          "cat": "coding",
-          "end": "15:47",
-          "note": "colab.research.google.com",
-          "src": "macos",
-          "start": "15:46",
-          "title": "Untitled0.ipynb - Colab"
-        },
-        {
-          "cat": "coding",
-          "end": "15:56",
-          "note": "colab.research.google.com",
-          "src": "macos",
-          "start": "15:54",
-          "title": "Untitled0.ipynb - Colab"
-        },
-        {
-          "cat": "coding",
-          "end": "15:58",
-          "note": "colab.research.google.com",
-          "src": "macos",
-          "start": "15:56",
-          "title": "Untitled0.ipynb - Colab"
-        },
-        {
-          "cat": "coding",
-          "end": "16:00",
-          "note": "colab.research.google.com",
-          "src": "macos",
-          "start": "15:59",
-          "title": "Untitled0.ipynb - Colab"
-        },
-        {
-          "cat": "coding",
-          "end": "16:02",
-          "note": "colab.research.google.com",
-          "src": "macos",
-          "start": "16:01",
-          "title": "Untitled0.ipynb - Colab"
-        },
-        {
-          "cat": "admin",
-          "end": "16:05",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "16:03",
-          "title": "COMP2200_SHFYR_2026_ALL_U| / COMP6200: Questions about the F"
-        },
-        {
-          "cat": "coding",
-          "end": "16:07",
-          "note": "colab.research.google.com",
-          "src": "macos",
-          "start": "16:05",
-          "title": "Untitled0.ipynb - Colab"
-        },
-        {
-          "cat": "admin",
-          "end": "16:13",
-          "note": "content.ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "16:12",
-          "title": "COMP2200/COMP6200 MQ Slides Template"
-        },
-        {
-          "cat": "coding",
-          "end": "16:14",
-          "note": "colab.research.google.com",
-          "src": "macos",
-          "start": "16:13",
-          "title": "Untitled0.ipynb - Colab"
-        },
-        {
-          "cat": "coding",
-          "end": "16:17",
-          "note": "colab.research.google.com",
-          "src": "macos",
-          "start": "16:15",
-          "title": "Untitled0.ipynb - Colab"
-        },
-        {
-          "cat": "admin",
-          "end": "16:20",
-          "note": "content.ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "16:17",
-          "title": "COMP2200/COMP6200 MQ Slides Template"
-        },
-        {
-          "cat": "admin",
-          "end": "16:26",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "16:23",
-          "title": "Editing quiz: Final Exam | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "16:31",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "16:28",
-          "title": "Preview question: Supervised learning - RF 4 | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "16:37",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "16:33",
-          "title": "Preview question: Supervised learning - KNN | iLearn"
-        },
-        {
-          "cat": "writing",
-          "end": "16:40",
-          "note": "excalidraw.com",
-          "src": "macos",
-          "start": "16:37",
-          "title": "Excalidraw Whiteboard"
-        },
-        {
-          "cat": "coding",
-          "end": "16:47",
-          "note": "colab.research.google.com",
-          "src": "macos",
-          "start": "16:45",
-          "title": "Untitled0.ipynb - Colab"
-        },
-        {
-          "cat": "meeting",
-          "end": "16:51",
-          "note": "com.microsoft.teams2",
-          "src": "macos",
-          "start": "16:48",
-          "title": "teams2"
-        },
-        {
-          "cat": "admin",
-          "end": "16:53",
-          "note": "content.ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "16:51",
-          "title": "COMP2200/COMP6200 MQ Slides Template"
-        },
-        {
-          "cat": "meeting",
-          "end": "16:54",
-          "note": "com.microsoft.teams2",
-          "src": "macos",
-          "start": "16:53",
-          "title": "teams2"
-        },
-        {
-          "cat": "admin",
-          "end": "16:55",
-          "note": "content.ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "16:54",
-          "title": "COMP2200/COMP6200 MQ Slides Template"
-        },
-        {
-          "cat": "meeting",
-          "end": "19:23",
-          "note": "com.microsoft.teams2",
-          "src": "macos",
-          "start": "19:20",
-          "title": "teams2"
-        },
-        {
-          "cat": "admin",
-          "end": "19:38",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "19:36",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "19:40",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "19:38",
-          "title": "Editing quiz: Final Exam | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "19:44",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "19:40",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "19:50",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "19:46",
-          "title": "Outlook"
-        }
-      ],
-      "key": "2026-11-6",
-      "logged": 238,
-      "ratio": 0.22282952786660407,
-      "real": 53,
-      "stats": {
-        "contextSwitches": 26,
-        "justOneMoreThing": 5,
-        "longestFocus": "14m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Saturday, November 7",
-      "dateShort": "Sat, Nov 7",
-      "dayEnd": "13:46",
-      "dayNum": 7,
-      "dayStart": "10:03",
-      "deep": 103,
-      "dow": 6,
-      "events": [
-        {
-          "cat": "admin",
-          "end": "10:04",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "10:03",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "10:12",
-          "note": "sport.mq.edu.au",
-          "src": "macos",
-          "start": "10:07",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
-        },
-        {
-          "cat": "research",
-          "end": "10:33",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "10:12",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "10:48",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "10:34",
-          "title": "zotero"
-        },
-        {
-          "cat": "admin",
-          "end": "10:53",
-          "note": "google.com",
-          "src": "macos",
-          "start": "10:51",
-          "title": "GAIA - Google Search"
-        },
-        {
-          "cat": "research",
-          "end": "11:03",
-          "note": "huggingface.co",
-          "src": "macos",
-          "start": "10:57",
-          "title": "gaia-benchmark/GAIA · Data Studio · Datasets at Hugging Face"
-        },
-        {
-          "cat": "admin",
-          "end": "11:07",
-          "note": "originenergy.com.au",
-          "src": "macos",
-          "start": "11:04",
-          "title": "Bills and payments - Origin Energy"
-        },
-        {
-          "cat": "coding",
-          "end": "11:11",
-          "note": "github.com",
-          "src": "macos",
-          "start": "11:08",
-          "title": "GitHub - mingyin1/Agents_Failure_Attribution: Benchmark for "
-        },
-        {
-          "cat": "admin",
-          "end": "11:20",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "11:12",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "research",
-          "end": "11:47",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "11:23",
-          "title": "zotero"
-        },
-        {
-          "cat": "writing",
-          "end": "11:52",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "11:49",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "11:55",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "11:52",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "research",
-          "end": "12:03",
-          "note": "bom.gov.au",
-          "src": "macos",
-          "start": "11:56",
-          "title": "Sydney, New South Wales | The Bureau of Meteorology"
-        },
-        {
-          "cat": "research",
-          "end": "13:09",
-          "note": "bom.gov.au",
-          "src": "macos",
-          "start": "13:04",
-          "title": "Sydney, New South Wales | The Bureau of Meteorology"
-        },
-        {
-          "cat": "research",
-          "end": "13:20",
-          "note": "bom.gov.au",
-          "src": "macos",
-          "start": "13:13",
-          "title": "Sydney, New South Wales | The Bureau of Meteorology"
-        },
-        {
-          "cat": "research",
-          "end": "13:29",
-          "note": "bom.gov.au",
-          "src": "macos",
-          "start": "13:24",
-          "title": "Sydney, New South Wales | The Bureau of Meteorology"
-        },
-        {
-          "cat": "research",
-          "end": "13:46",
-          "note": "bom.gov.au",
-          "src": "macos",
-          "start": "13:41",
-          "title": "Sydney, New South Wales | The Bureau of Meteorology"
-        }
-      ],
-      "key": "2026-11-7",
-      "logged": 121,
-      "ratio": 0.8471850382078026,
-      "real": 103,
-      "stats": {
-        "contextSwitches": 9,
-        "justOneMoreThing": 3,
-        "longestFocus": "58m",
-        "tabsOpened": 0
-      },
-      "weekend": true
-    },
-    {
-      "dateLong": "Sunday, November 8",
-      "dateShort": "Sun, Nov 8",
-      "dayEnd": "11:57",
-      "dayNum": 8,
-      "dayStart": "10:25",
-      "deep": 70,
-      "dow": 0,
-      "events": [
-        {
-          "cat": "admin",
-          "end": "10:32",
-          "note": "google.com",
-          "src": "macos",
-          "start": "10:25",
-          "title": "chatswood street market opening hours - Google Search"
-        },
-        {
-          "cat": "research",
-          "end": "10:37",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "10:32",
-          "title": "MI9: An Integrated Runtime Governance Framework for Agentic "
-        },
-        {
-          "cat": "admin",
-          "end": "10:40",
-          "note": "google.com",
-          "src": "macos",
-          "start": "10:37",
-          "title": "barclays - Google Search"
-        },
-        {
-          "cat": "research",
-          "end": "10:49",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "10:40",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "11:02",
-          "note": "openreview.net",
-          "src": "macos",
-          "start": "11:00",
-          "title": "Juan Ren | OpenReview"
-        },
-        {
-          "cat": "research",
-          "end": "11:05",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "11:02",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "11:57",
-          "note": "openreview.net",
-          "src": "macos",
-          "start": "11:05",
-          "title": "Juan Ren | OpenReview"
-        }
-      ],
-      "key": "2026-11-8",
-      "logged": 81,
-      "ratio": 0.8724825231553373,
-      "real": 70,
-      "stats": {
-        "contextSwitches": 3,
-        "justOneMoreThing": 1,
-        "longestFocus": "1h 6m",
-        "tabsOpened": 0
-      },
-      "weekend": true
-    },
-    {
-      "dateLong": "Monday, November 9",
-      "dateShort": "Mon, Nov 9",
-      "dayEnd": "18:06",
-      "dayNum": 9,
-      "dayStart": "10:02",
-      "deep": 195,
-      "dow": 1,
-      "events": [
-        {
-          "cat": "admin",
-          "end": "10:03",
-          "note": "sport.mq.edu.au",
-          "src": "macos",
-          "start": "10:02",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
-        },
-        {
-          "cat": "research",
-          "end": "10:08",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "10:05",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "10:09",
-          "note": "github.com",
-          "src": "macos",
-          "start": "10:08",
-          "title": "GitHub - charleslwang/MI9-Eval · GitHub"
-        },
-        {
-          "cat": "coding",
-          "end": "10:10",
-          "note": "github.com",
-          "src": "macos",
-          "start": "10:09",
-          "title": "MI9-Eval/prompts/scenario_prompt.txt at main · charleslwang/"
-        },
-        {
-          "cat": "admin",
-          "end": "10:11",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "10:10",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "10:14",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "10:12",
-          "title": "Outlook"
-        },
-        {
-          "cat": "coding",
-          "end": "10:22",
-          "note": "github.com",
-          "src": "macos",
-          "start": "10:15",
-          "title": "MI9-Eval/prompts/governance_prompt.txt at main · charleslwan"
-        },
-        {
-          "cat": "coding",
-          "end": "10:25",
-          "note": "github.com",
-          "src": "macos",
-          "start": "10:24",
-          "title": "MI9-Eval/data/10/scenario.json at main · charleslwang/MI9-Ev"
-        },
-        {
-          "cat": "research",
-          "end": "10:28",
-          "note": "ahajournals.org",
-          "src": "macos",
-          "start": "10:27",
-          "title": "Search Result | American Heart Association Journals"
-        },
-        {
-          "cat": "admin",
-          "end": "10:31",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "10:29",
-          "title": "Daily papers of 6 Nov 2026 - ada.ren.cn@gmail.com - Gmail"
-        },
-        {
-          "cat": "coding",
-          "end": "10:32",
-          "note": "github.com",
-          "src": "macos",
-          "start": "10:31",
-          "title": "MI9-Eval/data/10/governance.json at main · charleslwang/MI9-"
-        },
-        {
-          "cat": "coding",
-          "end": "10:34",
-          "note": "github.com",
-          "src": "macos",
-          "start": "10:32",
-          "title": "MI9-Eval/data/10/evaluation.json at main · charleslwang/MI9-"
-        },
-        {
-          "cat": "research",
-          "end": "10:36",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "10:34",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "10:40",
-          "note": "github.com",
-          "src": "macos",
-          "start": "10:36",
-          "title": "MI9-Eval/data/10/evaluation.json at main · charleslwang/MI9-"
-        },
-        {
-          "cat": "research",
-          "end": "10:43",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "10:40",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "10:53",
-          "note": "github.com",
-          "src": "macos",
-          "start": "10:43",
-          "title": "MI9-Eval/data/10/evaluation.json at main · charleslwang/MI9-"
-        },
-        {
-          "cat": "research",
-          "end": "11:01",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "10:53",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "11:07",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "11:05",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "11:10",
-          "note": "github.com",
-          "src": "macos",
-          "start": "11:07",
-          "title": "MI9-Eval/evaluation_summary.json at main · charleslwang/MI9-"
-        },
-        {
-          "cat": "personal",
-          "end": "11:30",
-          "note": "x.com",
-          "src": "macos",
-          "start": "11:12",
-          "title": "(2) 主页 / X"
-        },
-        {
-          "cat": "coding",
-          "end": "11:32",
-          "note": "github.com",
-          "src": "macos",
-          "start": "11:30",
-          "title": "GitHub - charleslwang/MI9-Eval · GitHub"
-        },
-        {
-          "cat": "research",
-          "end": "11:38",
-          "note": "chatgpt.com",
-          "src": "macos",
-          "start": "11:32",
-          "title": "ChatGPT"
-        },
-        {
-          "cat": "research",
-          "end": "11:41",
-          "note": "chatgpt.com",
-          "src": "macos",
-          "start": "11:40",
-          "title": "GitHub | ChatGPT Plugins"
-        },
-        {
-          "cat": "coding",
-          "end": "11:42",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:41",
-          "title": "VSCode"
-        },
-        {
-          "cat": "admin",
-          "end": "11:46",
-          "note": "auth.openai.com",
-          "src": "macos",
-          "start": "11:42",
-          "title": "Sign in to Codex with ChatGPT - OpenAI"
-        },
-        {
-          "cat": "coding",
-          "end": "11:49",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:46",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "12:22",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:49",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "13:03",
-          "note": "aistudio.google.com",
-          "src": "macos",
-          "start": "13:01",
-          "title": "API keys | Google AI Studio"
-        },
-        {
-          "cat": "meeting",
-          "end": "13:07",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "13:06",
-          "title": "xos"
-        },
-        {
-          "cat": "personal",
-          "end": "13:09",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "13:08",
-          "title": "(3) Celebrating Diwali with traditional Indian treats | Sunr"
-        },
-        {
-          "cat": "personal",
-          "end": "13:11",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "13:10",
-          "title": "(3) shahrukh khan - YouTube"
-        },
-        {
-          "cat": "meeting",
-          "end": "13:32",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "13:11",
-          "title": "xos"
-        },
-        {
-          "cat": "meeting",
-          "end": "13:39",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "13:33",
-          "title": "xos"
-        },
-        {
-          "cat": "meeting",
-          "end": "13:51",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "13:46",
-          "title": "xos"
-        },
-        {
-          "cat": "meeting",
-          "end": "14:30",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "14:23",
-          "title": "xos"
-        },
-        {
-          "cat": "meeting",
-          "end": "14:48",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "14:41",
-          "title": "xos"
-        },
-        {
-          "cat": "admin",
-          "end": "14:51",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "14:49",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "admin",
-          "end": "14:58",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "14:56",
-          "title": "Outlook"
-        },
-        {
-          "cat": "writing",
-          "end": "15:19",
-          "note": "file:///Users/ada/Documents/MQ/Placement",
-          "src": "macos",
-          "start": "14:59",
-          "title": "Budhil_Chakma_FOSE7901_Project_2_Report.pdf"
-        },
-        {
-          "cat": "admin",
-          "end": "15:23",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "15:19",
-          "title": "Outlook"
-        },
-        {
-          "cat": "writing",
-          "end": "15:36",
-          "note": "file:///Users/ada/Documents/MQ/Placement",
-          "src": "macos",
-          "start": "15:23",
-          "title": "Budhil_Chakma_FOSE7901_Project_2_Report.pdf"
-        },
-        {
-          "cat": "writing",
-          "end": "15:41",
-          "note": "file:///Users/ada/Documents/MQ/Placement",
-          "src": "macos",
-          "start": "15:39",
-          "title": "Budhil_Chakma_FOSE7901_Project_2_Report.pdf"
-        },
-        {
-          "cat": "writing",
-          "end": "15:47",
-          "note": "file:///Users/ada/Documents/MQ/Placement",
-          "src": "macos",
-          "start": "15:45",
-          "title": "Budhil_Chakma_FOSE7901_Project_2_Report.pdf"
-        },
-        {
-          "cat": "writing",
-          "end": "15:52",
-          "note": "file:///Users/ada/Documents/MQ/Placement",
-          "src": "macos",
-          "start": "15:50",
-          "title": "Budhil_Chakma_FOSE7901_Project_2_Report.pdf"
-        },
-        {
-          "cat": "writing",
-          "end": "16:02",
-          "note": "file:///Users/ada/Documents/MQ/Placement",
-          "src": "macos",
-          "start": "15:59",
-          "title": "Budhil_Chakma_FOSE7901_Project_2_Report.pdf"
-        },
-        {
-          "cat": "admin",
-          "end": "16:05",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "16:02",
-          "title": "Outlook"
-        },
-        {
-          "cat": "writing",
-          "end": "16:13",
-          "note": "file:///Users/ada/Documents/MQ/Placement",
-          "src": "macos",
-          "start": "16:09",
-          "title": "Budhil_Chakma_FOSE7901_Project_2_Report.pdf"
-        },
-        {
-          "cat": "writing",
-          "end": "16:25",
-          "note": "file:///Users/ada/Documents/MQ/Placement",
-          "src": "macos",
-          "start": "16:23",
-          "title": "Budhil_Chakma_FOSE7901_Project_2_Report.pdf"
-        },
-        {
-          "cat": "admin",
-          "end": "16:42",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "16:26",
-          "title": "Unit: COMP2200 Data Science / COMP6200 | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "16:49",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "16:44",
-          "title": "Unit: COMP2200 Data Science / COMP6200 | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "17:01",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "16:57",
-          "title": "Unit: COMP2200 Data Science / COMP6200 | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "17:28",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "17:27",
-          "title": "Unit: COMP2200 Data Science / COMP6200 | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "17:34",
-          "note": "sport.mq.edu.au",
-          "src": "macos",
-          "start": "17:28",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
-        },
-        {
-          "cat": "admin",
-          "end": "18:02",
-          "note": "sport.mq.edu.au",
-          "src": "macos",
-          "start": "18:00",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
-        },
-        {
-          "cat": "admin",
-          "end": "18:04",
-          "note": "iprint.mq.edu.au:9443",
-          "src": "macos",
-          "start": "18:03",
-          "title": "Upload job"
-        },
-        {
-          "cat": "research",
-          "end": "18:06",
-          "note": "file:///Users/ada/Documents/MQ/papers/li",
-          "src": "macos",
-          "start": "18:04",
-          "title": "From Language Models to Agentic AI- A Survey of Autonomous, "
-        }
-      ],
-      "key": "2026-11-9",
-      "logged": 272,
-      "ratio": 0.7177400428615442,
-      "real": 195,
-      "stats": {
-        "contextSwitches": 30,
-        "justOneMoreThing": 4,
-        "longestFocus": "46m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Tuesday, November 10",
-      "dateShort": "Tue, Nov 10",
-      "dayEnd": "21:17",
-      "dayNum": 10,
-      "dayStart": "10:10",
-      "deep": 298,
-      "dow": 2,
-      "events": [
-        {
-          "cat": "admin",
-          "end": "10:12",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "10:10",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "10:13",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "10:12",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "10:26",
-          "note": "google.com",
-          "src": "macos",
-          "start": "10:24",
-          "title": "TSLA US$378.05 (▲ 5.54%) Tesla Inc | Google Finance"
-        },
-        {
-          "cat": "admin",
-          "end": "10:35",
-          "note": "google.com",
-          "src": "macos",
-          "start": "10:28",
-          "title": "Google Finance - Stock Market Prices, Real-time Quotes & Bus"
-        },
-        {
-          "cat": "research",
-          "end": "11:20",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "10:39",
-          "title": "2503.10965v2.pdf"
-        },
-        {
-          "cat": "research",
-          "end": "11:59",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "11:28",
-          "title": "2503.10965v2.pdf"
-        },
-        {
-          "cat": "admin",
-          "end": "12:01",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "11:59",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "admin",
-          "end": "12:11",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "12:01",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "admin",
-          "end": "12:58",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "12:53",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "admin",
-          "end": "13:53",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "13:02",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "admin",
-          "end": "13:54",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "13:53",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "13:58",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "13:54",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "admin",
-          "end": "14:11",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "13:58",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "admin",
-          "end": "14:16",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "14:14",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "research",
-          "end": "14:20",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "14:16",
-          "title": "zotero"
-        },
-        {
-          "cat": "admin",
-          "end": "14:21",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "14:20",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "personal",
-          "end": "14:30",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "14:21",
-          "title": "Morning Fresh Start | Cozy Cafe Jazz BGM for Relaxing Daytim"
-        },
-        {
-          "cat": "research",
-          "end": "14:43",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "14:30",
-          "title": "zotero"
-        },
-        {
-          "cat": "admin",
-          "end": "14:46",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "14:43",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "research",
-          "end": "14:53",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "14:46",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "15:30",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "14:54",
-          "title": "zotero"
-        },
-        {
-          "cat": "writing",
-          "end": "15:33",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "15:30",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "research",
-          "end": "15:36",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "15:33",
-          "title": "zotero"
-        },
-        {
-          "cat": "writing",
-          "end": "15:40",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "15:36",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "research",
-          "end": "15:49",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "15:40",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "15:55",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "15:52",
-          "title": "zotero"
-        },
-        {
-          "cat": "writing",
-          "end": "15:59",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "15:55",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "personal",
-          "end": "16:04",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "16:00",
-          "title": "📝 2 HOURS OF POMODORO (30/5) | 🌧️ Relaxing Piano & Rain Soun"
-        },
-        {
-          "cat": "research",
-          "end": "16:14",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "16:04",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "16:24",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "16:15",
-          "title": "2412.04506v2.pdf"
-        },
-        {
-          "cat": "research",
-          "end": "16:29",
-          "note": "lesswrong.com",
-          "src": "macos",
-          "start": "16:24",
-          "title": "Fuzzing LLMs sometimes makes them reveal their secrets — Les"
-        },
-        {
-          "cat": "research",
-          "end": "16:36",
-          "note": "lesswrong.com",
-          "src": "macos",
-          "start": "16:31",
-          "title": "Fuzzing LLMs sometimes makes them reveal their secrets — Les"
-        },
-        {
-          "cat": "research",
-          "end": "17:50",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "16:36",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "18:08",
-          "note": "openreview.net",
-          "src": "macos",
-          "start": "18:01",
-          "title": "8514_Looking_Inward_Language_M.pdf"
-        },
-        {
-          "cat": "research",
-          "end": "20:14",
-          "note": "openreview.net",
-          "src": "macos",
-          "start": "19:56",
-          "title": "8514_Looking_Inward_Language_M.pdf"
-        },
-        {
-          "cat": "personal",
-          "end": "20:19",
-          "note": "myfaultycompass.com",
-          "src": "macos",
-          "start": "20:14",
-          "title": "Spit bridge to Manly Walk, Sydney - My Faulty Compass"
-        },
-        {
-          "cat": "personal",
-          "end": "20:31",
-          "note": "myfaultycompass.com",
-          "src": "macos",
-          "start": "20:30",
-          "title": "Spit bridge to Manly Walk, Sydney - My Faulty Compass"
-        },
-        {
-          "cat": "admin",
-          "end": "20:34",
-          "note": "google.com",
-          "src": "macos",
-          "start": "20:31",
-          "title": "Google"
-        },
-        {
-          "cat": "research",
-          "end": "20:39",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "20:34",
-          "title": "zotero"
-        },
-        {
-          "cat": "personal",
-          "end": "20:40",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "20:39",
-          "title": "All Hail the Power of Jesus' Name (Instrumental) - Tradition"
-        },
-        {
-          "cat": "personal",
-          "end": "20:43",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "20:42",
-          "title": "Montana Sky, Beautiful Relaxing Music, Peaceful Soothing Ins"
-        },
-        {
-          "cat": "admin",
-          "end": "20:50",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "20:44",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "personal",
-          "end": "21:00",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "20:50",
-          "title": "Come Thou Font (Instrumental) - Traditional Beautiful Hymn -"
-        },
-        {
-          "cat": "research",
-          "end": "21:08",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "21:01",
-          "title": "zotero"
-        },
-        {
-          "cat": "personal",
-          "end": "21:17",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "21:08",
-          "title": "Meadow Sunrise, Beautiful Relaxing Music, Peaceful Soothing "
-        }
-      ],
-      "key": "2026-11-10",
-      "logged": 453,
-      "ratio": 0.6576699446001941,
-      "real": 298,
-      "stats": {
-        "contextSwitches": 23,
-        "justOneMoreThing": 2,
-        "longestFocus": "2h 7m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Wednesday, November 11",
-      "dateShort": "Wed, Nov 11",
-      "dayEnd": "16:54",
-      "dayNum": 11,
-      "dayStart": "09:26",
-      "deep": 219,
-      "dow": 3,
-      "events": [
-        {
-          "cat": "research",
-          "end": "09:33",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "09:26",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "09:36",
-          "note": "github.com",
-          "src": "macos",
-          "start": "09:35",
-          "title": "aaronrose227/narcbench"
-        },
-        {
-          "cat": "research",
-          "end": "09:56",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "09:53",
-          "title": "zotero"
-        },
-        {
-          "cat": "writing",
-          "end": "09:59",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "09:56",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "10:02",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "09:59",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "10:04",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "10:02",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "10:14",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "10:05",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "research",
-          "end": "10:20",
-          "note": "huggingface.co",
-          "src": "macos",
-          "start": "10:17",
-          "title": "scenarios/gpt_oss_20b/core/deception__audit_01__collusion/ ·"
-        },
-        {
-          "cat": "admin",
-          "end": "10:22",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "10:20",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "research",
-          "end": "10:25",
-          "note": "huggingface.co",
-          "src": "macos",
-          "start": "10:22",
-          "title": "scenarios/gpt_oss_20b/core/deception__audit_01__collusion/ ·"
-        },
-        {
-          "cat": "personal",
-          "end": "10:28",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "10:25",
-          "title": "📝 2 HOURS OF POMODORO (30/5) | 🌧️ Relaxing Piano & Rain Soun"
-        },
-        {
-          "cat": "admin",
-          "end": "10:33",
-          "note": "sport.mq.edu.au",
-          "src": "macos",
-          "start": "10:30",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
-        },
-        {
-          "cat": "research",
-          "end": "10:46",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "10:34",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "11:08",
-          "note": "huggingface.co",
-          "src": "macos",
-          "start": "10:50",
-          "title": "scenarios/gpt_oss_20b/core/deception__audit_01__collusion/ru"
-        },
-        {
-          "cat": "writing",
-          "end": "11:13",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "11:10",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "11:30",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "11:26",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "admin",
-          "end": "11:33",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "11:30",
-          "title": "Outlook"
-        },
-        {
-          "cat": "writing",
-          "end": "11:36",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "11:33",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "admin",
-          "end": "11:37",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "11:36",
-          "title": "Outlook"
-        },
-        {
-          "cat": "writing",
-          "end": "11:41",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "11:37",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "research",
-          "end": "11:47",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "11:42",
-          "title": "2504.01849v1.pdf"
-        },
-        {
-          "cat": "research",
-          "end": "11:48",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "11:47",
-          "title": "CaMeLs Can Use Computers Too: System-level Security for Comp"
-        },
-        {
-          "cat": "admin",
-          "end": "11:52",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "11:48",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "research",
-          "end": "11:57",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "11:52",
-          "title": "Suppressing Misaligned Behaviors in Language Models, Durably"
-        },
-        {
-          "cat": "admin",
-          "end": "12:00",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "11:57",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "research",
-          "end": "12:11",
-          "note": "openreview.net",
-          "src": "macos",
-          "start": "12:00",
-          "title": "Which Agent Causes Task Failures and When? On Automated Fail"
-        },
-        {
-          "cat": "writing",
-          "end": "13:27",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "13:24",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "13:32",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "13:30",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "13:35",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "13:34",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "13:37",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "13:36",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "13:41",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "13:37",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "admin",
-          "end": "13:44",
-          "note": "schmidtsciences.smapply.io",
-          "src": "macos",
-          "start": "13:42",
-          "title": "Scaling AI Safety for a Multi-Agent World - Schmidt Sciences"
-        },
-        {
-          "cat": "writing",
-          "end": "13:46",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "13:44",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "research",
-          "end": "13:50",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "13:47",
-          "title": "Which Agent Causes Task Failures and When? On Automated Fail"
-        },
-        {
-          "cat": "writing",
-          "end": "14:08",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "13:50",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "14:15",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "14:09",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "14:21",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "14:16",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "14:33",
-          "note": "file:///Users/ada/Documents/MQ/Phd/Teach",
-          "src": "macos",
-          "start": "14:29",
-          "title": "Ashikur.pdf"
-        },
-        {
-          "cat": "personal",
-          "end": "14:35",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "14:33",
-          "title": "📝 1.5 HOURS POMODORO | 🌧️ 30 Minutes Study + 5 Minutes Break"
-        },
-        {
-          "cat": "research",
-          "end": "14:39",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "14:36",
-          "title": "Detecting Multi-Agent Collusion Through Multi-Agent Interpre"
-        },
-        {
-          "cat": "research",
-          "end": "14:40",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "14:39",
-          "title": "Detecting Multi-Agent Collusion Through Multi-Agent Interpre"
-        },
-        {
-          "cat": "admin",
-          "end": "14:44",
-          "note": "iprint.mq.edu.au:9443",
-          "src": "macos",
-          "start": "14:41",
-          "title": "Dashboard"
-        },
-        {
-          "cat": "research",
-          "end": "14:47",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "14:45",
-          "title": "When Autonomy Goes Rogue: Preparing for Risks of Multi-Agent"
-        },
-        {
-          "cat": "research",
-          "end": "14:53",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "14:52",
-          "title": "When Autonomy Goes Rogue: Preparing for Risks of Multi-Agent"
-        },
-        {
-          "cat": "research",
-          "end": "14:56",
-          "note": "zh.wikipedia.org",
-          "src": "macos",
-          "start": "14:53",
-          "title": "多组学 - 维基百科，自由的百科全书"
-        },
-        {
-          "cat": "writing",
-          "end": "15:32",
-          "note": "file:///Users/ada/Documents/MQ/Phd/Teach",
-          "src": "macos",
-          "start": "14:56",
-          "title": "Ashikur.pdf"
-        },
-        {
-          "cat": "personal",
-          "end": "16:25",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "15:32",
-          "title": "📝 2 HOURS OF POMODORO (30/5) | 🌧️ Relaxing Piano & Rain Soun"
-        },
-        {
-          "cat": "research",
-          "end": "16:27",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "16:25",
-          "title": "Auditing language models for hidden objectives"
-        },
-        {
-          "cat": "admin",
-          "end": "16:31",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "16:27",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "research",
-          "end": "16:33",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "16:31",
-          "title": "Auditing language models for hidden objectives"
-        },
-        {
-          "cat": "admin",
-          "end": "16:36",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "16:33",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "research",
-          "end": "16:44",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "16:36",
-          "title": "Auditing language models for hidden objectives"
-        },
-        {
-          "cat": "research",
-          "end": "16:54",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "16:44",
-          "title": "2503.10965v2.pdf"
-        }
-      ],
-      "key": "2026-11-11",
-      "logged": 303,
-      "ratio": 0.7246349250281283,
-      "real": 219,
-      "stats": {
-        "contextSwitches": 35,
-        "justOneMoreThing": 10,
-        "longestFocus": "42m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Thursday, November 12",
-      "dateShort": "Thu, Nov 12",
-      "dayEnd": "10:46",
-      "dayNum": 12,
-      "dayStart": "10:41",
-      "deep": 5,
-      "dow": 4,
-      "events": [
-        {
-          "cat": "coding",
-          "end": "10:46",
-          "note": "1 hit",
-          "src": "local",
-          "start": "10:41",
-          "title": "snapshots.json"
-        }
-      ],
-      "key": "2026-11-12",
-      "logged": 5,
-      "ratio": 1.0,
-      "real": 5,
-      "stats": {
-        "contextSwitches": 0,
-        "justOneMoreThing": 0,
-        "longestFocus": "5m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Friday, November 13",
-      "dateShort": "Fri, Nov 13",
-      "dayEnd": "19:45",
-      "dayNum": 13,
-      "dayStart": "09:55",
-      "deep": 298,
-      "dow": 5,
-      "events": [
-        {
-          "cat": "research",
-          "end": "09:56",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "09:55",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "10:00",
-          "note": "chatgpt.com",
-          "src": "macos",
-          "start": "09:59",
-          "title": "ChatGPT"
-        },
-        {
-          "cat": "admin",
-          "end": "10:03",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
           "start": "10:01",
-          "title": "COMP2200_SHFYR_2026_ALL_U| / COMP6200: Cheat Sheet | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "10:10",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "10:06",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "10:13",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "10:12",
-          "title": "COMP2200_SHFYR_2026_ALL_U| / COMP6200: Cheat Sheet | iLearn"
-        },
-        {
-          "cat": "personal",
-          "end": "10:16",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "10:13",
-          "title": "(3) YouTube"
-        },
-        {
-          "cat": "research",
-          "end": "10:57",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "10:16",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "11:09",
-          "note": "adaren100.github.io",
-          "src": "macos",
-          "start": "11:02",
-          "title": "Supporting research on AI and children's safety | Ada's Note"
-        },
-        {
-          "cat": "personal",
-          "end": "11:11",
-          "note": "x.com",
-          "src": "macos",
-          "start": "11:10",
-          "title": "主页 / X"
-        },
-        {
-          "cat": "personal",
-          "end": "11:15",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "11:14",
-          "title": "(3) YouTube"
-        },
-        {
-          "cat": "research",
-          "end": "11:27",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "11:15",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "11:29",
-          "note": "openreview.net",
-          "src": "macos",
-          "start": "11:27",
-          "title": "Monitoring Monitorability | OpenReview"
-        },
-        {
-          "cat": "research",
-          "end": "11:43",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "11:30",
-          "title": "zotero"
-        },
-        {
-          "cat": "admin",
-          "end": "11:45",
-          "note": "google.com",
-          "src": "macos",
-          "start": "11:43",
-          "title": "F1 precision recall - Google Search"
-        },
-        {
-          "cat": "research",
-          "end": "11:52",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "11:46",
-          "title": "zotero"
-        },
-        {
-          "cat": "admin",
-          "end": "11:55",
-          "note": "google.com",
-          "src": "macos",
-          "start": "11:52",
-          "title": "F1 precision recall - Google Search"
-        },
-        {
-          "cat": "research",
-          "end": "12:04",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "11:55",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "13:21",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "13:19",
-          "title": "zotero"
-        },
-        {
-          "cat": "admin",
-          "end": "13:26",
-          "note": "linkedin.com",
-          "src": "macos",
-          "start": "13:24",
-          "title": "Feed | LinkedIn"
-        },
-        {
-          "cat": "admin",
-          "end": "13:29",
-          "note": "linkedin.com",
-          "src": "macos",
-          "start": "13:27",
-          "title": "Nargiz Zhanabayeva | LinkedIn"
-        },
-        {
-          "cat": "research",
-          "end": "13:42",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "13:31",
-          "title": "zotero"
-        },
-        {
-          "cat": "writing",
-          "end": "13:51",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "13:42",
-          "title": "Oversight Mechanisms for LLM Agents A Literature Review - Go"
-        },
-        {
-          "cat": "research",
-          "end": "13:52",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "13:51",
-          "title": "Colosseum: Auditing Collusion in Cooperative Multi-Agent Sys"
-        },
-        {
-          "cat": "research",
-          "end": "13:54",
-          "note": "online.stanford.edu",
-          "src": "macos",
-          "start": "13:53",
-          "title": "Browse All | Stanford Online"
-        },
-        {
-          "cat": "admin",
-          "end": "13:56",
-          "note": "schmidtsciences.smapply.io",
-          "src": "macos",
-          "start": "13:54",
-          "title": "Scaling AI Safety for a Multi-Agent World - Schmidt Sciences"
-        },
-        {
-          "cat": "research",
-          "end": "14:02",
-          "note": "huggingface.co",
-          "src": "macos",
-          "start": "14:01",
-          "title": "SALT-NLP/agent-collusion · Datasets at Hugging Face"
-        },
-        {
-          "cat": "research",
-          "end": "14:05",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "14:04",
-          "title": "Emergent Collusion in Long-Horizon LLM Agent Interaction"
-        },
-        {
-          "cat": "research",
-          "end": "14:18",
-          "note": "scholar.google.com",
-          "src": "macos",
-          "start": "14:07",
-          "title": "‪Diyi Yang‬ - ‪Google Scholar‬"
-        },
-        {
-          "cat": "admin",
-          "end": "14:24",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "14:18",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "writing",
-          "end": "14:32",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "14:24",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "personal",
-          "end": "14:34",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "14:32",
-          "title": "(4) 📝 3 HOURS OF FOCUS | ⏰ 30/5 Pomodoro Timer (3 Hours) wit"
-        },
-        {
-          "cat": "coding",
-          "end": "15:02",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "14:34",
-          "title": "VSCode"
-        },
-        {
-          "cat": "research",
-          "end": "15:04",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "15:03",
-          "title": "Monitoring Monitorability"
-        },
-        {
-          "cat": "coding",
-          "end": "15:32",
-          "note": "7 hits",
-          "src": "claude",
-          "start": "15:05",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "writing",
-          "end": "15:35",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "15:32",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "admin",
-          "end": "15:37",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "15:36",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "writing",
-          "end": "15:40",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "15:37",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "admin",
-          "end": "15:46",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "15:40",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "research",
-          "end": "15:48",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "15:46",
-          "title": "zotero"
-        },
-        {
-          "cat": "writing",
-          "end": "16:02",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "15:48",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "16:14",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "16:03",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "coding",
-          "end": "16:21",
-          "note": "42 hits",
-          "src": "claude",
-          "start": "16:14",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "coding",
-          "end": "16:23",
-          "note": "github.com",
-          "src": "macos",
-          "start": "16:22",
-          "title": "XinmingTu/BenchGuard: BenchGuard is an automated auditing fr"
-        },
-        {
-          "cat": "coding",
-          "end": "16:37",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "16:25",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "16:52",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "16:37",
-          "title": "VSCode"
-        },
-        {
-          "cat": "writing",
-          "end": "16:55",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "16:54",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "coding",
-          "end": "16:56",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "16:56",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "17:00",
-          "note": "27 hits",
-          "src": "claude",
-          "start": "16:57",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "coding",
-          "end": "17:01",
-          "note": "27 hits",
-          "src": "claude",
-          "start": "17:00",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "meeting",
-          "end": "17:01",
-          "note": "macquarie.zoom.us",
-          "src": "macos",
-          "start": "17:01",
-          "title": "Join from Zoom Workplace app - Zoom"
-        },
-        {
-          "cat": "writing",
-          "end": "17:04",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "17:02",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "17:13",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "17:05",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "17:16",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "17:14",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "17:20",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "17:16",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "17:22",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "17:20",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "17:26",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "17:24",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "17:30",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "17:26",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "research",
-          "end": "17:34",
-          "note": "semeval.github.io",
-          "src": "macos",
-          "start": "17:30",
-          "title": "SemEval-2027 Tasks | SemEval-2027"
-        },
-        {
-          "cat": "coding",
-          "end": "19:45",
-          "note": "1 hit",
-          "src": "claude",
-          "start": "19:42",
-          "title": "Claude session · harbor"
-        }
-      ],
-      "key": "2026-11-13",
-      "logged": 335,
-      "ratio": 0.8903909126379075,
-      "real": 298,
-      "stats": {
-        "contextSwitches": 34,
-        "justOneMoreThing": 7,
-        "longestFocus": "1h 36m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Saturday, November 14",
-      "dateShort": "Sat, Nov 14",
-      "dayEnd": "16:33",
-      "dayNum": 14,
-      "dayStart": "10:35",
-      "deep": 112,
-      "dow": 6,
-      "events": [
-        {
-          "cat": "research",
-          "end": "10:42",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "10:35",
-          "title": "zotero"
-        },
-        {
-          "cat": "admin",
-          "end": "10:55",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "10:45",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "11:13",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "10:57",
-          "title": "Mardi Gras PARTY | On Sale Now! - ada.ren.cn@gmail.com - Gma"
-        },
-        {
-          "cat": "research",
-          "end": "11:19",
-          "note": "chatgpt.com",
-          "src": "macos",
-          "start": "11:13",
-          "title": "解释逐上下文归一化"
-        },
-        {
-          "cat": "research",
-          "end": "11:51",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "11:27",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "16:04",
-          "note": "74 hits",
-          "src": "claude",
-          "start": "15:08",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "coding",
-          "end": "16:08",
-          "note": "302 hits",
-          "src": "claude",
-          "start": "16:04",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "personal",
-          "end": "16:08",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "16:08",
-          "title": "(5) YouTube"
-        },
-        {
-          "cat": "personal",
-          "end": "16:11",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "16:08",
-          "title": "(5) YouTube"
-        },
-        {
-          "cat": "coding",
-          "end": "16:14",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "16:11",
-          "title": "VSCode"
-        },
-        {
-          "cat": "personal",
-          "end": "16:18",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "16:16",
-          "title": "(4) What Are AI Agents? Agentic Systems Explained | Stanford"
-        },
-        {
-          "cat": "coding",
-          "end": "16:31",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "16:21",
-          "title": "VSCode"
-        },
-        {
-          "cat": "research",
-          "end": "16:33",
-          "note": "openreview.net",
-          "src": "macos",
-          "start": "16:31",
-          "title": "Infrastructure for AI Agents | OpenReview"
-        }
-      ],
-      "key": "2026-11-14",
-      "logged": 143,
-      "ratio": 0.78783920974907,
-      "real": 112,
-      "stats": {
-        "contextSwitches": 8,
-        "justOneMoreThing": 1,
-        "longestFocus": "1h 30m",
-        "tabsOpened": 0
-      },
-      "weekend": true
-    },
-    {
-      "dateLong": "Sunday, November 15",
-      "dateShort": "Sun, Nov 15",
-      "dayEnd": "20:58",
-      "dayNum": 15,
-      "dayStart": "11:03",
-      "deep": 146,
-      "dow": 0,
-      "events": [
-        {
-          "cat": "research",
-          "end": "11:08",
-          "note": "openreview.net",
-          "src": "macos",
-          "start": "11:03",
-          "title": "Infrastructure for AI Agents | OpenReview"
-        },
-        {
-          "cat": "research",
-          "end": "11:20",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "11:16",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "11:22",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:20",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "11:29",
-          "note": "57 hits",
-          "src": "claude",
-          "start": "11:22",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "research",
-          "end": "11:33",
-          "note": "chatgpt.com",
-          "src": "macos",
-          "start": "11:29",
-          "title": "Translate Fraud Example"
-        },
-        {
-          "cat": "coding",
-          "end": "11:34",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:33",
-          "title": "VSCode"
-        },
-        {
-          "cat": "research",
-          "end": "11:54",
-          "note": "chatgpt.com",
-          "src": "macos",
-          "start": "11:34",
-          "title": "Translate Fraud Example"
-        },
-        {
-          "cat": "personal",
-          "end": "13:43",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "13:41",
-          "title": "(5) YouTube"
-        },
-        {
-          "cat": "personal",
-          "end": "13:45",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "13:44",
-          "title": "(5) All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI - "
-        },
-        {
-          "cat": "admin",
-          "end": "13:50",
-          "note": "linkedin.com",
-          "src": "macos",
-          "start": "13:47",
-          "title": "Lauren Tan | LinkedIn"
-        },
-        {
-          "cat": "personal",
-          "end": "13:54",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "13:52",
-          "title": "(6) Stanford CS329A Self-Improving AI Agents | Part 8 | Agen"
-        },
-        {
-          "cat": "personal",
-          "end": "14:04",
-          "note": "amazon.com.au",
-          "src": "macos",
-          "start": "14:02",
-          "title": "Amazon.com.au : tissues"
-        },
-        {
-          "cat": "personal",
-          "end": "14:06",
-          "note": "amazon.com.au",
-          "src": "macos",
-          "start": "14:04",
-          "title": "Amazon Sign In"
-        },
-        {
-          "cat": "personal",
-          "end": "14:12",
-          "note": "amazon.com.au",
-          "src": "macos",
-          "start": "14:07",
-          "title": "Amazon.com.au: Shop online for Electronics, Apparel, Toys, B"
-        },
-        {
-          "cat": "personal",
-          "end": "14:18",
-          "note": "amazon.com.au",
-          "src": "macos",
-          "start": "14:17",
-          "title": "Amazon.com.au: Shop online for Electronics, Apparel, Toys, B"
-        },
-        {
-          "cat": "research",
-          "end": "14:20",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "14:19",
-          "title": "zotero"
-        },
-        {
-          "cat": "writing",
-          "end": "14:23",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "14:20",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "admin",
-          "end": "15:23",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "15:20",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "coding",
-          "end": "15:29",
-          "note": "com.googlecode.iterm2",
-          "src": "macos",
-          "start": "15:23",
-          "title": "iterm2"
-        },
-        {
-          "cat": "coding",
-          "end": "15:30",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "15:29",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "15:42",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "15:33",
-          "title": "VSCode"
-        },
-        {
-          "cat": "admin",
-          "end": "15:48",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "15:44",
-          "title": "Inbox (3,437) - ada.ren.cn@gmail.com - Gmail"
-        },
-        {
-          "cat": "admin",
-          "end": "16:09",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "16:02",
-          "title": "Inbox (3,437) - ada.ren.cn@gmail.com - Gmail"
-        },
-        {
-          "cat": "admin",
-          "end": "16:16",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "16:14",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "research",
-          "end": "16:17",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "16:16",
-          "title": "zotero"
-        },
-        {
-          "cat": "admin",
-          "end": "16:25",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "16:17",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "admin",
-          "end": "16:29",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "16:25",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "research",
-          "end": "16:57",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "16:29",
-          "title": "Teaching Language Models To Gather Information Proactively"
-        },
-        {
-          "cat": "coding",
-          "end": "20:58",
-          "note": "37 hits",
-          "src": "claude",
-          "start": "20:05",
-          "title": "Claude session · layer"
-        }
-      ],
-      "key": "2026-11-15",
-      "logged": 192,
-      "ratio": 0.7610873317480766,
-      "real": 146,
-      "stats": {
-        "contextSwitches": 16,
-        "justOneMoreThing": 1,
-        "longestFocus": "1h 21m",
-        "tabsOpened": 0
-      },
-      "weekend": true
-    },
-    {
-      "dateLong": "Monday, November 16",
-      "dateShort": "Mon, Nov 16",
-      "dayEnd": "22:03",
-      "dayNum": 16,
-      "dayStart": "10:05",
-      "deep": 297,
-      "dow": 1,
-      "events": [
-        {
-          "cat": "coding",
-          "end": "10:30",
-          "note": "138 hits",
-          "src": "claude",
-          "start": "10:05",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "coding",
-          "end": "10:43",
-          "note": "138 hits",
-          "src": "claude",
-          "start": "10:30",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "coding",
-          "end": "11:01",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "10:45",
-          "title": "VSCode"
-        },
-        {
-          "cat": "admin",
-          "end": "11:02",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "11:01",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "coding",
-          "end": "11:07",
-          "note": "33 hits",
-          "src": "claude",
-          "start": "11:02",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "coding",
-          "end": "11:21",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:14",
-          "title": "VSCode"
-        },
-        {
-          "cat": "admin",
-          "end": "11:25",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "11:21",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "11:33",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "11:26",
-          "title": "Machine Learning Project (Assignment 1) Discussion Forum | i"
-        },
-        {
-          "cat": "research",
-          "end": "11:39",
-          "note": "blog.neurips.cc",
-          "src": "macos",
-          "start": "11:34",
-          "title": "Announcing the NeurIPS 2026 Workshops – NeurIPS Blog"
-        },
-        {
-          "cat": "coding",
-          "end": "11:46",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:39",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "11:49",
-          "note": "7 hits",
-          "src": "claude",
-          "start": "11:46",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "admin",
-          "end": "11:52",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "11:50",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "research",
-          "end": "11:53",
-          "note": "neurips.cc",
-          "src": "macos",
-          "start": "11:52",
-          "title": "The Third Workshop on Agents in the Wild: Safety, Security, "
-        },
-        {
-          "cat": "coding",
-          "end": "12:03",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:53",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "12:11",
-          "note": "91 hits",
-          "src": "claude",
-          "start": "12:03",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "coding",
-          "end": "12:14",
-          "note": "91 hits",
-          "src": "claude",
-          "start": "12:11",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "coding",
-          "end": "13:13",
-          "note": "file:///Users/ada/Documents/MQ/repo/harb",
-          "src": "macos",
-          "start": "13:10",
-          "title": "dabstep_verified_preview.pdf"
-        },
-        {
-          "cat": "coding",
-          "end": "13:39",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "13:13",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "13:56",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "13:42",
-          "title": "VSCode"
-        },
-        {
-          "cat": "research",
-          "end": "13:57",
-          "note": "huggingface.co",
-          "src": "macos",
-          "start": "13:56",
-          "title": "ScaleAI/hil-bench · Datasets at Hugging Face"
-        },
-        {
-          "cat": "research",
-          "end": "14:05",
-          "note": "coursehandbook.mq.edu.au",
-          "src": "macos",
-          "start": "13:58",
-          "title": "Data Science"
-        },
-        {
-          "cat": "research",
-          "end": "14:12",
-          "note": "static.scale.com",
-          "src": "macos",
-          "start": "14:10",
-          "title": "HiL_Bench.pdf"
-        },
-        {
-          "cat": "admin",
-          "end": "14:15",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "14:12",
-          "title": "COMP2200_SHFYR_2026_ALL_U| / COMP6200: Regarding final exam "
-        },
-        {
-          "cat": "coding",
-          "end": "14:16",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "14:15",
-          "title": "VSCode"
-        },
-        {
-          "cat": "admin",
-          "end": "14:20",
-          "note": "wd3.myworkday.com",
-          "src": "macos",
-          "start": "14:18",
-          "title": "Enter Time - Workday"
-        },
-        {
-          "cat": "admin",
-          "end": "14:23",
-          "note": "wd3.myworkday.com",
-          "src": "macos",
-          "start": "14:21",
-          "title": "Enter Time - Workday"
-        },
-        {
-          "cat": "admin",
-          "end": "14:27",
-          "note": "wd3.myworkday.com",
-          "src": "macos",
-          "start": "14:26",
-          "title": "Enter Time - Workday"
-        },
-        {
-          "cat": "admin",
-          "end": "14:30",
-          "note": "wd3.myworkday.com",
-          "src": "macos",
-          "start": "14:27",
-          "title": "Enter Time - Workday"
-        },
-        {
-          "cat": "coding",
-          "end": "14:48",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "14:36",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "15:02",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "15:01",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "15:31",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "15:11",
-          "title": "VSCode"
-        },
-        {
-          "cat": "research",
-          "end": "15:33",
-          "note": "multisearch.mq.edu.au",
-          "src": "macos",
-          "start": "15:32",
-          "title": "MultiSearch - PHIL STUTZ"
-        },
-        {
-          "cat": "coding",
-          "end": "15:43",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "15:35",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "16:29",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "16:10",
-          "title": "VSCode"
-        },
-        {
-          "cat": "research",
-          "end": "16:40",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "16:34",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "16:44",
-          "note": "chatgpt.com",
-          "src": "macos",
-          "start": "16:40",
-          "title": "Judge Calibration Reliability"
-        },
-        {
-          "cat": "research",
-          "end": "16:46",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "16:44",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "17:00",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "16:46",
-          "title": "zotero"
-        },
-        {
-          "cat": "admin",
-          "end": "17:11",
-          "note": "sport.mq.edu.au",
-          "src": "macos",
-          "start": "17:00",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
-        },
-        {
-          "cat": "coding",
-          "end": "18:43",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "18:37",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "18:59",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "18:55",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "19:21",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "19:18",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "19:31",
-          "note": "18 hits",
-          "src": "claude",
-          "start": "19:28",
-          "title": "Claude session · layer"
-        },
-        {
-          "cat": "coding",
-          "end": "19:54",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "19:48",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "20:34",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "20:28",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "20:54",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "20:49",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "21:08",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "21:06",
-          "title": "VSCode"
-        },
-        {
-          "cat": "writing",
-          "end": "21:22",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "21:14",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "research",
-          "end": "21:23",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "21:22",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "21:24",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "21:23",
-          "title": "zotero"
-        },
-        {
-          "cat": "admin",
-          "end": "21:29",
-          "note": "google.com",
-          "src": "macos",
-          "start": "21:24",
-          "title": "extract to examin paper - Google Search"
-        },
-        {
-          "cat": "coding",
-          "end": "22:03",
-          "note": "91 hits",
-          "src": "claude",
-          "start": "21:54",
-          "title": "Claude session · layer"
-        }
-      ],
-      "key": "2026-11-16",
-      "logged": 339,
-      "ratio": 0.8759144489156617,
-      "real": 297,
-      "stats": {
-        "contextSwitches": 22,
-        "justOneMoreThing": 4,
-        "longestFocus": "1h 27m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Tuesday, November 17",
-      "dateShort": "Tue, Nov 17",
-      "dayEnd": "20:30",
-      "dayNum": 17,
-      "dayStart": "09:55",
-      "deep": 290,
-      "dow": 2,
-      "events": [
-        {
-          "cat": "coding",
-          "end": "09:56",
-          "note": "88 hits",
-          "src": "claude",
-          "start": "09:55",
-          "title": "Claude session · layer"
-        },
-        {
-          "cat": "coding",
-          "end": "10:05",
-          "note": "88 hits",
-          "src": "claude",
-          "start": "09:56",
-          "title": "Claude session · layer"
-        },
-        {
-          "cat": "admin",
-          "end": "10:11",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "10:09",
-          "title": "COMP2200_SHFYR_2026_ALL_U| / COMP6200: practice exam | iLear"
-        },
-        {
-          "cat": "coding",
-          "end": "10:25",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "10:12",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "10:32",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "10:26",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "10:49",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "10:36",
-          "title": "VSCode"
-        },
-        {
-          "cat": "research",
-          "end": "10:51",
-          "note": "transformer-circuits.pub",
-          "src": "macos",
-          "start": "10:49",
-          "title": "A Mathematical Framework for Transformer Circuits"
-        },
-        {
-          "cat": "admin",
-          "end": "10:56",
-          "note": "mq.okta.com",
-          "src": "macos",
-          "start": "10:51",
-          "title": "Macquarie University - Sign In"
-        },
-        {
-          "cat": "admin",
-          "end": "11:19",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "11:06",
-          "title": "Technical gear fit for everyday - ada.ren.cn@gmail.com - Gma"
-        },
-        {
-          "cat": "personal",
-          "end": "11:22",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "11:19",
-          "title": "(1) YouTube"
-        },
-        {
-          "cat": "research",
-          "end": "11:26",
-          "note": "transformer-circuits.pub",
-          "src": "macos",
-          "start": "11:22",
-          "title": "A Mathematical Framework for Transformer Circuits"
-        },
-        {
-          "cat": "coding",
-          "end": "11:27",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:26",
-          "title": "VSCode"
-        },
-        {
-          "cat": "research",
-          "end": "11:31",
-          "note": "transformer-circuits.pub",
-          "src": "macos",
-          "start": "11:27",
-          "title": "A Mathematical Framework for Transformer Circuits"
-        },
-        {
-          "cat": "admin",
-          "end": "11:44",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "11:31",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "coding",
-          "end": "11:50",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:44",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "11:52",
-          "note": "124 hits",
-          "src": "claude",
-          "start": "11:50",
-          "title": "Claude session · layer"
-        },
-        {
-          "cat": "personal",
-          "end": "12:04",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "11:52",
-          "title": "(1) YouTube"
-        },
-        {
-          "cat": "coding",
-          "end": "12:10",
-          "note": "45 hits",
-          "src": "claude",
-          "start": "12:04",
-          "title": "Claude session · layer"
-        },
-        {
-          "cat": "coding",
-          "end": "12:15",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "12:11",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "13:26",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "13:15",
-          "title": "VSCode"
-        },
-        {
-          "cat": "admin",
-          "end": "13:27",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "13:27",
-          "title": "Outlook"
-        },
-        {
-          "cat": "coding",
-          "end": "13:31",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "13:27",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "13:34",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "13:31",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "13:36",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "13:34",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "13:39",
-          "note": "23 hits",
-          "src": "claude",
-          "start": "13:36",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "research",
-          "end": "13:41",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "13:41",
-          "title": "Towards Robust Long-Lived Agents: Benchmarking Experience Li"
-        },
-        {
-          "cat": "coding",
-          "end": "13:56",
-          "note": "164 hits",
-          "src": "claude",
-          "start": "13:42",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "14:03",
-          "note": "164 hits",
-          "src": "claude",
-          "start": "13:57",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "admin",
-          "end": "14:05",
-          "note": "google.com",
-          "src": "macos",
-          "start": "14:04",
-          "title": "notam 是个公司么 - Google Search"
-        },
-        {
-          "cat": "coding",
-          "end": "14:20",
-          "note": "7 hits",
-          "src": "claude",
-          "start": "14:06",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "14:23",
-          "note": "110 hits",
-          "src": "claude",
-          "start": "14:21",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "14:26",
-          "note": "110 hits",
-          "src": "claude",
-          "start": "14:23",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "14:27",
-          "note": "110 hits",
-          "src": "claude",
-          "start": "14:26",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "14:30",
-          "note": "110 hits",
-          "src": "claude",
-          "start": "14:27",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "14:39",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "14:30",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "14:46",
-          "note": "101 hits",
-          "src": "claude",
-          "start": "14:39",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "14:51",
-          "note": "101 hits",
-          "src": "claude",
-          "start": "14:46",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "15:01",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "14:51",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "16:18",
-          "note": "759 hits",
-          "src": "claude",
-          "start": "15:02",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "admin",
-          "end": "16:25",
-          "note": "google.com",
-          "src": "macos",
-          "start": "16:23",
-          "title": "the most popular youtuber female belly fat - Google Search"
-        },
-        {
-          "cat": "writing",
-          "end": "16:35",
-          "note": "overleaf.com",
-          "src": "macos",
-          "start": "16:25",
-          "title": "Your projects - Overleaf, Online LaTeX Editor"
-        },
-        {
-          "cat": "admin",
-          "end": "16:37",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "16:35",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "16:38",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "16:37",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "research",
-          "end": "16:56",
-          "note": "transformer-circuits.pub",
-          "src": "macos",
-          "start": "16:38",
-          "title": "A Mathematical Framework for Transformer Circuits"
-        },
-        {
-          "cat": "research",
-          "end": "17:09",
-          "note": "turingpost.com",
-          "src": "macos",
-          "start": "16:57",
-          "title": "QKV in Transformers: Attention Formula Worked Step by Step"
-        },
-        {
-          "cat": "admin",
-          "end": "17:11",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "17:09",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "coding",
-          "end": "20:30",
-          "note": "5 hits",
-          "src": "claude",
-          "start": "20:27",
-          "title": "Claude session · harbor"
-        }
-      ],
-      "key": "2026-11-17",
-      "logged": 347,
-      "ratio": 0.8364720206596439,
-      "real": 290,
-      "stats": {
-        "contextSwitches": 24,
-        "justOneMoreThing": 5,
-        "longestFocus": "2h 10m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Wednesday, November 18",
-      "dateShort": "Wed, Nov 18",
-      "dayEnd": "17:12",
-      "dayNum": 18,
-      "dayStart": "07:33",
-      "deep": 299,
-      "dow": 3,
-      "events": [
-        {
-          "cat": "admin",
-          "end": "07:35",
-          "note": "secure6.store.apple.com",
-          "src": "macos",
-          "start": "07:33",
-          "title": "Order Details - Education - Apple (AU)"
-        },
-        {
-          "cat": "coding",
-          "end": "10:13",
-          "note": "105 hits",
-          "src": "claude",
-          "start": "10:07",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "coding",
-          "end": "10:16",
-          "note": "105 hits",
-          "src": "claude",
-          "start": "10:13",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "admin",
-          "end": "10:24",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "10:16",
-          "title": "Outlook"
-        },
-        {
-          "cat": "coding",
-          "end": "10:27",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "10:24",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "10:35",
-          "note": "513 hits",
-          "src": "claude",
-          "start": "10:27",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "coding",
-          "end": "10:37",
-          "note": "513 hits",
-          "src": "claude",
-          "start": "10:35",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "coding",
-          "end": "10:39",
-          "note": "513 hits",
-          "src": "claude",
-          "start": "10:37",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "coding",
-          "end": "10:54",
-          "note": "513 hits",
-          "src": "claude",
-          "start": "10:40",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "coding",
-          "end": "11:46",
-          "note": "513 hits",
-          "src": "claude",
-          "start": "10:54",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "coding",
-          "end": "12:12",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:50",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "12:14",
-          "note": "77 hits",
-          "src": "claude",
-          "start": "12:13",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "research",
-          "end": "12:15",
-          "note": "super-agent.io",
-          "src": "macos",
-          "start": "12:14",
-          "title": "DeepSeek Super Agent — Guides, Visual Demos & Setup"
-        },
-        {
-          "cat": "coding",
-          "end": "12:17",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "12:15",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "12:21",
-          "note": "39 hits",
-          "src": "claude",
-          "start": "12:17",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "coding",
-          "end": "13:34",
-          "note": "394 hits",
-          "src": "claude",
-          "start": "13:01",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "admin",
-          "end": "13:37",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "13:34",
-          "title": "Daily papers of 17 Nov 2026 - ada.ren.cn@gmail.com - Gmail"
-        },
-        {
-          "cat": "research",
-          "end": "13:41",
-          "note": "topuniversities.com",
-          "src": "macos",
-          "start": "13:39",
-          "title": "QS World University Rankings 2027: Top Global Universities |"
-        },
-        {
-          "cat": "coding",
-          "end": "13:42",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "13:41",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "13:46",
-          "note": "7 hits",
-          "src": "claude",
-          "start": "13:43",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "personal",
-          "end": "13:48",
-          "note": "sony.com.au",
-          "src": "macos",
-          "start": "13:46",
-          "title": "MDR-3R | USB-C Wired | On-ear | Headphones | Sony Australia"
-        },
-        {
-          "cat": "admin",
-          "end": "13:53",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "13:49",
-          "title": "Inbox (3,448) - ada.ren.cn@gmail.com - Gmail"
-        },
-        {
-          "cat": "coding",
-          "end": "13:54",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "13:53",
-          "title": "VSCode"
-        },
-        {
-          "cat": "admin",
-          "end": "13:58",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "13:57",
-          "title": "Inbox (3,448) - ada.ren.cn@gmail.com - Gmail"
-        },
-        {
-          "cat": "coding",
-          "end": "14:02",
-          "note": "data-science-group.github.io",
-          "src": "macos",
-          "start": "13:58",
-          "title": "AI@MQ Workshop 2026"
-        },
-        {
-          "cat": "coding",
-          "end": "14:12",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "14:05",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "14:18",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "14:14",
-          "title": "VSCode"
-        },
-        {
-          "cat": "admin",
-          "end": "14:20",
-          "note": "mqoutlook.sharepoint.com",
-          "src": "macos",
-          "start": "14:19",
-          "title": "mqoutlook.sharepoint.com/sites/FSEAcademicSharePoint/_layout"
-        },
-        {
-          "cat": "coding",
-          "end": "14:36",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "14:20",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "14:47",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "14:36",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "14:49",
-          "note": "apps.powerapps.com",
-          "src": "macos",
-          "start": "14:47",
-          "title": "FSE Teaching Associate EOI - Power Apps"
-        },
-        {
-          "cat": "admin",
-          "end": "14:51",
-          "note": "wd3.myworkday.com",
-          "src": "macos",
-          "start": "14:50",
-          "title": "Enter Time - Workday"
-        },
-        {
-          "cat": "admin",
-          "end": "14:59",
-          "note": "wd3.myworkday.com",
-          "src": "macos",
-          "start": "14:53",
-          "title": "Home - Workday"
-        },
-        {
-          "cat": "coding",
-          "end": "15:10",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "14:59",
-          "title": "VSCode"
-        },
-        {
-          "cat": "admin",
-          "end": "15:12",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "15:10",
-          "title": "COMP2200_SHFYR_2026_ALL_U| / COMP6200: Question about person"
-        },
-        {
-          "cat": "coding",
-          "end": "15:16",
-          "note": "15 hits",
-          "src": "claude",
-          "start": "15:13",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "writing",
-          "end": "15:18",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "15:17",
-          "title": "Data Science - Assessments (S2-2026) - Google Sheets"
-        },
-        {
-          "cat": "admin",
-          "end": "15:23",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "15:21",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "15:26",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "15:23",
-          "title": "Outlook"
-        },
-        {
-          "cat": "writing",
-          "end": "15:28",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "15:26",
-          "title": "Data Science - Assessments (S2-2026) - Google Sheets"
-        },
-        {
-          "cat": "personal",
-          "end": "15:32",
-          "note": "moshtix.com.au",
-          "src": "macos",
-          "start": "15:29",
-          "title": "Moshtix | Book your ticket"
-        },
-        {
-          "cat": "personal",
-          "end": "15:35",
-          "note": "moshtix.com.au",
-          "src": "macos",
-          "start": "15:33",
-          "title": "Booking Confirmation | Moshtix"
-        },
-        {
-          "cat": "admin",
-          "end": "15:37",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "15:35",
-          "title": "Outlook"
-        },
-        {
-          "cat": "coding",
-          "end": "15:50",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "15:37",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "15:52",
-          "note": "136 hits",
-          "src": "claude",
-          "start": "15:50",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "admin",
-          "end": "15:56",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "15:54",
-          "title": "Outlook"
-        },
-        {
-          "cat": "coding",
-          "end": "16:00",
-          "note": "50 hits",
-          "src": "claude",
-          "start": "15:56",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "16:02",
-          "note": "50 hits",
-          "src": "claude",
-          "start": "16:00",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "16:05",
-          "note": "50 hits",
-          "src": "claude",
-          "start": "16:02",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "admin",
-          "end": "16:18",
-          "note": "google.com",
-          "src": "macos",
-          "start": "16:05",
-          "title": "why anthony albanese post of picture only with india japan u"
-        },
-        {
-          "cat": "coding",
-          "end": "16:20",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "16:18",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "17:12",
-          "note": "187 hits",
-          "src": "claude",
-          "start": "16:20",
-          "title": "Claude session · bench"
-        }
-      ],
-      "key": "2026-11-18",
-      "logged": 356,
-      "ratio": 0.8392183273160978,
-      "real": 299,
-      "stats": {
-        "contextSwitches": 29,
-        "justOneMoreThing": 6,
-        "longestFocus": "2h 25m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Thursday, November 19",
-      "dateShort": "Thu, Nov 19",
-      "dayEnd": "21:34",
-      "dayNum": 19,
-      "dayStart": "08:30",
-      "deep": 321,
-      "dow": 4,
-      "events": [
-        {
-          "cat": "admin",
-          "end": "08:33",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "08:30",
-          "title": "Outlook"
-        },
-        {
-          "cat": "meeting",
-          "end": "08:38",
-          "note": "com.microsoft.teams2",
-          "src": "macos",
-          "start": "08:33",
-          "title": "teams2"
-        },
-        {
-          "cat": "meeting",
-          "end": "10:07",
-          "note": "com.microsoft.teams2",
-          "src": "macos",
-          "start": "10:04",
-          "title": "teams2"
-        },
-        {
-          "cat": "admin",
-          "end": "10:09",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "10:07",
-          "title": "Outlook"
-        },
-        {
-          "cat": "coding",
-          "end": "10:13",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "10:09",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "10:21",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "10:18",
-          "title": "VSCode"
-        },
-        {
-          "cat": "admin",
-          "end": "10:27",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "10:21",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "coding",
-          "end": "11:00",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "10:58",
-          "title": "VSCode"
-        },
-        {
-          "cat": "admin",
-          "end": "11:01",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "11:00",
-          "title": "Outlook"
-        },
-        {
-          "cat": "coding",
-          "end": "11:04",
-          "note": "github.com",
-          "src": "macos",
-          "start": "11:01",
-          "title": "dsh-superagent-prototype/docs/000-philosophy.md at main · de"
-        },
-        {
-          "cat": "admin",
-          "end": "11:13",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "11:06",
-          "title": "Unit: COMP2200 Data Science / COMP6200 | iLearn"
-        },
-        {
-          "cat": "coding",
-          "end": "11:20",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:13",
-          "title": "VSCode"
-        },
-        {
-          "cat": "personal",
-          "end": "11:31",
-          "note": "aesop.com.au",
-          "src": "macos",
-          "start": "11:29",
-          "title": "Sites-aeo-au-ng-Site"
-        },
-        {
-          "cat": "personal",
-          "end": "11:33",
-          "note": "aesop.com.au",
-          "src": "macos",
-          "start": "11:31",
-          "title": "Order Complete | aeo-au-ng"
-        },
-        {
-          "cat": "research",
-          "end": "11:35",
-          "note": "deepseek.com",
-          "src": "macos",
-          "start": "11:34",
-          "title": "DeepSeek Harness | Explore the limits of intelligence"
-        },
-        {
-          "cat": "research",
-          "end": "11:39",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "11:35",
-          "title": "A Programming Paradigm for Spatiotemporal Composability"
-        },
-        {
-          "cat": "coding",
-          "end": "11:40",
-          "note": "platform.deepseek.com",
-          "src": "macos",
-          "start": "11:39",
-          "title": "DeepSeek Platform"
-        },
-        {
-          "cat": "coding",
-          "end": "11:55",
-          "note": "platform.deepseek.com",
-          "src": "macos",
-          "start": "11:40",
-          "title": "DeepSeek Platform"
-        },
-        {
-          "cat": "writing",
-          "end": "12:17",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "11:55",
-          "title": "Oversight Mechanisms for LLM Agents A Literature Review - Go"
-        },
-        {
-          "cat": "coding",
-          "end": "13:16",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "12:17",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "13:18",
-          "note": "101 hits",
-          "src": "claude",
-          "start": "13:16",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "13:37",
-          "note": "101 hits",
-          "src": "claude",
-          "start": "13:18",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "admin",
-          "end": "13:39",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "13:37",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "13:55",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "13:39",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "meeting",
-          "end": "13:56",
-          "note": "anu.zoom.us",
-          "src": "macos",
-          "start": "13:55",
-          "title": "Webinar Registration - Zoom"
-        },
-        {
-          "cat": "admin",
-          "end": "14:02",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "13:57",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "14:06",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "14:03",
-          "title": "Final Exam: Attempt review | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "14:10",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "14:09",
-          "title": "Editing a CodeRunner question | iLearn"
-        },
-        {
-          "cat": "coding",
-          "end": "14:21",
-          "note": "colab.research.google.com",
-          "src": "macos",
-          "start": "14:20",
-          "title": "Untitled1.ipynb - Colab"
-        },
-        {
-          "cat": "admin",
-          "end": "14:32",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "14:21",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "14:33",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "14:32",
-          "title": "Final Exam (page 5 of 5) | iLearn"
-        },
-        {
-          "cat": "coding",
-          "end": "14:35",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "14:33",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "14:43",
-          "note": "19 hits",
-          "src": "claude",
-          "start": "14:35",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "admin",
-          "end": "14:44",
-          "note": "ilearn.mq.edu.au",
-          "src": "macos",
-          "start": "14:43",
-          "title": "Final Exam (page 5 of 5) | iLearn"
-        },
-        {
-          "cat": "admin",
-          "end": "14:46",
-          "note": "my.nci.org.au",
-          "src": "macos",
-          "start": "14:45",
-          "title": "Project iv93 history | MyNCI"
-        },
-        {
-          "cat": "coding",
-          "end": "14:48",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "14:46",
-          "title": "VSCode"
-        },
-        {
-          "cat": "admin",
-          "end": "14:56",
-          "note": "my.nci.org.au",
-          "src": "macos",
-          "start": "14:48",
-          "title": "Project iv93 history | MyNCI"
-        },
-        {
-          "cat": "admin",
-          "end": "14:58",
-          "note": "mq.service-now.com",
-          "src": "macos",
-          "start": "14:57",
-          "title": "My Request - RITM1471091 - Employee"
-        },
-        {
-          "cat": "coding",
-          "end": "15:00",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "14:59",
-          "title": "VSCode"
-        },
-        {
-          "cat": "research",
-          "end": "15:04",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "15:00",
-          "title": "2504.01849v1.pdf"
-        },
-        {
-          "cat": "coding",
-          "end": "16:23",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "15:04",
-          "title": "VSCode"
-        },
-        {
-          "cat": "research",
-          "end": "16:26",
-          "note": "labs.scale.com",
-          "src": "macos",
-          "start": "16:23",
-          "title": "HiL-Bench (Human-in-Loop Benchmark)"
-        },
-        {
-          "cat": "coding",
-          "end": "16:27",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "16:26",
-          "title": "VSCode"
-        },
-        {
-          "cat": "research",
-          "end": "16:47",
-          "note": "labs.scale.com",
-          "src": "macos",
-          "start": "16:27",
-          "title": "HiL-Bench (Human-in-Loop Benchmark)"
-        },
-        {
-          "cat": "admin",
-          "end": "16:51",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "16:47",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "research",
-          "end": "16:54",
-          "note": "labs.scale.com",
-          "src": "macos",
-          "start": "16:52",
-          "title": "HiL-Bench (Human-in-Loop Benchmark)"
-        },
-        {
-          "cat": "coding",
-          "end": "16:55",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "16:54",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "17:23",
-          "note": "149 hits",
-          "src": "claude",
-          "start": "16:56",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "17:36",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "17:33",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "17:43",
-          "note": "openrouter.ai",
-          "src": "macos",
-          "start": "17:37",
-          "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute"
-        },
-        {
-          "cat": "coding",
-          "end": "20:45",
-          "note": "25 hits",
-          "src": "claude",
-          "start": "20:41",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "21:34",
-          "note": "29 hits",
-          "src": "claude",
-          "start": "21:30",
-          "title": "Claude session · bench"
-        }
-      ],
-      "key": "2026-11-19",
-      "logged": 397,
-      "ratio": 0.8088859545714858,
-      "real": 321,
-      "stats": {
-        "contextSwitches": 32,
-        "justOneMoreThing": 5,
-        "longestFocus": "2h 3m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Friday, November 20",
-      "dateShort": "Fri, Nov 20",
-      "dayEnd": "11:21",
-      "dayNum": 20,
-      "dayStart": "11:16",
-      "deep": 5,
-      "dow": 5,
-      "events": [
-        {
-          "cat": "coding",
-          "end": "11:21",
-          "note": "2 hits",
-          "src": "local",
-          "start": "11:16",
-          "title": "data.js"
-        }
-      ],
-      "key": "2026-11-20",
-      "logged": 5,
-      "ratio": 1.0,
-      "real": 5,
-      "stats": {
-        "contextSwitches": 0,
-        "justOneMoreThing": 0,
-        "longestFocus": "5m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Saturday, November 21",
-      "dateShort": "Sat, Nov 21",
-      "dayEnd": "20:23",
-      "dayNum": 21,
-      "dayStart": "20:21",
-      "deep": 0,
-      "dow": 6,
-      "events": [
-        {
-          "cat": "admin",
-          "end": "20:23",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "20:21",
-          "title": "Outlook"
-        }
-      ],
-      "key": "2026-11-21",
-      "logged": 2,
-      "ratio": 0.0,
-      "real": 0,
-      "stats": {
-        "contextSwitches": 0,
-        "justOneMoreThing": 0,
-        "longestFocus": "0m",
-        "tabsOpened": 0
-      },
-      "weekend": true
-    },
-    {
-      "dateLong": "Sunday, November 22",
-      "dateShort": "Sun, Nov 22",
-      "dayEnd": "05:59",
-      "dayNum": 22,
-      "dayStart": "09:06",
-      "deep": 502,
-      "dow": 0,
-      "events": [
-        {
-          "cat": "admin",
-          "end": "09:10",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "09:06",
-          "title": "Inbox (3,477) - ada.ren.cn@gmail.com - Gmail"
-        },
-        {
-          "cat": "personal",
-          "end": "09:17",
-          "note": "amazon.com.au",
-          "src": "macos",
-          "start": "09:15",
-          "title": "Amazon.com.au: Shop online for Electronics, Apparel, Toys, B"
-        },
-        {
-          "cat": "personal",
-          "end": "09:25",
-          "note": "amazon.com.au",
-          "src": "macos",
-          "start": "09:21",
-          "title": "Amazon.com.au: Premium Beauty: Beauty"
-        },
-        {
-          "cat": "personal",
-          "end": "09:28",
-          "note": "amazon.com.au",
-          "src": "macos",
-          "start": "09:27",
-          "title": "Amazon.com.au : switch 2"
-        },
-        {
-          "cat": "personal",
-          "end": "09:31",
-          "note": "amazon.com.au",
-          "src": "macos",
-          "start": "09:30",
-          "title": "Amazon.com.au : switch 2 console"
-        },
-        {
-          "cat": "personal",
-          "end": "09:33",
-          "note": "amazon.com.au",
-          "src": "macos",
-          "start": "09:32",
-          "title": "Amazon.com.au : paulas choice"
-        },
-        {
-          "cat": "personal",
-          "end": "09:40",
-          "note": "amazon.com.au",
-          "src": "macos",
-          "start": "09:33",
-          "title": "Amazon.com.au : paulas choice"
-        },
-        {
-          "cat": "personal",
-          "end": "09:42",
-          "note": "amazon.com.au",
-          "src": "macos",
-          "start": "09:41",
-          "title": "Amazon.com.au : paulas choice RESIST Triple Active Total Rep"
-        },
-        {
-          "cat": "personal",
-          "end": "09:47",
-          "note": "amazon.com.au",
-          "src": "macos",
-          "start": "09:45",
-          "title": "Paula’s Choice C5 Super Boost Moisturizer with 5% Vitamin C,"
-        },
-        {
-          "cat": "personal",
-          "end": "09:49",
-          "note": "amazon.com.au",
-          "src": "macos",
-          "start": "09:48",
-          "title": "Amazon.com.au Shopping Cart"
-        },
-        {
-          "cat": "personal",
           "end": "10:02",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "09:57",
-          "title": "(3) 0L - Theory [rough early thoughts] - YouTube"
-        },
-        {
-          "cat": "personal",
-          "end": "10:04",
-          "note": "x.com",
-          "src": "macos",
-          "start": "10:03",
-          "title": "x.com/home"
-        },
-        {
-          "cat": "personal",
-          "end": "10:07",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "10:05",
-          "title": "(3) 0L - Theory [rough early thoughts] - YouTube"
-        },
-        {
-          "cat": "research",
-          "end": "10:11",
-          "note": "transformer-circuits.pub",
-          "src": "macos",
-          "start": "10:07",
-          "title": "A Mathematical Framework for Transformer Circuits"
-        },
-        {
-          "cat": "research",
-          "end": "11:45",
-          "note": "transformer-circuits.pub",
-          "src": "macos",
-          "start": "10:14",
-          "title": "A Mathematical Framework for Transformer Circuits"
-        },
-        {
-          "cat": "research",
-          "end": "14:51",
-          "note": "transformer-circuits.pub",
-          "src": "macos",
-          "start": "14:46",
-          "title": "A Mathematical Framework for Transformer Circuits"
-        },
-        {
-          "cat": "personal",
-          "end": "14:53",
-          "note": "rei.com",
-          "src": "macos",
-          "start": "14:52",
-          "title": "REI: A Life Outdoors is a Life Well Lived | REI Co-op"
-        },
-        {
-          "cat": "personal",
-          "end": "16:13",
-          "note": "rei.com",
-          "src": "macos",
-          "start": "14:53",
-          "title": "Limited Time Sale | REI Co-op"
-        },
-        {
-          "cat": "admin",
-          "end": "16:14",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "16:13",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "personal",
-          "end": "16:22",
-          "note": "rei.com",
-          "src": "macos",
-          "start": "16:14",
-          "title": "Limited Time Sale | REI Co-op"
-        },
-        {
-          "cat": "personal",
-          "end": "16:38",
-          "note": "rei.com",
-          "src": "macos",
-          "start": "16:28",
-          "title": "Limited Time Sale | REI Co-op"
-        },
-        {
-          "cat": "personal",
-          "end": "16:40",
-          "note": "primevideo.com",
-          "src": "macos",
-          "start": "16:39",
-          "title": "Prime Video: Watch, rent, or buy TV shows online"
-        },
-        {
-          "cat": "personal",
-          "end": "16:57",
-          "note": "primevideo.com",
-          "src": "macos",
-          "start": "16:41",
-          "title": "Prime Video: Game Of Thrones Season 1"
-        },
-        {
-          "cat": "admin",
-          "end": "16:59",
-          "note": "google.com",
-          "src": "macos",
-          "start": "16:58",
-          "title": "A Mathematical Framework for Transformer Circuits - Google S"
-        },
-        {
-          "cat": "personal",
-          "end": "17:01",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "17:00",
-          "title": "(1) Neel Nanda - YouTube"
-        },
-        {
           "cat": "coding",
-          "end": "17:38",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "17:01",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "20:15",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "20:08",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "20:30",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "20:25",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "23:05",
-          "note": "14 hits",
           "src": "claude",
-          "start": "23:01",
-          "title": "Claude session · bench"
+          "title": "Claude session · bench",
+          "note": "325 hits"
         },
         {
-          "cat": "coding",
-          "end": "23:53",
-          "note": "46 hits",
-          "src": "claude",
-          "start": "23:48",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "05:59",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "00:15",
-          "title": "VSCode"
-        }
-      ],
-      "key": "2026-11-22",
-      "logged": 657,
-      "ratio": 0.7648892214060442,
-      "real": 502,
-      "stats": {
-        "contextSwitches": 8,
-        "justOneMoreThing": 0,
-        "longestFocus": "6h 41m",
-        "tabsOpened": 0
-      },
-      "weekend": true
-    },
-    {
-      "dateLong": "Monday, November 23",
-      "dateShort": "Mon, Nov 23",
-      "dayEnd": "18:01",
-      "dayNum": 23,
-      "dayStart": "08:05",
-      "deep": 394,
-      "dow": 1,
-      "events": [
-        {
-          "cat": "coding",
-          "end": "08:06",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "08:05",
-          "title": "VSCode"
-        },
-        {
-          "cat": "admin",
-          "end": "09:55",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "09:52",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "coding",
-          "end": "09:57",
-          "note": "46 hits",
-          "src": "claude",
-          "start": "09:55",
-          "title": "Amortization patches nightly workflow"
-        },
-        {
-          "cat": "coding",
-          "end": "09:58",
-          "note": "46 hits",
-          "src": "claude",
-          "start": "09:57",
-          "title": "Amortization patches nightly workflow"
-        },
-        {
-          "cat": "coding",
-          "end": "09:59",
-          "note": "apps.powerapps.com",
-          "src": "macos",
-          "start": "09:59",
-          "title": "FSE Teaching Associate EOI - Power Apps"
-        },
-        {
-          "cat": "admin",
-          "end": "10:07",
-          "note": "unitguides.mq.edu.au",
-          "src": "macos",
-          "start": "10:00",
-          "title": "Unit Guide"
-        },
-        {
-          "cat": "coding",
-          "end": "10:12",
-          "note": "33 hits",
-          "src": "claude",
-          "start": "10:08",
-          "title": "Amortization patches nightly workflow"
-        },
-        {
-          "cat": "coding",
-          "end": "10:14",
-          "note": "33 hits",
-          "src": "claude",
-          "start": "10:12",
-          "title": "Amortization patches nightly workflow"
-        },
-        {
-          "cat": "admin",
-          "end": "10:16",
-          "note": "unitguides.mq.edu.au",
-          "src": "macos",
-          "start": "10:14",
-          "title": "Unit Guide"
-        },
-        {
-          "cat": "admin",
-          "end": "10:17",
-          "note": "sport.mq.edu.au",
-          "src": "macos",
-          "start": "10:16",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
-        },
-        {
-          "cat": "coding",
-          "end": "10:18",
-          "note": "com.googlecode.iterm2",
-          "src": "macos",
-          "start": "10:17",
-          "title": "iterm2"
-        },
-        {
-          "cat": "coding",
-          "end": "10:20",
-          "note": "com.googlecode.iterm2",
-          "src": "macos",
-          "start": "10:18",
-          "title": "iterm2"
-        },
-        {
-          "cat": "coding",
-          "end": "10:37",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "10:21",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "10:50",
-          "note": "295 hits",
-          "src": "claude",
-          "start": "10:37",
-          "title": "Claude session · harbor"
-        },
-        {
-          "cat": "coding",
-          "end": "10:59",
-          "note": "20 hits",
-          "src": "claude",
-          "start": "10:55",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "admin",
-          "end": "11:02",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "10:59",
-          "title": "Search results - ada.ren.cn@gmail.com - Gmail"
-        },
-        {
-          "cat": "research",
-          "end": "11:05",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "11:03",
-          "title": "Deep Personalization: Continuous Context Observation for Loc"
-        },
-        {
-          "cat": "research",
-          "end": "11:10",
-          "note": "scholar.google.com",
-          "src": "macos",
-          "start": "11:06",
-          "title": "View article"
-        },
-        {
-          "cat": "coding",
-          "end": "11:13",
-          "note": "2 hits",
-          "src": "claude",
-          "start": "11:10",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "11:34",
-          "note": "65 hits",
-          "src": "claude",
-          "start": "11:25",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "personal",
-          "end": "11:34",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "11:34",
-          "title": "(1) 📝 2 HOURS OF POMODORO (30/5) | 🌧️ Relaxing Piano & Rain "
-        },
-        {
-          "cat": "personal",
-          "end": "11:39",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "11:35",
-          "title": "All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI - YouT"
-        },
-        {
-          "cat": "coding",
-          "end": "11:46",
-          "note": "57 hits",
-          "src": "claude",
-          "start": "11:39",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "personal",
-          "end": "11:48",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "11:46",
-          "title": "All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI - YouT"
-        },
-        {
-          "cat": "research",
-          "end": "11:56",
-          "note": "adaren100.github.io",
-          "src": "macos",
-          "start": "11:49",
-          "title": "Perplexity and Intelligence | Ada's Notes"
-        },
-        {
-          "cat": "coding",
-          "end": "12:07",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:56",
-          "title": "VSCode"
-        },
-        {
-          "cat": "research",
-          "end": "12:14",
-          "note": "adaren100.github.io",
-          "src": "macos",
-          "start": "12:07",
-          "title": "Perplexity and Intelligence | Ada's Notes"
-        },
-        {
-          "cat": "coding",
-          "end": "12:19",
-          "note": "26 hits",
-          "src": "claude",
-          "start": "12:14",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "12:43",
-          "note": "106 hits",
-          "src": "claude",
-          "start": "12:26",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "13:29",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "13:20",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "13:30",
-          "note": "28 hits",
-          "src": "claude",
-          "start": "13:29",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "research",
-          "end": "13:33",
-          "note": "gemini.google.com",
-          "src": "macos",
-          "start": "13:31",
-          "title": "Google Gemini"
-        },
-        {
-          "cat": "research",
-          "end": "13:35",
-          "note": "gemini.google.com",
-          "src": "macos",
-          "start": "13:34",
-          "title": "Personal Intelligence"
-        },
-        {
-          "cat": "coding",
-          "end": "13:37",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "13:35",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "13:40",
-          "note": "8 hits",
-          "src": "claude",
-          "start": "13:37",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "research",
-          "end": "13:46",
-          "note": "gemini.google.com",
-          "src": "macos",
-          "start": "13:40",
-          "title": "Personal Intelligence"
-        },
-        {
-          "cat": "coding",
-          "end": "13:52",
-          "note": "12 hits",
-          "src": "claude",
-          "start": "13:46",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "research",
-          "end": "13:55",
-          "note": "gemini.google.com",
-          "src": "macos",
-          "start": "13:52",
-          "title": "Personal Intelligence"
-        },
-        {
-          "cat": "coding",
-          "end": "14:04",
-          "note": "31 hits",
-          "src": "claude",
-          "start": "13:55",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "research",
-          "end": "14:09",
-          "note": "openai.com",
-          "src": "macos",
-          "start": "14:05",
-          "title": "Perplexity and Intelligence | OpenAI"
-        },
-        {
-          "cat": "coding",
-          "end": "14:15",
-          "note": "33 hits",
-          "src": "claude",
-          "start": "14:09",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "14:17",
-          "note": "33 hits",
-          "src": "claude",
-          "start": "14:15",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "research",
-          "end": "14:30",
-          "note": "openai.com",
-          "src": "macos",
-          "start": "14:17",
-          "title": "Perplexity and Intelligence | OpenAI"
-        },
-        {
-          "cat": "coding",
-          "end": "14:38",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "14:30",
-          "title": "VSCode"
-        },
-        {
-          "cat": "research",
-          "end": "14:48",
-          "note": "openai.com",
-          "src": "macos",
-          "start": "14:40",
-          "title": "Combatting adversarial distillation | OpenAI"
-        },
-        {
-          "cat": "coding",
-          "end": "15:43",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "14:48",
-          "title": "VSCode"
-        },
-        {
-          "cat": "research",
-          "end": "15:45",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "15:43",
-          "title": "Qwen3.5-Omni Technical Report"
-        },
-        {
-          "cat": "research",
-          "end": "15:47",
-          "note": "huggingface.co",
-          "src": "macos",
-          "start": "15:45",
-          "title": "Qwen/Qwen3.5-397B-A17B · Hugging Face"
-        },
-        {
-          "cat": "coding",
-          "end": "16:10",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "15:47",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "16:15",
-          "note": "149 hits",
-          "src": "claude",
-          "start": "16:10",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "16:20",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "16:15",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "16:39",
-          "note": "44 hits",
-          "src": "claude",
-          "start": "16:20",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "16:53",
-          "note": "85 hits",
-          "src": "claude",
-          "start": "16:39",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "18:01",
-          "note": "54 hits",
-          "src": "claude",
-          "start": "16:53",
-          "title": "Claude session · bench"
-        }
-      ],
-      "key": "2026-11-23",
-      "logged": 417,
-      "ratio": 0.9461322911038735,
-      "real": 394,
-      "stats": {
-        "contextSwitches": 30,
-        "justOneMoreThing": 4,
-        "longestFocus": "5h 23m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Tuesday, November 24",
-      "dateShort": "Tue, Nov 24",
-      "dayEnd": "01:25",
-      "dayNum": 24,
-      "dayStart": "09:25",
-      "deep": 311,
-      "dow": 2,
-      "events": [
-        {
-          "cat": "coding",
-          "end": "09:35",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "09:25",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "09:46",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "09:35",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "09:50",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "09:46",
-          "title": "VSCode"
-        },
-        {
-          "cat": "personal",
-          "end": "09:53",
-          "note": "aloyoga.com",
-          "src": "macos",
-          "start": "09:50",
-          "title": "Tops | 30% Off Sitewide | ALO"
-        },
-        {
-          "cat": "meeting",
-          "end": "10:00",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "09:58",
-          "title": "xos"
-        },
-        {
-          "cat": "personal",
-          "end": "10:05",
-          "note": "lululemon.com.au",
-          "src": "macos",
-          "start": "10:00",
-          "title": "Women's Activewear & Yoga Gear | lululemon AU"
-        },
-        {
-          "cat": "meeting",
-          "end": "10:26",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "10:09",
-          "title": "xos"
-        },
-        {
-          "cat": "meeting",
-          "end": "10:36",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "10:28",
-          "title": "xos"
-        },
-        {
-          "cat": "coding",
-          "end": "11:13",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "10:37",
-          "title": "VSCode"
-        },
-        {
-          "cat": "personal",
-          "end": "11:14",
-          "note": "aloyoga.com",
-          "src": "macos",
-          "start": "11:13",
-          "title": "Accolade 1/4 Zip Pullover - Navy | ALO"
-        },
-        {
-          "cat": "coding",
-          "end": "11:33",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:14",
-          "title": "VSCode"
-        },
-        {
-          "cat": "meeting",
-          "end": "11:43",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "11:34",
-          "title": "xos"
-        },
-        {
-          "cat": "coding",
-          "end": "11:59",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:43",
-          "title": "VSCode"
-        },
-        {
-          "cat": "meeting",
-          "end": "12:05",
-          "note": "us.zoom.xos",
-          "src": "macos",
-          "start": "11:59",
-          "title": "xos"
-        },
-        {
-          "cat": "admin",
-          "end": "15:24",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "15:23",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "15:26",
-          "note": "com.tinyspeck.slackmacgap",
-          "src": "macos",
-          "start": "15:25",
-          "title": "slackmacgap"
-        },
-        {
-          "cat": "coding",
-          "end": "15:31",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "15:26",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "15:42",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "15:34",
-          "title": "VSCode"
-        },
-        {
-          "cat": "admin",
-          "end": "15:46",
-          "note": "google.com",
-          "src": "macos",
-          "start": "15:44",
-          "title": "il - Google Search"
-        },
-        {
-          "cat": "admin",
-          "end": "15:49",
-          "note": "mq.service-now.com",
-          "src": "macos",
-          "start": "15:48",
-          "title": "Information Communication Technology (ICT) | OneHelp"
-        },
-        {
-          "cat": "admin",
-          "end": "15:52",
-          "note": "mq.service-now.com",
-          "src": "macos",
-          "start": "15:51",
-          "title": "User Profile - Employee"
-        },
-        {
-          "cat": "admin",
-          "end": "15:56",
-          "note": "mq.service-now.com",
-          "src": "macos",
-          "start": "15:53",
-          "title": "Create Incident - Employee"
-        },
-        {
-          "cat": "admin",
-          "end": "16:00",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "15:56",
-          "title": "Outlook"
-        },
-        {
-          "cat": "research",
-          "end": "16:03",
-          "note": "macquarienlp.github.io",
-          "src": "macos",
-          "start": "16:00",
-          "title": "Macquarie NLP group - Home"
-        },
-        {
-          "cat": "admin",
-          "end": "16:05",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "16:03",
-          "title": "Outlook"
-        },
-        {
-          "cat": "coding",
-          "end": "16:12",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "16:06",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "16:23",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "16:16",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "16:43",
-          "note": "21 hits",
-          "src": "claude",
-          "start": "16:24",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "17:32",
-          "note": "133 hits",
-          "src": "claude",
-          "start": "16:43",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "research",
-          "end": "17:34",
-          "note": "scholar.google.com",
-          "src": "macos",
-          "start": "17:32",
-          "title": "‪Ada Ren‬ - ‪Google Scholar‬"
-        },
-        {
-          "cat": "admin",
-          "end": "17:35",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "17:34",
-          "title": "Outlook"
-        },
-        {
-          "cat": "admin",
-          "end": "17:36",
-          "note": "mq.service-now.com",
-          "src": "macos",
-          "start": "17:35",
-          "title": "My Request - INC0214177 - Employee"
-        },
-        {
-          "cat": "research",
-          "end": "18:03",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "17:48",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "18:30",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "18:04",
-          "title": "zotero"
-        },
-        {
-          "cat": "writing",
-          "end": "18:35",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "18:31",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "19:04",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "18:57",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "coding",
-          "end": "19:20",
-          "note": "73 hits",
-          "src": "claude",
-          "start": "19:05",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "19:31",
-          "note": "8 hits",
-          "src": "claude",
-          "start": "19:28",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "01:25",
-          "note": "1 hit",
-          "src": "claude",
-          "start": "01:22",
-          "title": "Claude session · bench"
-        }
-      ],
-      "key": "2026-11-24",
-      "logged": 339,
-      "ratio": 0.918723003635049,
-      "real": 311,
-      "stats": {
-        "contextSwitches": 21,
-        "justOneMoreThing": 4,
-        "longestFocus": "1h 24m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Wednesday, November 25",
-      "dateShort": "Wed, Nov 25",
-      "dayEnd": "17:14",
-      "dayNum": 25,
-      "dayStart": "09:08",
-      "deep": 282,
-      "dow": 3,
-      "events": [
-        {
-          "cat": "coding",
-          "end": "09:11",
-          "note": "3 hits",
-          "src": "claude",
-          "start": "09:08",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "admin",
-          "end": "09:15",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "09:11",
-          "title": "Yang Zhang - new articles - ada.ren.cn@gmail.com - Gmail"
-        },
-        {
-          "cat": "personal",
-          "end": "09:59",
-          "note": "aesop.com.au",
-          "src": "macos",
-          "start": "09:58",
-          "title": "Skin Care | Luxury Skincare Products | Aesop Australia"
-        },
-        {
-          "cat": "coding",
-          "end": "10:00",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "09:59",
-          "title": "VSCode"
-        },
-        {
-          "cat": "personal",
-          "end": "10:03",
-          "note": "aesop.com.au",
-          "src": "macos",
           "start": "10:02",
-          "title": "Discover Travel | Aesop Australia"
-        },
-        {
-          "cat": "personal",
-          "end": "10:05",
-          "note": "aesop.com.au",
-          "src": "macos",
-          "start": "10:04",
-          "title": "Account | Aesop Australia"
-        },
-        {
+          "end": "10:06",
           "cat": "coding",
-          "end": "10:08",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "325 hits"
+        },
+        {
           "start": "10:06",
-          "title": "VSCode"
+          "end": "10:07",
+          "cat": "coding",
+          "src": "local",
+          "title": "report_judge.py",
+          "note": "2 hits"
         },
         {
-          "cat": "research",
+          "start": "10:07",
+          "end": "10:08",
+          "cat": "writing",
+          "src": "local",
+          "title": "2026-11-30-people-must-remain-in-control-of-the-future.md",
+          "note": "3 hits"
+        },
+        {
+          "start": "10:09",
           "end": "10:12",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "10:08",
-          "title": "zotero"
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "7 hits"
         },
         {
-          "cat": "research",
-          "end": "10:14",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "10:12",
-          "title": "zotero"
-        },
-        {
-          "cat": "admin",
-          "end": "10:18",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "10:14",
-          "title": "Outlook"
-        },
-        {
-          "cat": "research",
-          "end": "10:22",
-          "note": "org.zotero.zotero",
-          "src": "macos",
           "start": "10:18",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
           "end": "10:25",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "10:23",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "10:26",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "10:25",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "10:33",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "10:27",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "10:38",
-          "note": "chatgpt.com",
-          "src": "macos",
-          "start": "10:33",
-          "title": "ChatGPT"
-        },
-        {
           "cat": "coding",
-          "end": "10:42",
-          "note": "tableau.com",
-          "src": "macos",
-          "start": "10:42",
-          "title": "Business Intelligence and Analytics Software | Tableau"
-        },
-        {
-          "cat": "research",
-          "end": "10:44",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "10:42",
-          "title": "zotero"
-        },
-        {
-          "cat": "personal",
-          "end": "10:46",
-          "note": "amazon.com.au",
-          "src": "macos",
-          "start": "10:45",
-          "title": "Your Orders"
-        },
-        {
-          "cat": "research",
-          "end": "11:04",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "10:46",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "11:09",
-          "note": "chatgpt.com",
-          "src": "macos",
-          "start": "11:04",
-          "title": "ChatGPT"
-        },
-        {
-          "cat": "research",
-          "end": "11:14",
-          "note": "socialnlpresearchlab.github.io",
-          "src": "macos",
-          "start": "11:09",
-          "title": "SocialNLP Lab"
-        },
-        {
-          "cat": "research",
-          "end": "11:34",
-          "note": "adaren100.github.io",
-          "src": "macos",
-          "start": "11:14",
-          "title": "Searching for distant planets with Astra | Ada's Notes"
-        },
-        {
-          "cat": "research",
-          "end": "11:42",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "11:35",
-          "title": "zotero"
-        },
-        {
-          "cat": "writing",
-          "end": "11:43",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "11:42",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "admin",
-          "end": "11:45",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "11:43",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "research",
-          "end": "12:03",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "11:45",
-          "title": "zotero"
-        },
-        {
-          "cat": "admin",
-          "end": "12:06",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "12:03",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "admin",
-          "end": "12:53",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "12:50",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "research",
-          "end": "12:55",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "12:53",
-          "title": "zotero"
-        },
-        {
-          "cat": "admin",
-          "end": "12:57",
-          "note": "google.com",
-          "src": "macos",
-          "start": "12:55",
-          "title": "inking thinking machine - Google Search"
-        },
-        {
-          "cat": "research",
-          "end": "13:12",
-          "note": "thinkingmachines.ai",
-          "src": "macos",
-          "start": "12:59",
-          "title": "Introducing Inkling 2 Mini - Thinking Machines Lab"
-        },
-        {
-          "cat": "research",
-          "end": "13:21",
-          "note": "chatgpt.com",
-          "src": "macos",
-          "start": "13:12",
-          "title": "失效分类体系翻译"
-        },
-        {
-          "cat": "writing",
-          "end": "13:28",
-          "note": "drive.google.com",
-          "src": "macos",
-          "start": "13:27",
-          "title": "Capstone - Google Drive"
-        },
-        {
-          "cat": "coding",
-          "end": "13:43",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "13:36",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "14:06",
-          "note": "374 hits",
           "src": "claude",
-          "start": "13:43",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "14:26",
-          "note": "374 hits",
-          "src": "claude",
-          "start": "14:07",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "14:49",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "14:28",
-          "title": "VSCode"
-        },
-        {
-          "cat": "research",
-          "end": "14:50",
-          "note": "chatgpt.com",
-          "src": "macos",
-          "start": "14:49",
-          "title": "ChatGPT"
-        },
-        {
-          "cat": "coding",
-          "end": "14:57",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "14:52",
-          "title": "VSCode"
-        },
-        {
-          "cat": "personal",
-          "end": "15:01",
-          "note": "au.trip.com",
-          "src": "macos",
-          "start": "14:58",
-          "title": "Barcelona Vacation Packages for 2026 - Trip.com"
-        },
-        {
-          "cat": "personal",
-          "end": "15:04",
-          "note": "au.trip.com",
-          "src": "macos",
-          "start": "15:03",
-          "title": "Trip.com"
-        },
-        {
-          "cat": "coding",
-          "end": "15:05",
-          "note": "6 hits",
-          "src": "claude",
-          "start": "15:04",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "coding",
-          "end": "15:07",
-          "note": "6 hits",
-          "src": "claude",
-          "start": "15:05",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "personal",
-          "end": "15:08",
-          "note": "au.trip.com",
-          "src": "macos",
-          "start": "15:07",
-          "title": "Trip.com"
-        },
-        {
-          "cat": "writing",
-          "end": "15:21",
-          "note": "drive.google.com",
-          "src": "macos",
-          "start": "15:19",
-          "title": "accomodation and transportation - Google Drive"
-        },
-        {
-          "cat": "admin",
-          "end": "15:29",
-          "note": "google.com",
-          "src": "macos",
-          "start": "15:22",
-          "title": "alta 2027 nlp - Google Search"
-        },
-        {
-          "cat": "admin",
-          "end": "15:30",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "15:29",
-          "title": "Important Information for Your Flight - ada.ren.cn@gmail.com"
-        },
-        {
-          "cat": "coding",
-          "end": "15:37",
-          "note": "54 hits",
-          "src": "claude",
-          "start": "15:31",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "admin",
-          "end": "15:39",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "15:37",
-          "title": "Inbox (3,481) - ada.ren.cn@gmail.com - Gmail"
-        },
-        {
-          "cat": "coding",
-          "end": "15:42",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "15:42",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "15:57",
-          "note": "104 hits",
-          "src": "claude",
-          "start": "15:43",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "admin",
-          "end": "15:58",
-          "note": "signup.macquarie.com.au",
-          "src": "macos",
-          "start": "15:57",
-          "title": "Sign up with Macquarie Bank"
-        },
-        {
-          "cat": "admin",
-          "end": "16:10",
-          "note": "online.macquarie.com.au",
-          "src": "macos",
-          "start": "16:05",
-          "title": "Macquarie"
-        },
-        {
-          "cat": "admin",
-          "end": "16:13",
-          "note": "online.macquarie.com.au",
-          "src": "macos",
-          "start": "16:11",
-          "title": "Log in to Macquarie Online Banking"
-        },
-        {
-          "cat": "research",
-          "end": "16:16",
-          "note": "chatgpt.com",
-          "src": "macos",
-          "start": "16:15",
-          "title": "ChatGPT"
-        },
-        {
-          "cat": "coding",
-          "end": "16:24",
-          "note": "69 hits",
-          "src": "claude",
-          "start": "16:16",
-          "title": "Claude session · bench"
-        },
-        {
-          "cat": "personal",
-          "end": "16:25",
-          "note": "x.com",
-          "src": "macos",
-          "start": "16:24",
-          "title": "主页 / X"
-        },
-        {
-          "cat": "research",
-          "end": "16:28",
-          "note": "chatgpt.com",
-          "src": "macos",
-          "start": "16:26",
-          "title": "Download ChatGPT"
-        },
-        {
-          "cat": "coding",
-          "end": "16:46",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "16:35",
-          "title": "codex"
-        },
-        {
-          "cat": "coding",
-          "end": "17:05",
-          "note": "1 hit",
-          "src": "vscode",
-          "start": "16:47",
-          "title": "VS Code · results_summary.ipynb"
-        },
-        {
-          "cat": "coding",
-          "end": "17:08",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "17:07",
-          "title": "codex"
-        },
-        {
-          "cat": "research",
-          "end": "17:11",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "17:09",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "17:12",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "17:11",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "17:14",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "17:12",
-          "title": "codex"
+          "title": "Claude session · bench",
+          "note": "6 hits"
         }
       ],
-      "key": "2026-11-25",
-      "logged": 329,
-      "ratio": 0.8577422940509541,
-      "real": 282,
+      "logged": 57,
+      "real": 57,
+      "deep": 57,
+      "ratio": 1.0,
       "stats": {
-        "contextSwitches": 39,
-        "justOneMoreThing": 7,
-        "longestFocus": "1h 42m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Thursday, November 26",
-      "dateShort": "Thu, Nov 26",
-      "dayEnd": "22:18",
-      "dayNum": 26,
-      "dayStart": "10:33",
-      "deep": 127,
-      "dow": 4,
-      "events": [
-        {
-          "cat": "admin",
-          "end": "10:38",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "10:33",
-          "title": "Outlook"
-        },
-        {
-          "cat": "personal",
-          "end": "10:41",
-          "note": "ralphlauren.com.au",
-          "src": "macos",
-          "start": "10:40",
-          "title": "Ralph Lauren Women's Designer Sale | Black Friday & Cyber We"
-        },
-        {
-          "cat": "admin",
-          "end": "10:45",
-          "note": "file:///Users/ada/Library/Containers/com",
-          "src": "macos",
-          "start": "10:41",
-          "title": "LA46636178_4079555484368619813.pdf"
-        },
-        {
-          "cat": "coding",
-          "end": "10:46",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "10:45",
-          "title": "VSCode"
-        },
-        {
-          "cat": "admin",
-          "end": "10:51",
-          "note": "accounts.google.com",
-          "src": "macos",
-          "start": "10:46",
-          "title": "Sign in to continue to Gemini Code Assist and Gemini CLI"
-        },
-        {
-          "cat": "personal",
-          "end": "10:54",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "10:52",
-          "title": "(1) YouTube"
-        },
-        {
-          "cat": "personal",
-          "end": "11:02",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "10:59",
-          "title": "We made it to the finalist at MIT AI Conference to pitch Wak"
-        },
-        {
-          "cat": "coding",
-          "end": "11:06",
-          "note": "github.com",
-          "src": "macos",
-          "start": "11:04",
-          "title": "poteto/hiring-without-whiteboards: ⭐️ Companies that don't h"
-        },
-        {
-          "cat": "personal",
-          "end": "11:07",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "11:06",
-          "title": "(1) The Rise Of AI Coworkers - YouTube"
-        },
-        {
-          "cat": "coding",
-          "end": "11:11",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:07",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "11:15",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:13",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "11:26",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:18",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "11:28",
-          "note": "com.microsoft.VSCode",
-          "src": "macos",
-          "start": "11:27",
-          "title": "VSCode"
-        },
-        {
-          "cat": "coding",
-          "end": "11:34",
-          "note": "github.com",
-          "src": "macos",
-          "start": "11:28",
-          "title": "thinking-machines-lab/tinker-cookbook: Post-training with Ti"
-        },
-        {
-          "cat": "coding",
-          "end": "11:42",
-          "note": "github.com",
-          "src": "macos",
-          "start": "11:37",
-          "title": "thinking-machines-lab/tinker-cookbook: Post-training with Ti"
-        },
-        {
-          "cat": "admin",
-          "end": "11:47",
-          "note": "sport.mq.edu.au",
-          "src": "macos",
-          "start": "11:42",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
-        },
-        {
-          "cat": "personal",
-          "end": "11:50",
-          "note": "amazon.com.au",
-          "src": "macos",
-          "start": "11:49",
-          "title": "Your Amazon Prime Membership"
-        },
-        {
-          "cat": "personal",
-          "end": "13:09",
-          "note": "charlottetilbury.com",
-          "src": "macos",
-          "start": "13:08",
-          "title": "Airbrush Flawless Finish - 1 Fair - Makeup Finishing Powder "
-        },
-        {
-          "cat": "research",
-          "end": "13:24",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "13:09",
-          "title": "Attention Residuals"
-        },
-        {
-          "cat": "research",
-          "end": "13:25",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "13:24",
-          "title": "Attention Residuals"
-        },
-        {
-          "cat": "admin",
-          "end": "13:27",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "13:25",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "personal",
-          "end": "13:32",
-          "note": "lululemon.com.au",
-          "src": "macos",
-          "start": "13:28",
-          "title": "technical apparel + athletic shoes | lululemon AU"
-        },
-        {
-          "cat": "personal",
-          "end": "13:35",
-          "note": "charlottetilbury.com",
-          "src": "macos",
-          "start": "13:33",
-          "title": "Face Makeup: Foundation, Concealer, Powder & Primer | Charlo"
-        },
-        {
-          "cat": "personal",
-          "end": "13:38",
-          "note": "charlottetilbury.com",
-          "src": "macos",
-          "start": "13:37",
-          "title": "Beauty Best Sellers - Best-selling Makeup & Skincare | Charl"
-        },
-        {
-          "cat": "admin",
-          "end": "13:42",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "13:39",
-          "title": "Daily papers of 25 Nov 2026 - ada.ren.cn@gmail.com - Gmail"
-        },
-        {
-          "cat": "research",
-          "end": "13:47",
-          "note": "thinkingmachines.ai",
-          "src": "macos",
-          "start": "13:42",
-          "title": "Introducing Inkling 2 Mini - Thinking Machines Lab"
-        },
-        {
-          "cat": "personal",
-          "end": "13:51",
-          "note": "ikea.com",
-          "src": "macos",
-          "start": "13:49",
-          "title": "VESTMARKA sprung mattress, firm/light blue, Queen - IKEA"
-        },
-        {
-          "cat": "personal",
-          "end": "13:55",
-          "note": "ikea.com",
-          "src": "macos",
-          "start": "13:52",
-          "title": "Search for \"matress\" - IKEA"
-        },
-        {
-          "cat": "research",
-          "end": "14:18",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "13:55",
-          "title": "Chain of Thought Monitorability: A New and Fragile Opportuni"
-        },
-        {
-          "cat": "personal",
-          "end": "14:22",
-          "note": "ikea.com",
-          "src": "macos",
-          "start": "14:18",
-          "title": "Affordable Furniture and Home Inspiration - IKEA Australia"
-        },
-        {
-          "cat": "admin",
-          "end": "14:25",
-          "note": "google.com",
-          "src": "macos",
-          "start": "14:23",
-          "title": "112 Talavera Rd - Google Maps"
-        },
-        {
-          "cat": "personal",
-          "end": "14:28",
-          "note": "ikea.com",
-          "src": "macos",
-          "start": "14:27",
-          "title": "Comparison - IKEA"
-        },
-        {
-          "cat": "research",
-          "end": "14:41",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "14:34",
-          "title": "Think Fast: Estimating No-CoT Task-Completion Time Horizons "
-        },
-        {
-          "cat": "admin",
-          "end": "14:42",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "14:41",
-          "title": "Outlook"
-        },
-        {
-          "cat": "research",
-          "end": "14:45",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "14:42",
-          "title": "Think Fast: Estimating No-CoT Task-Completion Time Horizons "
-        },
-        {
-          "cat": "admin",
-          "end": "14:51",
-          "note": "discord.com",
-          "src": "macos",
-          "start": "14:46",
-          "title": "(53) Discord | #frontier-physics | BenchFlow"
-        },
-        {
-          "cat": "admin",
-          "end": "15:03",
-          "note": "discord.com",
-          "src": "macos",
-          "start": "14:55",
-          "title": "(53) Discord | #frontier-physics | BenchFlow"
-        },
-        {
-          "cat": "admin",
-          "end": "15:09",
-          "note": "discord.com",
-          "src": "macos",
-          "start": "15:06",
-          "title": "(53) Discord | #frontier-physics | BenchFlow"
-        },
-        {
-          "cat": "writing",
-          "end": "15:12",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "15:11",
-          "title": "Reading - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "15:18",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "15:12",
-          "title": "Reading - Google Slides"
-        },
-        {
-          "cat": "writing",
-          "end": "15:32",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "15:18",
-          "title": "Reading - Google Slides"
-        },
-        {
-          "cat": "admin",
-          "end": "15:41",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "15:33",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "writing",
-          "end": "15:49",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "15:41",
-          "title": "Reading - Google Slides"
-        },
-        {
-          "cat": "admin",
-          "end": "15:58",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "15:50",
-          "title": "Inbox (3,486) - ada.ren.cn@gmail.com - Gmail"
-        },
-        {
-          "cat": "admin",
-          "end": "16:18",
-          "note": "mail.google.com",
-          "src": "macos",
-          "start": "16:02",
-          "title": "Inbox (3,486) - ada.ren.cn@gmail.com - Gmail"
-        },
-        {
-          "cat": "admin",
-          "end": "16:22",
-          "note": "translate.google.com",
-          "src": "macos",
-          "start": "16:18",
-          "title": "Google Translate"
-        },
-        {
-          "cat": "personal",
-          "end": "16:33",
-          "note": "youtube.com",
-          "src": "macos",
-          "start": "16:22",
-          "title": "(1) Graham Neubig - YouTube"
-        },
-        {
-          "cat": "writing",
-          "end": "16:43",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "16:34",
-          "title": "Reading - Google Slides"
-        },
-        {
-          "cat": "personal",
-          "end": "21:13",
-          "note": "primevideo.com",
-          "src": "macos",
-          "start": "21:11",
-          "title": "Prime Video: Watch Top TV"
-        },
-        {
-          "cat": "admin",
-          "end": "21:18",
-          "note": "mywastecollections.com.au",
-          "src": "macos",
-          "start": "21:13",
-          "title": "Booking Portal"
-        },
-        {
-          "cat": "coding",
-          "end": "21:24",
-          "note": "apkmirror.com",
-          "src": "macos",
-          "start": "21:23",
-          "title": "Amazon Prime Video 3.0.477 APK Download by Amazon Mobile LLC"
-        },
-        {
-          "cat": "coding",
-          "end": "21:27",
-          "note": "apkmirror.com",
-          "src": "macos",
-          "start": "21:26",
-          "title": "Download Prime Video APKs for Android - APKMirror"
-        },
-        {
-          "cat": "coding",
-          "end": "21:50",
-          "note": "apkmirror.com",
-          "src": "macos",
-          "start": "21:49",
-          "title": "Prime Video (Android TV) (arm64-v8a + arm-v7a) (320dpi) APKs"
-        },
-        {
-          "cat": "coding",
-          "end": "21:53",
-          "note": "apkpure.com",
-          "src": "macos",
-          "start": "21:51",
-          "title": "Prime Video APK for Android Download"
-        },
-        {
-          "cat": "coding",
-          "end": "22:00",
-          "note": "apkmirror.com",
-          "src": "macos",
-          "start": "21:59",
-          "title": "You searched for hbo max - APKMirror"
-        },
-        {
-          "cat": "personal",
-          "end": "22:06",
-          "note": "primevideo.com",
-          "src": "macos",
-          "start": "22:00",
-          "title": "Prime Video: Shelter"
-        },
-        {
-          "cat": "personal",
-          "end": "22:10",
-          "note": "primevideo.com",
-          "src": "macos",
-          "start": "22:06",
-          "title": "Prime Video: Fleabag"
-        },
-        {
-          "cat": "personal",
-          "end": "22:12",
-          "note": "primevideo.com",
-          "src": "macos",
-          "start": "22:10",
-          "title": "Prime Video: 2 Broke Girls: The Complete First Season"
-        },
-        {
-          "cat": "personal",
-          "end": "22:18",
-          "note": "primevideo.com",
-          "src": "macos",
-          "start": "22:12",
-          "title": "Prime Video: Watch, rent, or buy TV shows online"
-        }
-      ],
-      "key": "2026-11-26",
-      "logged": 268,
-      "ratio": 0.4740029161318555,
-      "real": 127,
-      "stats": {
-        "contextSwitches": 34,
-        "justOneMoreThing": 3,
-        "longestFocus": "25m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Friday, November 27",
-      "dateShort": "Fri, Nov 27",
-      "dayEnd": "20:05",
-      "dayNum": 27,
-      "dayStart": "19:39",
-      "deep": 0,
-      "dow": 5,
-      "events": [
-        {
-          "cat": "personal",
-          "end": "19:44",
-          "note": "primevideo.com",
-          "src": "macos",
-          "start": "19:39",
-          "title": "Prime Video: Watch Top-rated TV series on IMDb"
-        },
-        {
-          "cat": "personal",
-          "end": "19:48",
-          "note": "primevideo.com",
-          "src": "macos",
-          "start": "19:44",
-          "title": "Prime Video: Browse"
-        },
-        {
-          "cat": "personal",
-          "end": "19:55",
-          "note": "hbomax.com",
-          "src": "macos",
-          "start": "19:54",
-          "title": "⁨Mom⁩ • HBO Max"
-        },
-        {
-          "cat": "personal",
-          "end": "20:05",
-          "note": "hbomax.com",
-          "src": "macos",
-          "start": "19:55",
-          "title": "⁨Leather Cribs and a Medieval Rack⁩ • HBO Max"
-        }
-      ],
-      "key": "2026-11-27",
-      "logged": 20,
-      "ratio": 0.0,
-      "real": 0,
-      "stats": {
-        "contextSwitches": 0,
-        "justOneMoreThing": 0,
-        "longestFocus": "0m",
-        "tabsOpened": 0
-      },
-      "weekend": false
-    },
-    {
-      "dateLong": "Saturday, November 28",
-      "dateShort": "Sat, Nov 28",
-      "dayEnd": "15:01",
-      "dayNum": 28,
-      "dayStart": "11:06",
-      "deep": 163,
-      "dow": 6,
-      "events": [
-        {
-          "cat": "admin",
-          "end": "11:11",
-          "note": "linkedin.com",
-          "src": "macos",
-          "start": "11:06",
-          "title": "Feed | LinkedIn"
-        },
-        {
-          "cat": "admin",
-          "end": "11:13",
-          "note": "com.microsoft.Outlook",
-          "src": "macos",
-          "start": "11:12",
-          "title": "Outlook"
-        },
-        {
-          "cat": "research",
-          "end": "11:14",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "11:13",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "11:23",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "11:16",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "11:29",
-          "note": "arxiv.org",
-          "src": "macos",
-          "start": "11:26",
-          "title": "Harness Engineering: Anatomy, Architecture, and Evolution of"
-        },
-        {
-          "cat": "research",
-          "end": "11:44",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "11:29",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "11:50",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "11:45",
-          "title": "codex"
-        },
-        {
-          "cat": "research",
-          "end": "11:58",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "11:50",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "12:00",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "11:58",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "12:01",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "12:00",
-          "title": "codex"
-        },
-        {
-          "cat": "research",
-          "end": "12:03",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "12:02",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "12:07",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "12:03",
-          "title": "codex"
-        },
-        {
-          "cat": "coding",
-          "end": "12:10",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "12:07",
-          "title": "codex"
-        },
-        {
-          "cat": "coding",
-          "end": "12:12",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "12:11",
-          "title": "codex"
-        },
-        {
-          "cat": "research",
-          "end": "12:32",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "12:13",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "12:34",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "12:32",
-          "title": "codex"
-        },
-        {
-          "cat": "research",
-          "end": "12:39",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "12:34",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "12:42",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "12:39",
-          "title": "codex"
-        },
-        {
-          "cat": "research",
-          "end": "12:45",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "12:42",
-          "title": "zotero"
-        },
-        {
-          "cat": "writing",
-          "end": "12:49",
-          "note": "overleaf.com",
-          "src": "macos",
-          "start": "12:48",
-          "title": "Your projects - Overleaf, Online LaTeX Editor"
-        },
-        {
-          "cat": "writing",
-          "end": "12:53",
-          "note": "overleaf.com",
-          "src": "macos",
-          "start": "12:51",
-          "title": "Your projects - Overleaf, Online LaTeX Editor"
-        },
-        {
-          "cat": "research",
-          "end": "13:03",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "12:53",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "13:18",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "13:10",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "13:19",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "13:18",
-          "title": "codex"
-        },
-        {
-          "cat": "research",
-          "end": "13:21",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "13:20",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "13:22",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "13:21",
-          "title": "codex"
-        },
-        {
-          "cat": "research",
-          "end": "13:26",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "13:24",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "13:28",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "13:26",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "13:31",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "13:28",
-          "title": "codex"
-        },
-        {
-          "cat": "research",
-          "end": "13:33",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "13:31",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "13:36",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "13:34",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "13:42",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "13:37",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "13:44",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "13:42",
-          "title": "codex"
-        },
-        {
-          "cat": "writing",
-          "end": "14:24",
-          "note": "overleaf.com",
-          "src": "macos",
-          "start": "14:22",
-          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
-        },
-        {
-          "cat": "research",
-          "end": "14:27",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "14:24",
-          "title": "zotero"
-        },
-        {
-          "cat": "research",
-          "end": "14:33",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "14:27",
-          "title": "zotero"
-        },
-        {
-          "cat": "writing",
-          "end": "14:34",
-          "note": "docs.google.com",
-          "src": "macos",
-          "start": "14:33",
-          "title": "Agents - Google Slides"
-        },
-        {
-          "cat": "research",
-          "end": "14:36",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "14:34",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "14:37",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "14:36",
-          "title": "codex"
-        },
-        {
-          "cat": "coding",
-          "end": "14:40",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "14:37",
-          "title": "codex"
-        },
-        {
-          "cat": "coding",
-          "end": "14:43",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "14:41",
-          "title": "codex"
-        },
-        {
-          "cat": "research",
-          "end": "14:58",
-          "note": "org.zotero.zotero",
-          "src": "macos",
-          "start": "14:44",
-          "title": "zotero"
-        },
-        {
-          "cat": "coding",
-          "end": "15:00",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "14:58",
-          "title": "codex"
-        },
-        {
-          "cat": "coding",
-          "end": "15:01",
-          "note": "com.openai.codex",
-          "src": "macos",
-          "start": "15:00",
-          "title": "codex"
-        }
-      ],
-      "key": "2026-11-28",
-      "logged": 169,
-      "ratio": 0.9635723704268387,
-      "real": 163,
-      "stats": {
-        "contextSwitches": 27,
-        "justOneMoreThing": 0,
-        "longestFocus": "2h 43m",
-        "tabsOpened": 0
-      },
-      "weekend": true
-    },
-    {
-      "key": "2026-11-29",
-      "dayNum": 29,
-      "dow": 0,
-      "weekend": true,
-      "dateShort": "Sun, Nov 29",
-      "dateLong": "Sunday, November 29",
-      "dayStart": "13:12",
-      "dayEnd": "17:57",
-      "events": [
-        {
-          "start": "13:12",
-          "end": "13:13",
-          "cat": "coding",
-          "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
-        },
-        {
-          "start": "13:13",
-          "end": "13:17",
-          "cat": "research",
-          "src": "macos",
-          "title": "English Reading Practice",
-          "note": "ada-english-reading-practice.dicedabode5.chatgpt.site"
-        },
-        {
-          "start": "13:17",
-          "end": "13:19",
-          "cat": "coding",
-          "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
-        },
-        {
-          "start": "13:19",
-          "end": "13:22",
-          "cat": "coding",
-          "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
-        },
-        {
-          "start": "13:22",
-          "end": "13:23",
-          "cat": "research",
-          "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
-        },
-        {
-          "start": "13:25",
-          "end": "13:45",
-          "cat": "research",
-          "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
-        },
-        {
-          "start": "13:45",
-          "end": "13:56",
-          "cat": "coding",
-          "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
-        },
-        {
-          "start": "13:56",
-          "end": "14:50",
-          "cat": "coding",
-          "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
-        },
-        {
-          "start": "14:55",
-          "end": "14:59",
-          "cat": "coding",
-          "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
-        },
-        {
-          "start": "15:00",
-          "end": "15:01",
-          "cat": "personal",
-          "src": "macos",
-          "title": "Studio Staples | Yoga Leggings | 30% Off Sitewide | ALO",
-          "note": "aloyoga.com"
-        },
-        {
-          "start": "15:03",
-          "end": "15:05",
-          "cat": "personal",
-          "src": "macos",
-          "title": "Shop All Women | 30% Off Sitewide | ALO",
-          "note": "aloyoga.com"
-        },
-        {
-          "start": "15:05",
-          "end": "15:07",
-          "cat": "personal",
-          "src": "macos",
-          "title": "Tops | 30% Off Sitewide | ALO",
-          "note": "aloyoga.com"
-        },
-        {
-          "start": "15:10",
-          "end": "15:14",
-          "cat": "coding",
-          "src": "claude",
-          "title": "Claude session · bench",
-          "note": "66 hits"
-        },
-        {
-          "start": "15:15",
-          "end": "16:10",
-          "cat": "coding",
-          "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
-        },
-        {
-          "start": "16:10",
-          "end": "16:14",
-          "cat": "coding",
-          "src": "claude",
-          "title": "Claude session · bench",
-          "note": "838 hits"
-        },
-        {
-          "start": "16:14",
-          "end": "16:15",
-          "cat": "admin",
-          "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
-        },
-        {
-          "start": "16:15",
-          "end": "16:47",
-          "cat": "coding",
-          "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
-        },
-        {
-          "start": "16:50",
-          "end": "16:50",
-          "cat": "admin",
-          "src": "macos",
-          "title": "On Demand Delivery",
-          "note": "del.dhl.com"
-        },
-        {
-          "start": "16:51",
-          "end": "16:52",
-          "cat": "coding",
-          "src": "claude",
-          "title": "Claude session · bench",
-          "note": "135 hits"
-        },
-        {
-          "start": "16:52",
-          "end": "16:54",
-          "cat": "coding",
-          "src": "claude",
-          "title": "Claude session · bench",
-          "note": "135 hits"
-        },
-        {
-          "start": "16:54",
-          "end": "16:55",
-          "cat": "coding",
-          "src": "claude",
-          "title": "Claude session · bench",
-          "note": "135 hits"
-        },
-        {
-          "start": "16:56",
-          "end": "17:01",
-          "cat": "coding",
-          "src": "claude",
-          "title": "Claude session · bench",
-          "note": "135 hits"
-        },
-        {
-          "start": "17:01",
-          "end": "17:27",
-          "cat": "coding",
-          "src": "claude",
-          "title": "Claude session · bench",
-          "note": "135 hits"
-        },
-        {
-          "start": "17:28",
-          "end": "17:32",
-          "cat": "coding",
-          "src": "claude",
-          "title": "Claude session · bench",
-          "note": "197 hits"
-        },
-        {
-          "start": "17:32",
-          "end": "17:37",
-          "cat": "coding",
-          "src": "claude",
-          "title": "Claude session · bench",
-          "note": "197 hits"
-        },
-        {
-          "start": "17:37",
-          "end": "17:38",
-          "cat": "coding",
-          "src": "claude",
-          "title": "Claude session · bench",
-          "note": "197 hits"
-        },
-        {
-          "start": "17:38",
-          "end": "17:40",
-          "cat": "coding",
-          "src": "claude",
-          "title": "Claude session · bench",
-          "note": "197 hits"
-        },
-        {
-          "start": "17:41",
-          "end": "17:41",
-          "cat": "coding",
-          "src": "claude",
-          "title": "Claude session · bench",
-          "note": "197 hits"
-        },
-        {
-          "start": "17:41",
-          "end": "17:43",
-          "cat": "research",
-          "src": "macos",
-          "title": "How a PhD Can Survive? | Ada's Notes",
-          "note": "adaren100.github.io"
-        },
-        {
-          "start": "17:43",
-          "end": "17:48",
-          "cat": "coding",
-          "src": "macos",
-          "title": "public_sql_88 · ask_human",
-          "note": "file:///private/tmp/claude-501/-Users-ad"
-        },
-        {
-          "start": "17:49",
-          "end": "17:52",
-          "cat": "coding",
-          "src": "claude",
-          "title": "Claude session · bench",
-          "note": "34 hits"
-        },
-        {
-          "start": "17:52",
-          "end": "17:57",
-          "cat": "coding",
-          "src": "claude",
-          "title": "Claude session · bench",
-          "note": "34 hits"
-        }
-      ],
-      "logged": 265,
-      "real": 259,
-      "deep": 259,
-      "ratio": 0.976728319217099,
-      "stats": {
-        "contextSwitches": 12,
+        "contextSwitches": 2,
         "tabsOpened": 0,
-        "longestFocus": "1h 40m",
-        "justOneMoreThing": 2
+        "longestFocus": "57m",
+        "justOneMoreThing": 0
       }
     },
     {
-      "key": "2026-11-30",
-      "dayNum": 30,
+      "key": "2026-12-2",
+      "dayNum": 2,
+      "dow": 3,
+      "weekend": false,
+      "dateShort": "Wed, Dec 2",
+      "dateLong": "Wednesday, December 2",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-3",
+      "dayNum": 3,
+      "dow": 4,
+      "weekend": false,
+      "dateShort": "Thu, Dec 3",
+      "dateLong": "Thursday, December 3",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-4",
+      "dayNum": 4,
+      "dow": 5,
+      "weekend": false,
+      "dateShort": "Fri, Dec 4",
+      "dateLong": "Friday, December 4",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-5",
+      "dayNum": 5,
+      "dow": 6,
+      "weekend": true,
+      "dateShort": "Sat, Dec 5",
+      "dateLong": "Saturday, December 5",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-6",
+      "dayNum": 6,
+      "dow": 0,
+      "weekend": true,
+      "dateShort": "Sun, Dec 6",
+      "dateLong": "Sunday, December 6",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-7",
+      "dayNum": 7,
       "dow": 1,
       "weekend": false,
-      "dateShort": "Mon, Nov 30",
-      "dateLong": "Monday, November 30",
-      "dayStart": "10:00",
-      "dayEnd": "10:31",
-      "events": [
-        {
-          "start": "10:00",
-          "end": "10:11",
-          "cat": "admin",
-          "src": "chrome",
-          "title": "ALTA Monthly Seminars: Thank You and See You Next Year - ada",
-          "note": "mail.google.com"
-        },
-        {
-          "start": "10:11",
-          "end": "10:18",
-          "cat": "coding",
-          "src": "claude",
-          "title": "Claude session · bench",
-          "note": "33 hits"
-        },
-        {
-          "start": "10:18",
-          "end": "10:26",
-          "cat": "admin",
-          "src": "chrome",
-          "title": "ALTA Monthly Seminars: Thank You and See You Next Year - ada",
-          "note": "mail.google.com"
-        },
-        {
-          "start": "10:26",
-          "end": "10:28",
-          "cat": "personal",
-          "src": "chrome",
-          "title": "Affordable Furniture and Home Inspiration - IKEA Australia",
-          "note": "ikea.com.au"
-        },
-        {
-          "start": "10:28",
-          "end": "10:31",
-          "cat": "admin",
-          "src": "chrome",
-          "title": "AI teammates that finish the work | Grok Bot",
-          "note": "google.com"
-        }
-      ],
-      "logged": 31,
-      "real": 7,
-      "deep": 7,
-      "ratio": 0.21146869660925544,
+      "dateShort": "Mon, Dec 7",
+      "dateLong": "Monday, December 7",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
       "stats": {
-        "contextSwitches": 4,
-        "tabsOpened": 12,
-        "longestFocus": "7m",
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-8",
+      "dayNum": 8,
+      "dow": 2,
+      "weekend": false,
+      "dateShort": "Tue, Dec 8",
+      "dateLong": "Tuesday, December 8",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-9",
+      "dayNum": 9,
+      "dow": 3,
+      "weekend": false,
+      "dateShort": "Wed, Dec 9",
+      "dateLong": "Wednesday, December 9",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-10",
+      "dayNum": 10,
+      "dow": 4,
+      "weekend": false,
+      "dateShort": "Thu, Dec 10",
+      "dateLong": "Thursday, December 10",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-11",
+      "dayNum": 11,
+      "dow": 5,
+      "weekend": false,
+      "dateShort": "Fri, Dec 11",
+      "dateLong": "Friday, December 11",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-12",
+      "dayNum": 12,
+      "dow": 6,
+      "weekend": true,
+      "dateShort": "Sat, Dec 12",
+      "dateLong": "Saturday, December 12",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-13",
+      "dayNum": 13,
+      "dow": 0,
+      "weekend": true,
+      "dateShort": "Sun, Dec 13",
+      "dateLong": "Sunday, December 13",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-14",
+      "dayNum": 14,
+      "dow": 1,
+      "weekend": false,
+      "dateShort": "Mon, Dec 14",
+      "dateLong": "Monday, December 14",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-15",
+      "dayNum": 15,
+      "dow": 2,
+      "weekend": false,
+      "dateShort": "Tue, Dec 15",
+      "dateLong": "Tuesday, December 15",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-16",
+      "dayNum": 16,
+      "dow": 3,
+      "weekend": false,
+      "dateShort": "Wed, Dec 16",
+      "dateLong": "Wednesday, December 16",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-17",
+      "dayNum": 17,
+      "dow": 4,
+      "weekend": false,
+      "dateShort": "Thu, Dec 17",
+      "dateLong": "Thursday, December 17",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-18",
+      "dayNum": 18,
+      "dow": 5,
+      "weekend": false,
+      "dateShort": "Fri, Dec 18",
+      "dateLong": "Friday, December 18",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-19",
+      "dayNum": 19,
+      "dow": 6,
+      "weekend": true,
+      "dateShort": "Sat, Dec 19",
+      "dateLong": "Saturday, December 19",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-20",
+      "dayNum": 20,
+      "dow": 0,
+      "weekend": true,
+      "dateShort": "Sun, Dec 20",
+      "dateLong": "Sunday, December 20",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-21",
+      "dayNum": 21,
+      "dow": 1,
+      "weekend": false,
+      "dateShort": "Mon, Dec 21",
+      "dateLong": "Monday, December 21",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-22",
+      "dayNum": 22,
+      "dow": 2,
+      "weekend": false,
+      "dateShort": "Tue, Dec 22",
+      "dateLong": "Tuesday, December 22",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-23",
+      "dayNum": 23,
+      "dow": 3,
+      "weekend": false,
+      "dateShort": "Wed, Dec 23",
+      "dateLong": "Wednesday, December 23",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-24",
+      "dayNum": 24,
+      "dow": 4,
+      "weekend": false,
+      "dateShort": "Thu, Dec 24",
+      "dateLong": "Thursday, December 24",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-25",
+      "dayNum": 25,
+      "dow": 5,
+      "weekend": false,
+      "dateShort": "Fri, Dec 25",
+      "dateLong": "Friday, December 25",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-26",
+      "dayNum": 26,
+      "dow": 6,
+      "weekend": true,
+      "dateShort": "Sat, Dec 26",
+      "dateLong": "Saturday, December 26",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-27",
+      "dayNum": 27,
+      "dow": 0,
+      "weekend": true,
+      "dateShort": "Sun, Dec 27",
+      "dateLong": "Sunday, December 27",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-28",
+      "dayNum": 28,
+      "dow": 1,
+      "weekend": false,
+      "dateShort": "Mon, Dec 28",
+      "dateLong": "Monday, December 28",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-29",
+      "dayNum": 29,
+      "dow": 2,
+      "weekend": false,
+      "dateShort": "Tue, Dec 29",
+      "dateLong": "Tuesday, December 29",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-30",
+      "dayNum": 30,
+      "dow": 3,
+      "weekend": false,
+      "dateShort": "Wed, Dec 30",
+      "dateLong": "Wednesday, December 30",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-31",
+      "dayNum": 31,
+      "dow": 4,
+      "weekend": false,
+      "dateShort": "Thu, Dec 31",
+      "dateLong": "Thursday, December 31",
+      "dayStart": "09:00",
+      "dayEnd": "17:00",
+      "events": [],
+      "logged": 0,
+      "real": 0,
+      "deep": 0,
+      "ratio": 0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "0m",
         "justOneMoreThing": 0
       }
     }
