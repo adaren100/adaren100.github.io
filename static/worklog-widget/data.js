@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-02T10:20:15+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-03T10:20:18+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -109533,546 +109533,546 @@
     },
     "days": [
       {
-        "key": "2026-12-1",
-        "dayNum": 1,
-        "dow": 2,
-        "weekend": false,
-        "dateShort": "Tue, Dec 1",
         "dateLong": "Tuesday, December 1",
-        "dayStart": "09:07",
+        "dateShort": "Tue, Dec 1",
         "dayEnd": "18:46",
+        "dayNum": 1,
+        "dayStart": "09:07",
+        "deep": 291,
+        "dow": 2,
         "events": [
           {
-            "start": "09:07",
+            "cat": "coding",
             "end": "09:23",
-            "cat": "coding",
+            "note": "18 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "18 hits"
+            "start": "09:07",
+            "title": "Claude session · bench"
           },
           {
-            "start": "09:37",
+            "cat": "coding",
             "end": "10:05",
-            "cat": "coding",
+            "note": "anthropic.com",
             "src": "macos",
-            "title": "Patterns and problems in multiagent systems \\ Anthropic",
-            "note": "anthropic.com"
+            "start": "09:37",
+            "title": "Patterns and problems in multiagent systems \\ Anthropic"
           },
           {
-            "start": "10:06",
+            "cat": "coding",
             "end": "10:26",
-            "cat": "coding",
+            "note": "openrouter.ai",
             "src": "macos",
-            "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute",
-            "note": "openrouter.ai"
+            "start": "10:06",
+            "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute"
           },
           {
-            "start": "10:28",
+            "cat": "coding",
             "end": "10:40",
-            "cat": "coding",
+            "note": "21 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "21 hits"
+            "start": "10:28",
+            "title": "Claude session · bench"
           },
           {
-            "start": "10:46",
+            "cat": "coding",
             "end": "10:49",
-            "cat": "coding",
+            "note": "6 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "6 hits"
+            "start": "10:46",
+            "title": "Claude session · bench"
           },
           {
-            "start": "10:56",
+            "cat": "coding",
             "end": "11:00",
-            "cat": "coding",
+            "note": "55 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "55 hits"
+            "start": "10:56",
+            "title": "Claude session · bench"
           },
           {
-            "start": "11:00",
+            "cat": "admin",
             "end": "11:01",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "11:00",
+            "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "11:01",
+            "cat": "admin",
             "end": "11:09",
-            "cat": "admin",
+            "note": "translate.google.com",
             "src": "macos",
-            "title": "Google Translate",
-            "note": "translate.google.com"
+            "start": "11:01",
+            "title": "Google Translate"
           },
           {
-            "start": "11:10",
+            "cat": "coding",
             "end": "11:18",
-            "cat": "coding",
+            "note": "38 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "38 hits"
+            "start": "11:10",
+            "title": "Claude session · bench"
           },
           {
-            "start": "11:18",
+            "cat": "admin",
             "end": "11:26",
-            "cat": "admin",
+            "note": "translate.google.com",
             "src": "macos",
-            "title": "Google Translate",
-            "note": "translate.google.com"
+            "start": "11:18",
+            "title": "Google Translate"
           },
           {
-            "start": "11:26",
+            "cat": "coding",
             "end": "11:32",
-            "cat": "coding",
+            "note": "26 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "26 hits"
+            "start": "11:26",
+            "title": "Claude session · bench"
           },
           {
-            "start": "11:35",
+            "cat": "coding",
             "end": "11:39",
-            "cat": "coding",
+            "note": "19 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "19 hits"
+            "start": "11:35",
+            "title": "Claude session · bench"
           },
           {
-            "start": "11:42",
+            "cat": "coding",
             "end": "11:48",
-            "cat": "coding",
+            "note": "71 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "71 hits"
+            "start": "11:42",
+            "title": "Claude session · bench"
           },
           {
-            "start": "11:48",
+            "cat": "admin",
             "end": "12:03",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "11:48",
+            "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "12:03",
+            "cat": "coding",
             "end": "12:06",
-            "cat": "coding",
+            "note": "19 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "19 hits"
+            "start": "12:03",
+            "title": "Claude session · bench"
           },
           {
-            "start": "12:06",
+            "cat": "admin",
             "end": "12:13",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "12:06",
+            "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "12:13",
+            "cat": "coding",
             "end": "12:16",
-            "cat": "coding",
+            "note": "26 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "26 hits"
+            "start": "12:13",
+            "title": "Claude session · bench"
           },
           {
-            "start": "12:16",
+            "cat": "admin",
             "end": "12:43",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "12:16",
+            "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "12:59",
+            "cat": "coding",
             "end": "13:02",
-            "cat": "coding",
+            "note": "4 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "4 hits"
+            "start": "12:59",
+            "title": "Claude session · bench"
           },
           {
-            "start": "13:06",
+            "cat": "coding",
             "end": "13:09",
-            "cat": "coding",
+            "note": "22 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "22 hits"
+            "start": "13:06",
+            "title": "Claude session · bench"
           },
           {
-            "start": "13:09",
+            "cat": "admin",
             "end": "13:12",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "13:09",
+            "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "13:16",
+            "cat": "admin",
             "end": "13:17",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-            "note": "sport.mq.edu.au"
+            "start": "13:16",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
           },
           {
-            "start": "13:18",
+            "cat": "admin",
             "end": "13:21",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Fees & charges | Macquarie University Sport & Aquatic Centre",
-            "note": "sport.mq.edu.au"
+            "start": "13:18",
+            "title": "Fees & charges | Macquarie University Sport & Aquatic Centre"
           },
           {
-            "start": "13:21",
+            "cat": "coding",
             "end": "13:24",
-            "cat": "coding",
+            "note": "7 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "7 hits"
+            "start": "13:21",
+            "title": "Claude session · bench"
           },
           {
-            "start": "13:24",
+            "cat": "admin",
             "end": "13:27",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Fees & charges | Macquarie University Sport & Aquatic Centre",
-            "note": "sport.mq.edu.au"
+            "start": "13:24",
+            "title": "Fees & charges | Macquarie University Sport & Aquatic Centre"
           },
           {
-            "start": "13:28",
+            "cat": "coding",
             "end": "13:39",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "13:28",
+            "title": "codex"
           },
           {
-            "start": "13:39",
+            "cat": "research",
             "end": "13:41",
-            "cat": "research",
+            "note": "ada-english-reading-practice.dicedabode5.chatgpt.site",
             "src": "macos",
-            "title": "English Reading Practice",
-            "note": "ada-english-reading-practice.dicedabode5.chatgpt.site"
+            "start": "13:39",
+            "title": "English Reading Practice"
           },
           {
-            "start": "13:41",
+            "cat": "coding",
             "end": "13:51",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "13:41",
+            "title": "codex"
           },
           {
-            "start": "13:51",
+            "cat": "personal",
             "end": "14:06",
-            "cat": "personal",
+            "note": "primevideo.com",
             "src": "macos",
-            "title": "Prime Video: Bluey - Camping & Other Stories",
-            "note": "primevideo.com"
+            "start": "13:51",
+            "title": "Prime Video: Bluey - Camping & Other Stories"
           },
           {
-            "start": "14:06",
+            "cat": "coding",
             "end": "14:09",
-            "cat": "coding",
+            "note": "12 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "12 hits"
+            "start": "14:06",
+            "title": "Claude session · bench"
           },
           {
-            "start": "14:09",
+            "cat": "personal",
             "end": "14:26",
-            "cat": "personal",
+            "note": "primevideo.com",
             "src": "macos",
-            "title": "Prime Video: Bluey - Camping & Other Stories",
-            "note": "primevideo.com"
+            "start": "14:09",
+            "title": "Prime Video: Bluey - Camping & Other Stories"
           },
           {
-            "start": "14:26",
+            "cat": "coding",
             "end": "14:29",
-            "cat": "coding",
+            "note": "6 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "6 hits"
+            "start": "14:26",
+            "title": "Claude session · bench"
           },
           {
-            "start": "14:29",
+            "cat": "personal",
             "end": "14:36",
-            "cat": "personal",
+            "note": "primevideo.com",
             "src": "macos",
-            "title": "Prime Video: Bluey - Camping & Other Stories",
-            "note": "primevideo.com"
+            "start": "14:29",
+            "title": "Prime Video: Bluey - Camping & Other Stories"
           },
           {
-            "start": "14:36",
+            "cat": "coding",
             "end": "14:39",
-            "cat": "coding",
+            "note": "9 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "9 hits"
+            "start": "14:36",
+            "title": "Claude session · bench"
           },
           {
-            "start": "14:39",
+            "cat": "personal",
             "end": "14:51",
-            "cat": "personal",
+            "note": "primevideo.com",
             "src": "macos",
-            "title": "Prime Video: Bluey - Camping & Other Stories",
-            "note": "primevideo.com"
+            "start": "14:39",
+            "title": "Prime Video: Bluey - Camping & Other Stories"
           },
           {
-            "start": "14:51",
+            "cat": "writing",
             "end": "14:58",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Reading - Google Slides",
-            "note": "docs.google.com"
+            "start": "14:51",
+            "title": "Reading - Google Slides"
           },
           {
-            "start": "14:58",
+            "cat": "admin",
             "end": "15:02",
-            "cat": "admin",
+            "note": "translate.google.com",
             "src": "macos",
-            "title": "Google Translate",
-            "note": "translate.google.com"
+            "start": "14:58",
+            "title": "Google Translate"
           },
           {
-            "start": "15:02",
+            "cat": "admin",
             "end": "15:05",
-            "cat": "admin",
+            "note": "translate.google.com",
             "src": "macos",
-            "title": "Google Translate",
-            "note": "translate.google.com"
+            "start": "15:02",
+            "title": "Google Translate"
           },
           {
-            "start": "15:06",
+            "cat": "coding",
             "end": "15:08",
-            "cat": "coding",
+            "note": "12 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "12 hits"
+            "start": "15:06",
+            "title": "Claude session · bench"
           },
           {
-            "start": "15:08",
+            "cat": "coding",
             "end": "15:09",
-            "cat": "coding",
+            "note": "12 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "12 hits"
+            "start": "15:08",
+            "title": "Claude session · bench"
           },
           {
-            "start": "15:09",
-            "end": "15:11",
             "cat": "personal",
+            "end": "15:11",
+            "note": "x.com",
             "src": "macos",
-            "title": "X 上的 Dario Amodei：“In We Must Pace the Frontier, I argued th",
-            "note": "x.com"
+            "start": "15:09",
+            "title": "X 上的 Dario Amodei：“In We Must Pace the Frontier, I argued th"
           },
           {
-            "start": "15:11",
+            "cat": "research",
             "end": "15:12",
-            "cat": "research",
+            "note": "openreview.net",
             "src": "macos",
-            "title": "Carolyn Zou | OpenReview",
-            "note": "openreview.net"
+            "start": "15:11",
+            "title": "Carolyn Zou | OpenReview"
           },
           {
-            "start": "15:13",
+            "cat": "coding",
             "end": "15:31",
-            "cat": "coding",
+            "note": "platform.claude.com",
             "src": "macos",
-            "title": "Dashboard | Claude Platform",
-            "note": "platform.claude.com"
+            "start": "15:13",
+            "title": "Dashboard | Claude Platform"
           },
           {
-            "start": "15:32",
+            "cat": "research",
             "end": "15:36",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agent",
-            "note": "arxiv.org"
+            "start": "15:32",
+            "title": "SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agent"
           },
           {
-            "start": "15:36",
+            "cat": "coding",
             "end": "15:44",
-            "cat": "coding",
+            "note": "18 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "18 hits"
+            "start": "15:36",
+            "title": "Claude session · bench"
           },
           {
-            "start": "15:44",
+            "cat": "coding",
             "end": "15:48",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "15:44",
+            "title": "VSCode"
           },
           {
-            "start": "15:48",
+            "cat": "research",
             "end": "15:50",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agent",
-            "note": "arxiv.org"
+            "start": "15:48",
+            "title": "SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agent"
           },
           {
-            "start": "15:51",
+            "cat": "writing",
             "end": "15:57",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "15:51",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "15:57",
+            "cat": "admin",
             "end": "15:58",
-            "cat": "admin",
+            "note": "translate.google.com",
             "src": "macos",
-            "title": "Google Translate",
-            "note": "translate.google.com"
+            "start": "15:57",
+            "title": "Google Translate"
           },
           {
-            "start": "15:58",
-            "end": "16:06",
             "cat": "writing",
+            "end": "16:06",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "15:58",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "16:06",
+            "cat": "coding",
             "end": "16:09",
-            "cat": "coding",
+            "note": "assets.claude.com",
             "src": "macos",
-            "title": "Sabotage Risk Report: Claude Opus 4.6",
-            "note": "assets.claude.com"
+            "start": "16:06",
+            "title": "Sabotage Risk Report: Claude Opus 4.6"
           },
           {
-            "start": "16:09",
+            "cat": "research",
             "end": "16:12",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent ",
-            "note": "arxiv.org"
+            "start": "16:09",
+            "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent "
           },
           {
-            "start": "16:13",
+            "cat": "admin",
             "end": "16:15",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "16:13",
+            "title": "Outlook"
           },
           {
-            "start": "16:15",
+            "cat": "admin",
             "end": "16:19",
-            "cat": "admin",
+            "note": "wd3.myworkday.com",
             "src": "macos",
-            "title": "View Job Posting Details - Workday",
-            "note": "wd3.myworkday.com"
+            "start": "16:15",
+            "title": "View Job Posting Details - Workday"
           },
           {
-            "start": "16:19",
+            "cat": "admin",
             "end": "16:21",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "16:19",
+            "title": "Outlook"
           },
           {
-            "start": "16:23",
+            "cat": "admin",
             "end": "16:25",
-            "cat": "admin",
+            "note": "mq.edu.au",
             "src": "macos",
-            "title": "Macquarie University | Top 1.5% in the world | Multiply your",
-            "note": "mq.edu.au"
+            "start": "16:23",
+            "title": "Macquarie University | Top 1.5% in the world | Multiply your"
           },
           {
-            "start": "16:25",
+            "cat": "admin",
             "end": "16:27",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "16:25",
+            "title": "Outlook"
           },
           {
-            "start": "16:27",
+            "cat": "research",
             "end": "16:29",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent ",
-            "note": "arxiv.org"
+            "start": "16:27",
+            "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent "
           },
           {
-            "start": "16:30",
+            "cat": "research",
             "end": "17:01",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent ",
-            "note": "arxiv.org"
+            "start": "16:30",
+            "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent "
           },
           {
-            "start": "17:01",
+            "cat": "coding",
             "end": "17:04",
-            "cat": "coding",
+            "note": "1 hit",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "1 hit"
+            "start": "17:01",
+            "title": "Claude session · bench"
           },
           {
-            "start": "17:04",
+            "cat": "research",
             "end": "17:13",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent ",
-            "note": "arxiv.org"
+            "start": "17:04",
+            "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent "
           },
           {
-            "start": "17:15",
+            "cat": "research",
             "end": "17:31",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent ",
-            "note": "arxiv.org"
+            "start": "17:15",
+            "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent "
           },
           {
-            "start": "17:31",
+            "cat": "coding",
             "end": "17:34",
-            "cat": "coding",
+            "note": "35 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "35 hits"
+            "start": "17:31",
+            "title": "Claude session · bench"
           },
           {
-            "start": "17:51",
+            "cat": "coding",
             "end": "17:54",
-            "cat": "coding",
+            "note": "18 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "18 hits"
+            "start": "17:51",
+            "title": "Claude session · bench"
           },
           {
-            "start": "18:42",
-            "end": "18:46",
             "cat": "coding",
+            "end": "18:46",
+            "note": "41 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "41 hits"
+            "start": "18:42",
+            "title": "Claude session · bench"
           }
         ],
+        "key": "2026-12-1",
         "logged": 437,
-        "real": 291,
-        "deep": 291,
         "ratio": 0.6650326292653069,
+        "real": 291,
         "stats": {
           "contextSwitches": 42,
-          "tabsOpened": 0,
+          "justOneMoreThing": 6,
           "longestFocus": "1h 23m",
-          "justOneMoreThing": 6
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
         "key": "2026-12-2",
@@ -110081,35 +110081,299 @@
         "weekend": false,
         "dateShort": "Wed, Dec 2",
         "dateLong": "Wednesday, December 2",
-        "dayStart": "10:10",
-        "dayEnd": "10:20",
+        "dayStart": "10:09",
+        "dayEnd": "18:46",
         "events": [
           {
-            "start": "10:10",
-            "end": "10:15",
-            "cat": "writing",
-            "src": "local",
-            "title": "2026-12-02-cellgemma-predicting-cell-responses-to-help-accel",
-            "note": "3 hits"
+            "start": "10:09",
+            "end": "10:12",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Outlook",
+            "note": "com.microsoft.Outlook"
           },
           {
-            "start": "10:17",
-            "end": "10:20",
+            "start": "10:12",
+            "end": "10:13",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+            "note": "sport.mq.edu.au"
+          },
+          {
+            "start": "10:13",
+            "end": "10:22",
             "cat": "coding",
-            "src": "chrome",
-            "title": "public_sql_26 · baseline",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "10:23",
+            "end": "10:25",
+            "cat": "coding",
+            "src": "macos",
+            "title": "public_sql_97 · baseline",
             "note": "file:///Users/ada/Documents/MQ/repo/hil-"
+          },
+          {
+            "start": "10:25",
+            "end": "10:27",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(2) 主页 / X",
+            "note": "x.com"
+          },
+          {
+            "start": "10:28",
+            "end": "10:30",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "10:30",
+            "end": "10:56",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "11:00",
+            "end": "11:09",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "11:09",
+            "end": "11:23",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "11:27",
+            "end": "11:28",
+            "cat": "admin",
+            "src": "macos",
+            "title": "berkshire hathaway stock class a and class b - Google Search",
+            "note": "google.com"
+          },
+          {
+            "start": "11:28",
+            "end": "11:58",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "11:59",
+            "end": "12:01",
+            "cat": "research",
+            "src": "macos",
+            "title": "English Reading Practice",
+            "note": "ada-english-reading-practice.dicedabode5.chatgpt.site"
+          },
+          {
+            "start": "12:01",
+            "end": "13:16",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "13:16",
+            "end": "13:24",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "13:33",
+            "end": "13:40",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "13:40",
+            "end": "13:45",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "87 hits"
+          },
+          {
+            "start": "13:45",
+            "end": "13:46",
+            "cat": "research",
+            "src": "macos",
+            "title": "English Reading Practice",
+            "note": "ada-english-reading-practice.dicedabode5.chatgpt.site"
+          },
+          {
+            "start": "13:47",
+            "end": "14:04",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "14:08",
+            "end": "14:11",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(6) YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "14:11",
+            "end": "14:12",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "19 hits"
+          },
+          {
+            "start": "14:12",
+            "end": "14:18",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "19 hits"
+          },
+          {
+            "start": "14:20",
+            "end": "14:22",
+            "cat": "admin",
+            "src": "macos",
+            "title": "流畅阅读 · 设置",
+            "note": "chrome-extension://djnlaiohfaaifbibleebj"
+          },
+          {
+            "start": "14:23",
+            "end": "14:33",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "31 hits"
+          },
+          {
+            "start": "14:38",
+            "end": "15:05",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "15:05",
+            "end": "15:05",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Responding to Disclosures of Gender-based Violence",
+            "note": "wd3-media.myworkdaycdn.com"
+          },
+          {
+            "start": "15:05",
+            "end": "15:14",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Responding to Disclosures of Gender-based Violence",
+            "note": "wd3-media.myworkdaycdn.com"
+          },
+          {
+            "start": "15:16",
+            "end": "15:29",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "15:29",
+            "end": "15:39",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "50 hits"
+          },
+          {
+            "start": "15:42",
+            "end": "16:10",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "16:10",
+            "end": "16:19",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "186 hits"
+          },
+          {
+            "start": "16:19",
+            "end": "16:54",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "75 hits"
+          },
+          {
+            "start": "16:55",
+            "end": "16:58",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "16 hits"
+          },
+          {
+            "start": "17:06",
+            "end": "17:10",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "17:10",
+            "end": "17:14",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "54 hits"
+          },
+          {
+            "start": "17:14",
+            "end": "18:46",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
           }
         ],
-        "logged": 9,
-        "real": 9,
-        "deep": 9,
-        "ratio": 1.0,
+        "logged": 470,
+        "real": 448,
+        "deep": 448,
+        "ratio": 0.9526769863711835,
         "stats": {
-          "contextSwitches": 1,
-          "tabsOpened": 3,
-          "longestFocus": "9m",
-          "justOneMoreThing": 0
+          "contextSwitches": 16,
+          "tabsOpened": 0,
+          "longestFocus": "3h 18m",
+          "justOneMoreThing": 4
         }
       },
       {
@@ -110119,17 +110383,82 @@
         "weekend": false,
         "dateShort": "Thu, Dec 3",
         "dateLong": "Thursday, December 3",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "09:49",
+        "dayEnd": "10:16",
+        "events": [
+          {
+            "start": "09:49",
+            "end": "09:51",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Outlook",
+            "note": "com.microsoft.Outlook"
+          },
+          {
+            "start": "09:51",
+            "end": "09:54",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "71 hits"
+          },
+          {
+            "start": "09:55",
+            "end": "09:56",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "71 hits"
+          },
+          {
+            "start": "09:56",
+            "end": "10:01",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "71 hits"
+          },
+          {
+            "start": "10:01",
+            "end": "10:03",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "71 hits"
+          },
+          {
+            "start": "10:06",
+            "end": "10:09",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "18 hits"
+          },
+          {
+            "start": "10:10",
+            "end": "10:11",
+            "cat": "coding",
+            "src": "macos",
+            "title": "plugins/pstack/skills/ketchup/SKILL.md at main · cursor/plug",
+            "note": "github.com"
+          },
+          {
+            "start": "10:13",
+            "end": "10:16",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          }
+        ],
+        "logged": 20,
+        "real": 19,
+        "deep": 19,
+        "ratio": 0.9334518299907507,
         "stats": {
-          "contextSwitches": 0,
+          "contextSwitches": 1,
           "tabsOpened": 0,
-          "longestFocus": "0m",
+          "longestFocus": "19m",
           "justOneMoreThing": 0
         }
       },
@@ -110764,546 +111093,546 @@
   },
   "days": [
     {
-      "key": "2026-12-1",
-      "dayNum": 1,
-      "dow": 2,
-      "weekend": false,
-      "dateShort": "Tue, Dec 1",
       "dateLong": "Tuesday, December 1",
-      "dayStart": "09:07",
+      "dateShort": "Tue, Dec 1",
       "dayEnd": "18:46",
+      "dayNum": 1,
+      "dayStart": "09:07",
+      "deep": 291,
+      "dow": 2,
       "events": [
         {
-          "start": "09:07",
+          "cat": "coding",
           "end": "09:23",
-          "cat": "coding",
+          "note": "18 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "18 hits"
+          "start": "09:07",
+          "title": "Claude session · bench"
         },
         {
-          "start": "09:37",
+          "cat": "coding",
           "end": "10:05",
-          "cat": "coding",
+          "note": "anthropic.com",
           "src": "macos",
-          "title": "Patterns and problems in multiagent systems \\ Anthropic",
-          "note": "anthropic.com"
+          "start": "09:37",
+          "title": "Patterns and problems in multiagent systems \\ Anthropic"
         },
         {
-          "start": "10:06",
+          "cat": "coding",
           "end": "10:26",
-          "cat": "coding",
+          "note": "openrouter.ai",
           "src": "macos",
-          "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute",
-          "note": "openrouter.ai"
+          "start": "10:06",
+          "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute"
         },
         {
-          "start": "10:28",
+          "cat": "coding",
           "end": "10:40",
-          "cat": "coding",
+          "note": "21 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "21 hits"
+          "start": "10:28",
+          "title": "Claude session · bench"
         },
         {
-          "start": "10:46",
+          "cat": "coding",
           "end": "10:49",
-          "cat": "coding",
+          "note": "6 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "6 hits"
+          "start": "10:46",
+          "title": "Claude session · bench"
         },
         {
-          "start": "10:56",
+          "cat": "coding",
           "end": "11:00",
-          "cat": "coding",
+          "note": "55 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "55 hits"
+          "start": "10:56",
+          "title": "Claude session · bench"
         },
         {
-          "start": "11:00",
+          "cat": "admin",
           "end": "11:01",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "11:00",
+          "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "11:01",
+          "cat": "admin",
           "end": "11:09",
-          "cat": "admin",
+          "note": "translate.google.com",
           "src": "macos",
-          "title": "Google Translate",
-          "note": "translate.google.com"
+          "start": "11:01",
+          "title": "Google Translate"
         },
         {
-          "start": "11:10",
+          "cat": "coding",
           "end": "11:18",
-          "cat": "coding",
+          "note": "38 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "38 hits"
+          "start": "11:10",
+          "title": "Claude session · bench"
         },
         {
-          "start": "11:18",
+          "cat": "admin",
           "end": "11:26",
-          "cat": "admin",
+          "note": "translate.google.com",
           "src": "macos",
-          "title": "Google Translate",
-          "note": "translate.google.com"
+          "start": "11:18",
+          "title": "Google Translate"
         },
         {
-          "start": "11:26",
+          "cat": "coding",
           "end": "11:32",
-          "cat": "coding",
+          "note": "26 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "26 hits"
+          "start": "11:26",
+          "title": "Claude session · bench"
         },
         {
-          "start": "11:35",
+          "cat": "coding",
           "end": "11:39",
-          "cat": "coding",
+          "note": "19 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "19 hits"
+          "start": "11:35",
+          "title": "Claude session · bench"
         },
         {
-          "start": "11:42",
+          "cat": "coding",
           "end": "11:48",
-          "cat": "coding",
+          "note": "71 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "71 hits"
+          "start": "11:42",
+          "title": "Claude session · bench"
         },
         {
-          "start": "11:48",
+          "cat": "admin",
           "end": "12:03",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "11:48",
+          "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "12:03",
+          "cat": "coding",
           "end": "12:06",
-          "cat": "coding",
+          "note": "19 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "19 hits"
+          "start": "12:03",
+          "title": "Claude session · bench"
         },
         {
-          "start": "12:06",
+          "cat": "admin",
           "end": "12:13",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "12:06",
+          "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "12:13",
+          "cat": "coding",
           "end": "12:16",
-          "cat": "coding",
+          "note": "26 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "26 hits"
+          "start": "12:13",
+          "title": "Claude session · bench"
         },
         {
-          "start": "12:16",
+          "cat": "admin",
           "end": "12:43",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "12:16",
+          "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "12:59",
+          "cat": "coding",
           "end": "13:02",
-          "cat": "coding",
+          "note": "4 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "4 hits"
+          "start": "12:59",
+          "title": "Claude session · bench"
         },
         {
-          "start": "13:06",
+          "cat": "coding",
           "end": "13:09",
-          "cat": "coding",
+          "note": "22 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "22 hits"
+          "start": "13:06",
+          "title": "Claude session · bench"
         },
         {
-          "start": "13:09",
+          "cat": "admin",
           "end": "13:12",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "13:09",
+          "title": "Inbox (3,524) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "13:16",
+          "cat": "admin",
           "end": "13:17",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-          "note": "sport.mq.edu.au"
+          "start": "13:16",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
         },
         {
-          "start": "13:18",
+          "cat": "admin",
           "end": "13:21",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Fees & charges | Macquarie University Sport & Aquatic Centre",
-          "note": "sport.mq.edu.au"
+          "start": "13:18",
+          "title": "Fees & charges | Macquarie University Sport & Aquatic Centre"
         },
         {
-          "start": "13:21",
+          "cat": "coding",
           "end": "13:24",
-          "cat": "coding",
+          "note": "7 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "7 hits"
+          "start": "13:21",
+          "title": "Claude session · bench"
         },
         {
-          "start": "13:24",
+          "cat": "admin",
           "end": "13:27",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Fees & charges | Macquarie University Sport & Aquatic Centre",
-          "note": "sport.mq.edu.au"
+          "start": "13:24",
+          "title": "Fees & charges | Macquarie University Sport & Aquatic Centre"
         },
         {
-          "start": "13:28",
+          "cat": "coding",
           "end": "13:39",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "13:28",
+          "title": "codex"
         },
         {
-          "start": "13:39",
+          "cat": "research",
           "end": "13:41",
-          "cat": "research",
+          "note": "ada-english-reading-practice.dicedabode5.chatgpt.site",
           "src": "macos",
-          "title": "English Reading Practice",
-          "note": "ada-english-reading-practice.dicedabode5.chatgpt.site"
+          "start": "13:39",
+          "title": "English Reading Practice"
         },
         {
-          "start": "13:41",
+          "cat": "coding",
           "end": "13:51",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "13:41",
+          "title": "codex"
         },
         {
-          "start": "13:51",
+          "cat": "personal",
           "end": "14:06",
-          "cat": "personal",
+          "note": "primevideo.com",
           "src": "macos",
-          "title": "Prime Video: Bluey - Camping & Other Stories",
-          "note": "primevideo.com"
+          "start": "13:51",
+          "title": "Prime Video: Bluey - Camping & Other Stories"
         },
         {
-          "start": "14:06",
+          "cat": "coding",
           "end": "14:09",
-          "cat": "coding",
+          "note": "12 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "12 hits"
+          "start": "14:06",
+          "title": "Claude session · bench"
         },
         {
-          "start": "14:09",
+          "cat": "personal",
           "end": "14:26",
-          "cat": "personal",
+          "note": "primevideo.com",
           "src": "macos",
-          "title": "Prime Video: Bluey - Camping & Other Stories",
-          "note": "primevideo.com"
+          "start": "14:09",
+          "title": "Prime Video: Bluey - Camping & Other Stories"
         },
         {
-          "start": "14:26",
+          "cat": "coding",
           "end": "14:29",
-          "cat": "coding",
+          "note": "6 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "6 hits"
+          "start": "14:26",
+          "title": "Claude session · bench"
         },
         {
-          "start": "14:29",
+          "cat": "personal",
           "end": "14:36",
-          "cat": "personal",
+          "note": "primevideo.com",
           "src": "macos",
-          "title": "Prime Video: Bluey - Camping & Other Stories",
-          "note": "primevideo.com"
+          "start": "14:29",
+          "title": "Prime Video: Bluey - Camping & Other Stories"
         },
         {
-          "start": "14:36",
+          "cat": "coding",
           "end": "14:39",
-          "cat": "coding",
+          "note": "9 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "9 hits"
+          "start": "14:36",
+          "title": "Claude session · bench"
         },
         {
-          "start": "14:39",
+          "cat": "personal",
           "end": "14:51",
-          "cat": "personal",
+          "note": "primevideo.com",
           "src": "macos",
-          "title": "Prime Video: Bluey - Camping & Other Stories",
-          "note": "primevideo.com"
+          "start": "14:39",
+          "title": "Prime Video: Bluey - Camping & Other Stories"
         },
         {
-          "start": "14:51",
+          "cat": "writing",
           "end": "14:58",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Reading - Google Slides",
-          "note": "docs.google.com"
+          "start": "14:51",
+          "title": "Reading - Google Slides"
         },
         {
-          "start": "14:58",
+          "cat": "admin",
           "end": "15:02",
-          "cat": "admin",
+          "note": "translate.google.com",
           "src": "macos",
-          "title": "Google Translate",
-          "note": "translate.google.com"
+          "start": "14:58",
+          "title": "Google Translate"
         },
         {
-          "start": "15:02",
+          "cat": "admin",
           "end": "15:05",
-          "cat": "admin",
+          "note": "translate.google.com",
           "src": "macos",
-          "title": "Google Translate",
-          "note": "translate.google.com"
+          "start": "15:02",
+          "title": "Google Translate"
         },
         {
-          "start": "15:06",
+          "cat": "coding",
           "end": "15:08",
-          "cat": "coding",
+          "note": "12 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "12 hits"
+          "start": "15:06",
+          "title": "Claude session · bench"
         },
         {
-          "start": "15:08",
+          "cat": "coding",
           "end": "15:09",
-          "cat": "coding",
+          "note": "12 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "12 hits"
+          "start": "15:08",
+          "title": "Claude session · bench"
         },
         {
-          "start": "15:09",
-          "end": "15:11",
           "cat": "personal",
+          "end": "15:11",
+          "note": "x.com",
           "src": "macos",
-          "title": "X 上的 Dario Amodei：“In We Must Pace the Frontier, I argued th",
-          "note": "x.com"
+          "start": "15:09",
+          "title": "X 上的 Dario Amodei：“In We Must Pace the Frontier, I argued th"
         },
         {
-          "start": "15:11",
+          "cat": "research",
           "end": "15:12",
-          "cat": "research",
+          "note": "openreview.net",
           "src": "macos",
-          "title": "Carolyn Zou | OpenReview",
-          "note": "openreview.net"
+          "start": "15:11",
+          "title": "Carolyn Zou | OpenReview"
         },
         {
-          "start": "15:13",
+          "cat": "coding",
           "end": "15:31",
-          "cat": "coding",
+          "note": "platform.claude.com",
           "src": "macos",
-          "title": "Dashboard | Claude Platform",
-          "note": "platform.claude.com"
+          "start": "15:13",
+          "title": "Dashboard | Claude Platform"
         },
         {
-          "start": "15:32",
+          "cat": "research",
           "end": "15:36",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agent",
-          "note": "arxiv.org"
+          "start": "15:32",
+          "title": "SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agent"
         },
         {
-          "start": "15:36",
+          "cat": "coding",
           "end": "15:44",
-          "cat": "coding",
+          "note": "18 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "18 hits"
+          "start": "15:36",
+          "title": "Claude session · bench"
         },
         {
-          "start": "15:44",
+          "cat": "coding",
           "end": "15:48",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "15:44",
+          "title": "VSCode"
         },
         {
-          "start": "15:48",
+          "cat": "research",
           "end": "15:50",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agent",
-          "note": "arxiv.org"
+          "start": "15:48",
+          "title": "SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agent"
         },
         {
-          "start": "15:51",
+          "cat": "writing",
           "end": "15:57",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "15:51",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "15:57",
+          "cat": "admin",
           "end": "15:58",
-          "cat": "admin",
+          "note": "translate.google.com",
           "src": "macos",
-          "title": "Google Translate",
-          "note": "translate.google.com"
+          "start": "15:57",
+          "title": "Google Translate"
         },
         {
-          "start": "15:58",
-          "end": "16:06",
           "cat": "writing",
+          "end": "16:06",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "15:58",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "16:06",
+          "cat": "coding",
           "end": "16:09",
-          "cat": "coding",
+          "note": "assets.claude.com",
           "src": "macos",
-          "title": "Sabotage Risk Report: Claude Opus 4.6",
-          "note": "assets.claude.com"
+          "start": "16:06",
+          "title": "Sabotage Risk Report: Claude Opus 4.6"
         },
         {
-          "start": "16:09",
+          "cat": "research",
           "end": "16:12",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent ",
-          "note": "arxiv.org"
+          "start": "16:09",
+          "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent "
         },
         {
-          "start": "16:13",
+          "cat": "admin",
           "end": "16:15",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "16:13",
+          "title": "Outlook"
         },
         {
-          "start": "16:15",
+          "cat": "admin",
           "end": "16:19",
-          "cat": "admin",
+          "note": "wd3.myworkday.com",
           "src": "macos",
-          "title": "View Job Posting Details - Workday",
-          "note": "wd3.myworkday.com"
+          "start": "16:15",
+          "title": "View Job Posting Details - Workday"
         },
         {
-          "start": "16:19",
+          "cat": "admin",
           "end": "16:21",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "16:19",
+          "title": "Outlook"
         },
         {
-          "start": "16:23",
+          "cat": "admin",
           "end": "16:25",
-          "cat": "admin",
+          "note": "mq.edu.au",
           "src": "macos",
-          "title": "Macquarie University | Top 1.5% in the world | Multiply your",
-          "note": "mq.edu.au"
+          "start": "16:23",
+          "title": "Macquarie University | Top 1.5% in the world | Multiply your"
         },
         {
-          "start": "16:25",
+          "cat": "admin",
           "end": "16:27",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "16:25",
+          "title": "Outlook"
         },
         {
-          "start": "16:27",
+          "cat": "research",
           "end": "16:29",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent ",
-          "note": "arxiv.org"
+          "start": "16:27",
+          "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent "
         },
         {
-          "start": "16:30",
+          "cat": "research",
           "end": "17:01",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent ",
-          "note": "arxiv.org"
+          "start": "16:30",
+          "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent "
         },
         {
-          "start": "17:01",
+          "cat": "coding",
           "end": "17:04",
-          "cat": "coding",
+          "note": "1 hit",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "1 hit"
+          "start": "17:01",
+          "title": "Claude session · bench"
         },
         {
-          "start": "17:04",
+          "cat": "research",
           "end": "17:13",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent ",
-          "note": "arxiv.org"
+          "start": "17:04",
+          "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent "
         },
         {
-          "start": "17:15",
+          "cat": "research",
           "end": "17:31",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent ",
-          "note": "arxiv.org"
+          "start": "17:15",
+          "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent "
         },
         {
-          "start": "17:31",
+          "cat": "coding",
           "end": "17:34",
-          "cat": "coding",
+          "note": "35 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "35 hits"
+          "start": "17:31",
+          "title": "Claude session · bench"
         },
         {
-          "start": "17:51",
+          "cat": "coding",
           "end": "17:54",
-          "cat": "coding",
+          "note": "18 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "18 hits"
+          "start": "17:51",
+          "title": "Claude session · bench"
         },
         {
-          "start": "18:42",
-          "end": "18:46",
           "cat": "coding",
+          "end": "18:46",
+          "note": "41 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "41 hits"
+          "start": "18:42",
+          "title": "Claude session · bench"
         }
       ],
+      "key": "2026-12-1",
       "logged": 437,
-      "real": 291,
-      "deep": 291,
       "ratio": 0.6650326292653069,
+      "real": 291,
       "stats": {
         "contextSwitches": 42,
-        "tabsOpened": 0,
+        "justOneMoreThing": 6,
         "longestFocus": "1h 23m",
-        "justOneMoreThing": 6
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
       "key": "2026-12-2",
@@ -111312,35 +111641,299 @@
       "weekend": false,
       "dateShort": "Wed, Dec 2",
       "dateLong": "Wednesday, December 2",
-      "dayStart": "10:10",
-      "dayEnd": "10:20",
+      "dayStart": "10:09",
+      "dayEnd": "18:46",
       "events": [
         {
-          "start": "10:10",
-          "end": "10:15",
-          "cat": "writing",
-          "src": "local",
-          "title": "2026-12-02-cellgemma-predicting-cell-responses-to-help-accel",
-          "note": "3 hits"
+          "start": "10:09",
+          "end": "10:12",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Outlook",
+          "note": "com.microsoft.Outlook"
         },
         {
-          "start": "10:17",
-          "end": "10:20",
+          "start": "10:12",
+          "end": "10:13",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+          "note": "sport.mq.edu.au"
+        },
+        {
+          "start": "10:13",
+          "end": "10:22",
           "cat": "coding",
-          "src": "chrome",
-          "title": "public_sql_26 · baseline",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "10:23",
+          "end": "10:25",
+          "cat": "coding",
+          "src": "macos",
+          "title": "public_sql_97 · baseline",
           "note": "file:///Users/ada/Documents/MQ/repo/hil-"
+        },
+        {
+          "start": "10:25",
+          "end": "10:27",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(2) 主页 / X",
+          "note": "x.com"
+        },
+        {
+          "start": "10:28",
+          "end": "10:30",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "10:30",
+          "end": "10:56",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "11:00",
+          "end": "11:09",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "11:09",
+          "end": "11:23",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "11:27",
+          "end": "11:28",
+          "cat": "admin",
+          "src": "macos",
+          "title": "berkshire hathaway stock class a and class b - Google Search",
+          "note": "google.com"
+        },
+        {
+          "start": "11:28",
+          "end": "11:58",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "11:59",
+          "end": "12:01",
+          "cat": "research",
+          "src": "macos",
+          "title": "English Reading Practice",
+          "note": "ada-english-reading-practice.dicedabode5.chatgpt.site"
+        },
+        {
+          "start": "12:01",
+          "end": "13:16",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "13:16",
+          "end": "13:24",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "13:33",
+          "end": "13:40",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "13:40",
+          "end": "13:45",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "87 hits"
+        },
+        {
+          "start": "13:45",
+          "end": "13:46",
+          "cat": "research",
+          "src": "macos",
+          "title": "English Reading Practice",
+          "note": "ada-english-reading-practice.dicedabode5.chatgpt.site"
+        },
+        {
+          "start": "13:47",
+          "end": "14:04",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "14:08",
+          "end": "14:11",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(6) YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "14:11",
+          "end": "14:12",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "19 hits"
+        },
+        {
+          "start": "14:12",
+          "end": "14:18",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "19 hits"
+        },
+        {
+          "start": "14:20",
+          "end": "14:22",
+          "cat": "admin",
+          "src": "macos",
+          "title": "流畅阅读 · 设置",
+          "note": "chrome-extension://djnlaiohfaaifbibleebj"
+        },
+        {
+          "start": "14:23",
+          "end": "14:33",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "31 hits"
+        },
+        {
+          "start": "14:38",
+          "end": "15:05",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "15:05",
+          "end": "15:05",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Responding to Disclosures of Gender-based Violence",
+          "note": "wd3-media.myworkdaycdn.com"
+        },
+        {
+          "start": "15:05",
+          "end": "15:14",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Responding to Disclosures of Gender-based Violence",
+          "note": "wd3-media.myworkdaycdn.com"
+        },
+        {
+          "start": "15:16",
+          "end": "15:29",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "15:29",
+          "end": "15:39",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "50 hits"
+        },
+        {
+          "start": "15:42",
+          "end": "16:10",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "16:10",
+          "end": "16:19",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "186 hits"
+        },
+        {
+          "start": "16:19",
+          "end": "16:54",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "75 hits"
+        },
+        {
+          "start": "16:55",
+          "end": "16:58",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "16 hits"
+        },
+        {
+          "start": "17:06",
+          "end": "17:10",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "17:10",
+          "end": "17:14",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "54 hits"
+        },
+        {
+          "start": "17:14",
+          "end": "18:46",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
         }
       ],
-      "logged": 9,
-      "real": 9,
-      "deep": 9,
-      "ratio": 1.0,
+      "logged": 470,
+      "real": 448,
+      "deep": 448,
+      "ratio": 0.9526769863711835,
       "stats": {
-        "contextSwitches": 1,
-        "tabsOpened": 3,
-        "longestFocus": "9m",
-        "justOneMoreThing": 0
+        "contextSwitches": 16,
+        "tabsOpened": 0,
+        "longestFocus": "3h 18m",
+        "justOneMoreThing": 4
       }
     },
     {
@@ -111350,17 +111943,82 @@
       "weekend": false,
       "dateShort": "Thu, Dec 3",
       "dateLong": "Thursday, December 3",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "09:49",
+      "dayEnd": "10:16",
+      "events": [
+        {
+          "start": "09:49",
+          "end": "09:51",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Outlook",
+          "note": "com.microsoft.Outlook"
+        },
+        {
+          "start": "09:51",
+          "end": "09:54",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "71 hits"
+        },
+        {
+          "start": "09:55",
+          "end": "09:56",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "71 hits"
+        },
+        {
+          "start": "09:56",
+          "end": "10:01",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "71 hits"
+        },
+        {
+          "start": "10:01",
+          "end": "10:03",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "71 hits"
+        },
+        {
+          "start": "10:06",
+          "end": "10:09",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "18 hits"
+        },
+        {
+          "start": "10:10",
+          "end": "10:11",
+          "cat": "coding",
+          "src": "macos",
+          "title": "plugins/pstack/skills/ketchup/SKILL.md at main · cursor/plug",
+          "note": "github.com"
+        },
+        {
+          "start": "10:13",
+          "end": "10:16",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        }
+      ],
+      "logged": 20,
+      "real": 19,
+      "deep": 19,
+      "ratio": 0.9334518299907507,
       "stats": {
-        "contextSwitches": 0,
+        "contextSwitches": 1,
         "tabsOpened": 0,
-        "longestFocus": "0m",
+        "longestFocus": "19m",
         "justOneMoreThing": 0
       }
     },
