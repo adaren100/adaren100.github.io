@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-03T10:20:18+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-04T10:20:20+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -110075,306 +110075,306 @@
         "weekend": false
       },
       {
-        "key": "2026-12-2",
-        "dayNum": 2,
-        "dow": 3,
-        "weekend": false,
-        "dateShort": "Wed, Dec 2",
         "dateLong": "Wednesday, December 2",
-        "dayStart": "10:09",
+        "dateShort": "Wed, Dec 2",
         "dayEnd": "18:46",
+        "dayNum": 2,
+        "dayStart": "10:09",
+        "deep": 448,
+        "dow": 3,
         "events": [
           {
-            "start": "10:09",
+            "cat": "admin",
             "end": "10:12",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "10:09",
+            "title": "Outlook"
           },
           {
-            "start": "10:12",
+            "cat": "admin",
             "end": "10:13",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-            "note": "sport.mq.edu.au"
+            "start": "10:12",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
           },
           {
-            "start": "10:13",
+            "cat": "coding",
             "end": "10:22",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "10:13",
+            "title": "VSCode"
           },
           {
-            "start": "10:23",
+            "cat": "coding",
             "end": "10:25",
-            "cat": "coding",
+            "note": "file:///Users/ada/Documents/MQ/repo/hil-",
             "src": "macos",
-            "title": "public_sql_97 · baseline",
-            "note": "file:///Users/ada/Documents/MQ/repo/hil-"
+            "start": "10:23",
+            "title": "public_sql_97 · baseline"
           },
           {
-            "start": "10:25",
+            "cat": "personal",
             "end": "10:27",
-            "cat": "personal",
+            "note": "x.com",
             "src": "macos",
-            "title": "(2) 主页 / X",
-            "note": "x.com"
+            "start": "10:25",
+            "title": "(2) 主页 / X"
           },
           {
-            "start": "10:28",
+            "cat": "research",
             "end": "10:30",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "10:28",
+            "title": "zotero"
           },
           {
-            "start": "10:30",
+            "cat": "coding",
             "end": "10:56",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "10:30",
+            "title": "VSCode"
           },
           {
-            "start": "11:00",
+            "cat": "coding",
             "end": "11:09",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "11:00",
+            "title": "VSCode"
           },
           {
-            "start": "11:09",
+            "cat": "coding",
             "end": "11:23",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "11:09",
+            "title": "VSCode"
           },
           {
-            "start": "11:27",
+            "cat": "admin",
             "end": "11:28",
-            "cat": "admin",
+            "note": "google.com",
             "src": "macos",
-            "title": "berkshire hathaway stock class a and class b - Google Search",
-            "note": "google.com"
+            "start": "11:27",
+            "title": "berkshire hathaway stock class a and class b - Google Search"
           },
           {
-            "start": "11:28",
+            "cat": "coding",
             "end": "11:58",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "11:28",
+            "title": "VSCode"
           },
           {
-            "start": "11:59",
+            "cat": "research",
             "end": "12:01",
-            "cat": "research",
+            "note": "ada-english-reading-practice.dicedabode5.chatgpt.site",
             "src": "macos",
-            "title": "English Reading Practice",
-            "note": "ada-english-reading-practice.dicedabode5.chatgpt.site"
+            "start": "11:59",
+            "title": "English Reading Practice"
           },
           {
-            "start": "12:01",
+            "cat": "coding",
             "end": "13:16",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "12:01",
+            "title": "VSCode"
           },
           {
-            "start": "13:16",
+            "cat": "coding",
             "end": "13:24",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "13:16",
+            "title": "VSCode"
           },
           {
-            "start": "13:33",
+            "cat": "coding",
             "end": "13:40",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "13:33",
+            "title": "VSCode"
           },
           {
-            "start": "13:40",
+            "cat": "coding",
             "end": "13:45",
-            "cat": "coding",
+            "note": "87 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "87 hits"
+            "start": "13:40",
+            "title": "Claude session · bench"
           },
           {
-            "start": "13:45",
-            "end": "13:46",
             "cat": "research",
+            "end": "13:46",
+            "note": "ada-english-reading-practice.dicedabode5.chatgpt.site",
             "src": "macos",
-            "title": "English Reading Practice",
-            "note": "ada-english-reading-practice.dicedabode5.chatgpt.site"
+            "start": "13:45",
+            "title": "English Reading Practice"
           },
           {
-            "start": "13:47",
+            "cat": "coding",
             "end": "14:04",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "13:47",
+            "title": "VSCode"
           },
           {
-            "start": "14:08",
-            "end": "14:11",
             "cat": "personal",
+            "end": "14:11",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "(6) YouTube",
-            "note": "youtube.com"
+            "start": "14:08",
+            "title": "(6) YouTube"
           },
           {
-            "start": "14:11",
+            "cat": "coding",
             "end": "14:12",
-            "cat": "coding",
+            "note": "19 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "19 hits"
+            "start": "14:11",
+            "title": "Claude session · bench"
           },
           {
-            "start": "14:12",
+            "cat": "coding",
             "end": "14:18",
-            "cat": "coding",
+            "note": "19 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "19 hits"
+            "start": "14:12",
+            "title": "Claude session · bench"
           },
           {
-            "start": "14:20",
+            "cat": "admin",
             "end": "14:22",
-            "cat": "admin",
+            "note": "chrome-extension://djnlaiohfaaifbibleebj",
             "src": "macos",
-            "title": "流畅阅读 · 设置",
-            "note": "chrome-extension://djnlaiohfaaifbibleebj"
+            "start": "14:20",
+            "title": "流畅阅读 · 设置"
           },
           {
-            "start": "14:23",
+            "cat": "coding",
             "end": "14:33",
-            "cat": "coding",
+            "note": "31 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "31 hits"
+            "start": "14:23",
+            "title": "Claude session · bench"
           },
           {
+            "cat": "coding",
+            "end": "15:05",
+            "note": "com.microsoft.VSCode",
+            "src": "macos",
             "start": "14:38",
-            "end": "15:05",
-            "cat": "coding",
-            "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "title": "VSCode"
           },
           {
-            "start": "15:05",
-            "end": "15:05",
             "cat": "admin",
+            "end": "15:05",
+            "note": "wd3-media.myworkdaycdn.com",
             "src": "macos",
-            "title": "Responding to Disclosures of Gender-based Violence",
-            "note": "wd3-media.myworkdaycdn.com"
+            "start": "15:05",
+            "title": "Responding to Disclosures of Gender-based Violence"
           },
           {
-            "start": "15:05",
+            "cat": "admin",
             "end": "15:14",
-            "cat": "admin",
+            "note": "wd3-media.myworkdaycdn.com",
             "src": "macos",
-            "title": "Responding to Disclosures of Gender-based Violence",
-            "note": "wd3-media.myworkdaycdn.com"
+            "start": "15:05",
+            "title": "Responding to Disclosures of Gender-based Violence"
           },
           {
-            "start": "15:16",
+            "cat": "coding",
             "end": "15:29",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "15:16",
+            "title": "VSCode"
           },
           {
-            "start": "15:29",
+            "cat": "coding",
             "end": "15:39",
-            "cat": "coding",
+            "note": "50 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "50 hits"
+            "start": "15:29",
+            "title": "Claude session · bench"
           },
           {
-            "start": "15:42",
+            "cat": "coding",
             "end": "16:10",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "15:42",
+            "title": "VSCode"
           },
           {
-            "start": "16:10",
+            "cat": "coding",
             "end": "16:19",
-            "cat": "coding",
+            "note": "186 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "186 hits"
+            "start": "16:10",
+            "title": "Claude session · bench"
           },
           {
-            "start": "16:19",
+            "cat": "coding",
             "end": "16:54",
-            "cat": "coding",
+            "note": "75 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "75 hits"
+            "start": "16:19",
+            "title": "Claude session · bench"
           },
           {
-            "start": "16:55",
+            "cat": "coding",
             "end": "16:58",
-            "cat": "coding",
+            "note": "16 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "16 hits"
+            "start": "16:55",
+            "title": "Claude session · bench"
           },
           {
-            "start": "17:06",
+            "cat": "coding",
             "end": "17:10",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "17:06",
+            "title": "VSCode"
           },
           {
-            "start": "17:10",
+            "cat": "coding",
             "end": "17:14",
-            "cat": "coding",
+            "note": "54 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "54 hits"
+            "start": "17:10",
+            "title": "Claude session · bench"
           },
           {
-            "start": "17:14",
-            "end": "18:46",
             "cat": "coding",
+            "end": "18:46",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "17:14",
+            "title": "VSCode"
           }
         ],
+        "key": "2026-12-2",
         "logged": 470,
-        "real": 448,
-        "deep": 448,
         "ratio": 0.9526769863711835,
+        "real": 448,
         "stats": {
           "contextSwitches": 16,
-          "tabsOpened": 0,
+          "justOneMoreThing": 4,
           "longestFocus": "3h 18m",
-          "justOneMoreThing": 4
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
         "key": "2026-12-3",
@@ -110384,7 +110384,7 @@
         "dateShort": "Thu, Dec 3",
         "dateLong": "Thursday, December 3",
         "dayStart": "09:49",
-        "dayEnd": "10:16",
+        "dayEnd": "17:02",
         "events": [
           {
             "start": "09:49",
@@ -110444,22 +110444,550 @@
           },
           {
             "start": "10:13",
-            "end": "10:16",
+            "end": "10:19",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "10:22",
+            "end": "10:23",
+            "cat": "admin",
+            "src": "macos",
+            "title": "流畅阅读 · 设置",
+            "note": "chrome-extension://djnlaiohfaaifbibleebj"
+          },
+          {
+            "start": "10:23",
+            "end": "10:24",
+            "cat": "coding",
+            "src": "macos",
+            "title": "plugins/pstack/skills/show-me-your-work/SKILL.md at main · c",
+            "note": "github.com"
+          },
+          {
+            "start": "10:26",
+            "end": "10:27",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(2) AK (@_akhaliq) / X",
+            "note": "x.com"
+          },
+          {
+            "start": "10:28",
+            "end": "10:39",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "10:39",
+            "end": "10:56",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "10:56",
+            "end": "11:00",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "126 hits"
+          },
+          {
+            "start": "11:02",
+            "end": "11:38",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "11:38",
+            "end": "11:40",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(2) X",
+            "note": "x.com"
+          },
+          {
+            "start": "11:42",
+            "end": "11:46",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(2) X",
+            "note": "x.com"
+          },
+          {
+            "start": "11:46",
+            "end": "11:54",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(2) lauren (@poteto) / X",
+            "note": "x.com"
+          },
+          {
+            "start": "11:54",
+            "end": "11:56",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(2) lauren (@poteto) / X",
+            "note": "x.com"
+          },
+          {
+            "start": "11:59",
+            "end": "12:01",
+            "cat": "research",
+            "src": "macos",
+            "title": "People must remain in control of the future | Ada's Notes",
+            "note": "adaren100.github.io"
+          },
+          {
+            "start": "12:01",
+            "end": "12:04",
+            "cat": "research",
+            "src": "macos",
+            "title": "时代更迭 | Ada's Notes",
+            "note": "adaren100.github.io"
+          },
+          {
+            "start": "12:05",
+            "end": "12:11",
+            "cat": "coding",
+            "src": "macos",
+            "title": "plugins/pstack/skills/correct/SKILL.md at main · cursor/plug",
+            "note": "github.com"
+          },
+          {
+            "start": "12:11",
+            "end": "12:14",
+            "cat": "coding",
+            "src": "macos",
+            "title": "plugins/pstack/skills/automate-me/SKILL.md at main · cursor/",
+            "note": "github.com"
+          },
+          {
+            "start": "12:14",
+            "end": "12:17",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "15 hits"
+          },
+          {
+            "start": "12:35",
+            "end": "12:39",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "18 hits"
+          },
+          {
+            "start": "13:20",
+            "end": "13:35",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "13:36",
+            "end": "13:37",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Outlook",
+            "note": "com.microsoft.Outlook"
+          },
+          {
+            "start": "13:38",
+            "end": "13:42",
+            "cat": "research",
+            "src": "macos",
+            "title": "‎Google Gemini",
+            "note": "gemini.google.com"
+          },
+          {
+            "start": "13:43",
+            "end": "13:51",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "36 hits"
+          },
+          {
+            "start": "13:51",
+            "end": "13:52",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Outlook",
+            "note": "com.microsoft.Outlook"
+          },
+          {
+            "start": "13:53",
+            "end": "14:07",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "14:07",
+            "end": "14:10",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "14:11",
+            "end": "14:18",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "14:21",
+            "end": "14:24",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "15 hits"
+          },
+          {
+            "start": "14:24",
+            "end": "14:30",
+            "cat": "research",
+            "src": "macos",
+            "title": "Monitoring Monitorability",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "14:32",
+            "end": "14:34",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "14:34",
+            "end": "14:36",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "14:37",
+            "end": "14:39",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "14:39",
+            "end": "14:43",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "19 hits"
+          },
+          {
+            "start": "14:43",
+            "end": "14:58",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "14:59",
+            "end": "15:01",
+            "cat": "personal",
+            "src": "macos",
+            "title": "YouTube Premium - YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "15:02",
+            "end": "15:04",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "15:04",
+            "end": "15:06",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "7 hits"
+          },
+          {
+            "start": "15:07",
+            "end": "15:10",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "15:10",
+            "end": "15:11",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "15:11",
+            "end": "15:13",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "15:13",
+            "end": "15:15",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "15:15",
+            "end": "15:16",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "15:16",
+            "end": "15:17",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "15:17",
+            "end": "15:19",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "15:19",
+            "end": "15:21",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "15:21",
+            "end": "15:26",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "15:26",
+            "end": "15:36",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "15:36",
+            "end": "15:41",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "15:41",
+            "end": "15:44",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "15:44",
+            "end": "15:45",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "15:46",
+            "end": "15:52",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "15:52",
+            "end": "15:53",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "15:53",
+            "end": "16:00",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "16:02",
+            "end": "16:12",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "16:14",
+            "end": "16:15",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "16:16",
+            "end": "16:18",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "16:18",
+            "end": "16:19",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "16:19",
+            "end": "16:21",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "16:21",
+            "end": "16:29",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "16:29",
+            "end": "16:30",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "16:30",
+            "end": "16:34",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "16:34",
+            "end": "16:37",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "16:38",
+            "end": "16:40",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "16:40",
+            "end": "16:45",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "16:45",
+            "end": "16:49",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "16:49",
+            "end": "16:51",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "16:52",
+            "end": "16:56",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "16:56",
+            "end": "17:02",
             "cat": "coding",
             "src": "macos",
             "title": "codex",
             "note": "com.openai.codex"
           }
         ],
-        "logged": 20,
-        "real": 19,
-        "deep": 19,
-        "ratio": 0.9334518299907507,
+        "logged": 332,
+        "real": 307,
+        "deep": 307,
+        "ratio": 0.9237361003734091,
         "stats": {
-          "contextSwitches": 1,
+          "contextSwitches": 43,
           "tabsOpened": 0,
-          "longestFocus": "19m",
-          "justOneMoreThing": 0
+          "longestFocus": "1h 50m",
+          "justOneMoreThing": 5
         }
       },
       {
@@ -110469,18 +110997,43 @@
         "weekend": false,
         "dateShort": "Fri, Dec 4",
         "dateLong": "Friday, December 4",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "10:03",
+        "dayEnd": "10:22",
+        "events": [
+          {
+            "start": "10:03",
+            "end": "10:06",
+            "cat": "writing",
+            "src": "local",
+            "title": "2026-12-04-intuit.md",
+            "note": "7 hits"
+          },
+          {
+            "start": "10:06",
+            "end": "10:14",
+            "cat": "personal",
+            "src": "chrome",
+            "title": "(2) ABC News (@abcnews) / X",
+            "note": "x.com"
+          },
+          {
+            "start": "10:19",
+            "end": "10:22",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "39 hits"
+          }
+        ],
+        "logged": 14,
+        "real": 7,
+        "deep": 7,
+        "ratio": 0.4533784249836246,
         "stats": {
-          "contextSwitches": 0,
-          "tabsOpened": 0,
-          "longestFocus": "0m",
-          "justOneMoreThing": 0
+          "contextSwitches": 2,
+          "tabsOpened": 3,
+          "longestFocus": "3m",
+          "justOneMoreThing": 1
         }
       },
       {
@@ -111635,306 +112188,306 @@
       "weekend": false
     },
     {
-      "key": "2026-12-2",
-      "dayNum": 2,
-      "dow": 3,
-      "weekend": false,
-      "dateShort": "Wed, Dec 2",
       "dateLong": "Wednesday, December 2",
-      "dayStart": "10:09",
+      "dateShort": "Wed, Dec 2",
       "dayEnd": "18:46",
+      "dayNum": 2,
+      "dayStart": "10:09",
+      "deep": 448,
+      "dow": 3,
       "events": [
         {
-          "start": "10:09",
+          "cat": "admin",
           "end": "10:12",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "10:09",
+          "title": "Outlook"
         },
         {
-          "start": "10:12",
+          "cat": "admin",
           "end": "10:13",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-          "note": "sport.mq.edu.au"
+          "start": "10:12",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
         },
         {
-          "start": "10:13",
+          "cat": "coding",
           "end": "10:22",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "10:13",
+          "title": "VSCode"
         },
         {
-          "start": "10:23",
+          "cat": "coding",
           "end": "10:25",
-          "cat": "coding",
+          "note": "file:///Users/ada/Documents/MQ/repo/hil-",
           "src": "macos",
-          "title": "public_sql_97 · baseline",
-          "note": "file:///Users/ada/Documents/MQ/repo/hil-"
+          "start": "10:23",
+          "title": "public_sql_97 · baseline"
         },
         {
-          "start": "10:25",
+          "cat": "personal",
           "end": "10:27",
-          "cat": "personal",
+          "note": "x.com",
           "src": "macos",
-          "title": "(2) 主页 / X",
-          "note": "x.com"
+          "start": "10:25",
+          "title": "(2) 主页 / X"
         },
         {
-          "start": "10:28",
+          "cat": "research",
           "end": "10:30",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "10:28",
+          "title": "zotero"
         },
         {
-          "start": "10:30",
+          "cat": "coding",
           "end": "10:56",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "10:30",
+          "title": "VSCode"
         },
         {
-          "start": "11:00",
+          "cat": "coding",
           "end": "11:09",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "11:00",
+          "title": "VSCode"
         },
         {
-          "start": "11:09",
+          "cat": "coding",
           "end": "11:23",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "11:09",
+          "title": "VSCode"
         },
         {
-          "start": "11:27",
+          "cat": "admin",
           "end": "11:28",
-          "cat": "admin",
+          "note": "google.com",
           "src": "macos",
-          "title": "berkshire hathaway stock class a and class b - Google Search",
-          "note": "google.com"
+          "start": "11:27",
+          "title": "berkshire hathaway stock class a and class b - Google Search"
         },
         {
-          "start": "11:28",
+          "cat": "coding",
           "end": "11:58",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "11:28",
+          "title": "VSCode"
         },
         {
-          "start": "11:59",
+          "cat": "research",
           "end": "12:01",
-          "cat": "research",
+          "note": "ada-english-reading-practice.dicedabode5.chatgpt.site",
           "src": "macos",
-          "title": "English Reading Practice",
-          "note": "ada-english-reading-practice.dicedabode5.chatgpt.site"
+          "start": "11:59",
+          "title": "English Reading Practice"
         },
         {
-          "start": "12:01",
+          "cat": "coding",
           "end": "13:16",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "12:01",
+          "title": "VSCode"
         },
         {
-          "start": "13:16",
+          "cat": "coding",
           "end": "13:24",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "13:16",
+          "title": "VSCode"
         },
         {
-          "start": "13:33",
+          "cat": "coding",
           "end": "13:40",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "13:33",
+          "title": "VSCode"
         },
         {
-          "start": "13:40",
+          "cat": "coding",
           "end": "13:45",
-          "cat": "coding",
+          "note": "87 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "87 hits"
+          "start": "13:40",
+          "title": "Claude session · bench"
         },
         {
-          "start": "13:45",
-          "end": "13:46",
           "cat": "research",
+          "end": "13:46",
+          "note": "ada-english-reading-practice.dicedabode5.chatgpt.site",
           "src": "macos",
-          "title": "English Reading Practice",
-          "note": "ada-english-reading-practice.dicedabode5.chatgpt.site"
+          "start": "13:45",
+          "title": "English Reading Practice"
         },
         {
-          "start": "13:47",
+          "cat": "coding",
           "end": "14:04",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "13:47",
+          "title": "VSCode"
         },
         {
-          "start": "14:08",
-          "end": "14:11",
           "cat": "personal",
+          "end": "14:11",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "(6) YouTube",
-          "note": "youtube.com"
+          "start": "14:08",
+          "title": "(6) YouTube"
         },
         {
-          "start": "14:11",
+          "cat": "coding",
           "end": "14:12",
-          "cat": "coding",
+          "note": "19 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "19 hits"
+          "start": "14:11",
+          "title": "Claude session · bench"
         },
         {
-          "start": "14:12",
+          "cat": "coding",
           "end": "14:18",
-          "cat": "coding",
+          "note": "19 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "19 hits"
+          "start": "14:12",
+          "title": "Claude session · bench"
         },
         {
-          "start": "14:20",
+          "cat": "admin",
           "end": "14:22",
-          "cat": "admin",
+          "note": "chrome-extension://djnlaiohfaaifbibleebj",
           "src": "macos",
-          "title": "流畅阅读 · 设置",
-          "note": "chrome-extension://djnlaiohfaaifbibleebj"
+          "start": "14:20",
+          "title": "流畅阅读 · 设置"
         },
         {
-          "start": "14:23",
+          "cat": "coding",
           "end": "14:33",
-          "cat": "coding",
+          "note": "31 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "31 hits"
+          "start": "14:23",
+          "title": "Claude session · bench"
         },
         {
+          "cat": "coding",
+          "end": "15:05",
+          "note": "com.microsoft.VSCode",
+          "src": "macos",
           "start": "14:38",
-          "end": "15:05",
-          "cat": "coding",
-          "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "title": "VSCode"
         },
         {
-          "start": "15:05",
-          "end": "15:05",
           "cat": "admin",
+          "end": "15:05",
+          "note": "wd3-media.myworkdaycdn.com",
           "src": "macos",
-          "title": "Responding to Disclosures of Gender-based Violence",
-          "note": "wd3-media.myworkdaycdn.com"
+          "start": "15:05",
+          "title": "Responding to Disclosures of Gender-based Violence"
         },
         {
-          "start": "15:05",
+          "cat": "admin",
           "end": "15:14",
-          "cat": "admin",
+          "note": "wd3-media.myworkdaycdn.com",
           "src": "macos",
-          "title": "Responding to Disclosures of Gender-based Violence",
-          "note": "wd3-media.myworkdaycdn.com"
+          "start": "15:05",
+          "title": "Responding to Disclosures of Gender-based Violence"
         },
         {
-          "start": "15:16",
+          "cat": "coding",
           "end": "15:29",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "15:16",
+          "title": "VSCode"
         },
         {
-          "start": "15:29",
+          "cat": "coding",
           "end": "15:39",
-          "cat": "coding",
+          "note": "50 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "50 hits"
+          "start": "15:29",
+          "title": "Claude session · bench"
         },
         {
-          "start": "15:42",
+          "cat": "coding",
           "end": "16:10",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "15:42",
+          "title": "VSCode"
         },
         {
-          "start": "16:10",
+          "cat": "coding",
           "end": "16:19",
-          "cat": "coding",
+          "note": "186 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "186 hits"
+          "start": "16:10",
+          "title": "Claude session · bench"
         },
         {
-          "start": "16:19",
+          "cat": "coding",
           "end": "16:54",
-          "cat": "coding",
+          "note": "75 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "75 hits"
+          "start": "16:19",
+          "title": "Claude session · bench"
         },
         {
-          "start": "16:55",
+          "cat": "coding",
           "end": "16:58",
-          "cat": "coding",
+          "note": "16 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "16 hits"
+          "start": "16:55",
+          "title": "Claude session · bench"
         },
         {
-          "start": "17:06",
+          "cat": "coding",
           "end": "17:10",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "17:06",
+          "title": "VSCode"
         },
         {
-          "start": "17:10",
+          "cat": "coding",
           "end": "17:14",
-          "cat": "coding",
+          "note": "54 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "54 hits"
+          "start": "17:10",
+          "title": "Claude session · bench"
         },
         {
-          "start": "17:14",
-          "end": "18:46",
           "cat": "coding",
+          "end": "18:46",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "17:14",
+          "title": "VSCode"
         }
       ],
+      "key": "2026-12-2",
       "logged": 470,
-      "real": 448,
-      "deep": 448,
       "ratio": 0.9526769863711835,
+      "real": 448,
       "stats": {
         "contextSwitches": 16,
-        "tabsOpened": 0,
+        "justOneMoreThing": 4,
         "longestFocus": "3h 18m",
-        "justOneMoreThing": 4
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
       "key": "2026-12-3",
@@ -111944,7 +112497,7 @@
       "dateShort": "Thu, Dec 3",
       "dateLong": "Thursday, December 3",
       "dayStart": "09:49",
-      "dayEnd": "10:16",
+      "dayEnd": "17:02",
       "events": [
         {
           "start": "09:49",
@@ -112004,22 +112557,550 @@
         },
         {
           "start": "10:13",
-          "end": "10:16",
+          "end": "10:19",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "10:22",
+          "end": "10:23",
+          "cat": "admin",
+          "src": "macos",
+          "title": "流畅阅读 · 设置",
+          "note": "chrome-extension://djnlaiohfaaifbibleebj"
+        },
+        {
+          "start": "10:23",
+          "end": "10:24",
+          "cat": "coding",
+          "src": "macos",
+          "title": "plugins/pstack/skills/show-me-your-work/SKILL.md at main · c",
+          "note": "github.com"
+        },
+        {
+          "start": "10:26",
+          "end": "10:27",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(2) AK (@_akhaliq) / X",
+          "note": "x.com"
+        },
+        {
+          "start": "10:28",
+          "end": "10:39",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "10:39",
+          "end": "10:56",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "10:56",
+          "end": "11:00",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "126 hits"
+        },
+        {
+          "start": "11:02",
+          "end": "11:38",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "11:38",
+          "end": "11:40",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(2) X",
+          "note": "x.com"
+        },
+        {
+          "start": "11:42",
+          "end": "11:46",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(2) X",
+          "note": "x.com"
+        },
+        {
+          "start": "11:46",
+          "end": "11:54",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(2) lauren (@poteto) / X",
+          "note": "x.com"
+        },
+        {
+          "start": "11:54",
+          "end": "11:56",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(2) lauren (@poteto) / X",
+          "note": "x.com"
+        },
+        {
+          "start": "11:59",
+          "end": "12:01",
+          "cat": "research",
+          "src": "macos",
+          "title": "People must remain in control of the future | Ada's Notes",
+          "note": "adaren100.github.io"
+        },
+        {
+          "start": "12:01",
+          "end": "12:04",
+          "cat": "research",
+          "src": "macos",
+          "title": "时代更迭 | Ada's Notes",
+          "note": "adaren100.github.io"
+        },
+        {
+          "start": "12:05",
+          "end": "12:11",
+          "cat": "coding",
+          "src": "macos",
+          "title": "plugins/pstack/skills/correct/SKILL.md at main · cursor/plug",
+          "note": "github.com"
+        },
+        {
+          "start": "12:11",
+          "end": "12:14",
+          "cat": "coding",
+          "src": "macos",
+          "title": "plugins/pstack/skills/automate-me/SKILL.md at main · cursor/",
+          "note": "github.com"
+        },
+        {
+          "start": "12:14",
+          "end": "12:17",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "15 hits"
+        },
+        {
+          "start": "12:35",
+          "end": "12:39",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "18 hits"
+        },
+        {
+          "start": "13:20",
+          "end": "13:35",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "13:36",
+          "end": "13:37",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Outlook",
+          "note": "com.microsoft.Outlook"
+        },
+        {
+          "start": "13:38",
+          "end": "13:42",
+          "cat": "research",
+          "src": "macos",
+          "title": "‎Google Gemini",
+          "note": "gemini.google.com"
+        },
+        {
+          "start": "13:43",
+          "end": "13:51",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "36 hits"
+        },
+        {
+          "start": "13:51",
+          "end": "13:52",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Outlook",
+          "note": "com.microsoft.Outlook"
+        },
+        {
+          "start": "13:53",
+          "end": "14:07",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "14:07",
+          "end": "14:10",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "14:11",
+          "end": "14:18",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "14:21",
+          "end": "14:24",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "15 hits"
+        },
+        {
+          "start": "14:24",
+          "end": "14:30",
+          "cat": "research",
+          "src": "macos",
+          "title": "Monitoring Monitorability",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "14:32",
+          "end": "14:34",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "14:34",
+          "end": "14:36",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "14:37",
+          "end": "14:39",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "14:39",
+          "end": "14:43",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "19 hits"
+        },
+        {
+          "start": "14:43",
+          "end": "14:58",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "14:59",
+          "end": "15:01",
+          "cat": "personal",
+          "src": "macos",
+          "title": "YouTube Premium - YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "15:02",
+          "end": "15:04",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "15:04",
+          "end": "15:06",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "7 hits"
+        },
+        {
+          "start": "15:07",
+          "end": "15:10",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "15:10",
+          "end": "15:11",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "15:11",
+          "end": "15:13",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "15:13",
+          "end": "15:15",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "15:15",
+          "end": "15:16",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "15:16",
+          "end": "15:17",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "15:17",
+          "end": "15:19",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "15:19",
+          "end": "15:21",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "15:21",
+          "end": "15:26",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "15:26",
+          "end": "15:36",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "15:36",
+          "end": "15:41",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "15:41",
+          "end": "15:44",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "15:44",
+          "end": "15:45",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "15:46",
+          "end": "15:52",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "15:52",
+          "end": "15:53",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "15:53",
+          "end": "16:00",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "16:02",
+          "end": "16:12",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "16:14",
+          "end": "16:15",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "16:16",
+          "end": "16:18",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "16:18",
+          "end": "16:19",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "16:19",
+          "end": "16:21",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "16:21",
+          "end": "16:29",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "16:29",
+          "end": "16:30",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "16:30",
+          "end": "16:34",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "16:34",
+          "end": "16:37",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "16:38",
+          "end": "16:40",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "16:40",
+          "end": "16:45",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "16:45",
+          "end": "16:49",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "16:49",
+          "end": "16:51",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "16:52",
+          "end": "16:56",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "16:56",
+          "end": "17:02",
           "cat": "coding",
           "src": "macos",
           "title": "codex",
           "note": "com.openai.codex"
         }
       ],
-      "logged": 20,
-      "real": 19,
-      "deep": 19,
-      "ratio": 0.9334518299907507,
+      "logged": 332,
+      "real": 307,
+      "deep": 307,
+      "ratio": 0.9237361003734091,
       "stats": {
-        "contextSwitches": 1,
+        "contextSwitches": 43,
         "tabsOpened": 0,
-        "longestFocus": "19m",
-        "justOneMoreThing": 0
+        "longestFocus": "1h 50m",
+        "justOneMoreThing": 5
       }
     },
     {
@@ -112029,18 +113110,43 @@
       "weekend": false,
       "dateShort": "Fri, Dec 4",
       "dateLong": "Friday, December 4",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "10:03",
+      "dayEnd": "10:22",
+      "events": [
+        {
+          "start": "10:03",
+          "end": "10:06",
+          "cat": "writing",
+          "src": "local",
+          "title": "2026-12-04-intuit.md",
+          "note": "7 hits"
+        },
+        {
+          "start": "10:06",
+          "end": "10:14",
+          "cat": "personal",
+          "src": "chrome",
+          "title": "(2) ABC News (@abcnews) / X",
+          "note": "x.com"
+        },
+        {
+          "start": "10:19",
+          "end": "10:22",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "39 hits"
+        }
+      ],
+      "logged": 14,
+      "real": 7,
+      "deep": 7,
+      "ratio": 0.4533784249836246,
       "stats": {
-        "contextSwitches": 0,
-        "tabsOpened": 0,
-        "longestFocus": "0m",
-        "justOneMoreThing": 0
+        "contextSwitches": 2,
+        "tabsOpened": 3,
+        "longestFocus": "3m",
+        "justOneMoreThing": 1
       }
     },
     {
