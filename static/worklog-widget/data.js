@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-05T10:26:40+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-06T10:26:02+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -110991,218 +110991,218 @@
         "weekend": false
       },
       {
-        "key": "2026-12-4",
-        "dayNum": 4,
-        "dow": 5,
-        "weekend": false,
-        "dateShort": "Fri, Dec 4",
         "dateLong": "Friday, December 4",
-        "dayStart": "10:05",
+        "dateShort": "Fri, Dec 4",
         "dayEnd": "16:37",
+        "dayNum": 4,
+        "dayStart": "10:05",
+        "deep": 292,
+        "dow": 5,
         "events": [
           {
-            "start": "10:05",
+            "cat": "admin",
             "end": "10:06",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-            "note": "sport.mq.edu.au"
+            "start": "10:05",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
           },
           {
-            "start": "10:07",
+            "cat": "personal",
             "end": "10:12",
-            "cat": "personal",
+            "note": "x.com",
             "src": "macos",
-            "title": "(2) ABC News (@abcnews) / X",
-            "note": "x.com"
+            "start": "10:07",
+            "title": "(2) ABC News (@abcnews) / X"
           },
           {
-            "start": "10:12",
+            "cat": "coding",
             "end": "10:26",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "10:12",
+            "title": "VSCode"
           },
           {
-            "start": "10:26",
+            "cat": "coding",
             "end": "10:30",
-            "cat": "coding",
+            "note": "51 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "51 hits"
+            "start": "10:26",
+            "title": "Claude session · bench"
           },
           {
-            "start": "10:31",
+            "cat": "coding",
             "end": "10:46",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "10:31",
+            "title": "VSCode"
           },
           {
-            "start": "10:51",
+            "cat": "coding",
             "end": "11:00",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "10:51",
+            "title": "VSCode"
           },
           {
-            "start": "11:03",
+            "cat": "coding",
             "end": "11:34",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "11:03",
+            "title": "VSCode"
           },
           {
-            "start": "11:34",
+            "cat": "admin",
             "end": "11:35",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "11:34",
+            "title": "Outlook"
           },
           {
-            "start": "11:36",
+            "cat": "admin",
             "end": "11:38",
-            "cat": "admin",
+            "note": "linkedin.com",
             "src": "macos",
-            "title": "Feed | LinkedIn",
-            "note": "linkedin.com"
+            "start": "11:36",
+            "title": "Feed | LinkedIn"
           },
           {
-            "start": "11:38",
+            "cat": "coding",
             "end": "11:43",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "11:38",
+            "title": "VSCode"
           },
           {
-            "start": "11:45",
+            "cat": "coding",
             "end": "12:05",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "11:45",
+            "title": "VSCode"
           },
           {
-            "start": "12:46",
+            "cat": "admin",
             "end": "12:49",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "DHL On Demand Delivery - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "12:46",
+            "title": "DHL On Demand Delivery - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "12:50",
+            "cat": "personal",
             "end": "12:51",
-            "cat": "personal",
+            "note": "culturally.co",
             "src": "macos",
-            "title": "One Minute History: Bugis Street",
-            "note": "culturally.co"
+            "start": "12:50",
+            "title": "One Minute History: Bugis Street"
           },
           {
-            "start": "12:52",
+            "cat": "personal",
             "end": "12:53",
-            "cat": "personal",
+            "note": "culturally.co",
             "src": "macos",
-            "title": "One Minute History: Bugis Street",
-            "note": "culturally.co"
+            "start": "12:52",
+            "title": "One Minute History: Bugis Street"
           },
           {
-            "start": "12:53",
+            "cat": "coding",
             "end": "13:22",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "12:53",
+            "title": "VSCode"
           },
           {
-            "start": "13:22",
+            "cat": "coding",
             "end": "13:48",
-            "cat": "coding",
+            "note": "31 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "31 hits"
+            "start": "13:22",
+            "title": "Claude session · bench"
           },
           {
-            "start": "13:48",
+            "cat": "admin",
             "end": "14:06",
-            "cat": "admin",
+            "note": "com.microsoft.Excel",
             "src": "macos",
-            "title": "Excel",
-            "note": "com.microsoft.Excel"
+            "start": "13:48",
+            "title": "Excel"
           },
           {
-            "start": "14:06",
+            "cat": "coding",
             "end": "14:15",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "14:06",
+            "title": "VSCode"
           },
           {
-            "start": "14:16",
+            "cat": "coding",
             "end": "14:17",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "14:16",
+            "title": "VSCode"
           },
           {
-            "start": "14:17",
+            "cat": "coding",
             "end": "14:37",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "14:17",
+            "title": "VSCode"
           },
           {
-            "start": "14:38",
-            "end": "14:40",
             "cat": "admin",
+            "end": "14:40",
+            "note": "com.microsoft.Excel",
             "src": "macos",
-            "title": "Excel",
-            "note": "com.microsoft.Excel"
+            "start": "14:38",
+            "title": "Excel"
           },
           {
-            "start": "14:40",
+            "cat": "coding",
             "end": "15:47",
-            "cat": "coding",
+            "note": "84 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "84 hits"
+            "start": "14:40",
+            "title": "Claude session · bench"
           },
           {
-            "start": "15:56",
+            "cat": "coding",
             "end": "16:27",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "15:56",
+            "title": "VSCode"
           },
           {
-            "start": "16:28",
-            "end": "16:37",
             "cat": "coding",
+            "end": "16:37",
+            "note": "132 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "132 hits"
+            "start": "16:28",
+            "title": "Claude session · bench"
           }
         ],
+        "key": "2026-12-4",
         "logged": 327,
-        "real": 292,
-        "deep": 292,
         "ratio": 0.8918624178548072,
+        "real": 292,
         "stats": {
           "contextSwitches": 11,
-          "tabsOpened": 0,
+          "justOneMoreThing": 1,
           "longestFocus": "1h 48m",
-          "justOneMoreThing": 1
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
         "key": "2026-12-5",
@@ -111211,17 +111211,34 @@
         "weekend": true,
         "dateShort": "Sat, Dec 5",
         "dateLong": "Saturday, December 5",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "10:26",
+        "dayEnd": "11:03",
+        "events": [
+          {
+            "start": "10:26",
+            "end": "10:31",
+            "cat": "coding",
+            "src": "local",
+            "title": "domain_cats.json",
+            "note": "4 hits"
+          },
+          {
+            "start": "10:58",
+            "end": "11:03",
+            "cat": "writing",
+            "src": "local",
+            "title": "2026-12-05-expanding-ai-access-california-government.md",
+            "note": "1 hit"
+          }
+        ],
+        "logged": 10,
+        "real": 10,
+        "deep": 10,
+        "ratio": 1.0,
         "stats": {
-          "contextSwitches": 0,
+          "contextSwitches": 1,
           "tabsOpened": 0,
-          "longestFocus": "0m",
+          "longestFocus": "10m",
           "justOneMoreThing": 0
         }
       },
@@ -113272,218 +113289,218 @@
       "weekend": false
     },
     {
-      "key": "2026-12-4",
-      "dayNum": 4,
-      "dow": 5,
-      "weekend": false,
-      "dateShort": "Fri, Dec 4",
       "dateLong": "Friday, December 4",
-      "dayStart": "10:05",
+      "dateShort": "Fri, Dec 4",
       "dayEnd": "16:37",
+      "dayNum": 4,
+      "dayStart": "10:05",
+      "deep": 292,
+      "dow": 5,
       "events": [
         {
-          "start": "10:05",
+          "cat": "admin",
           "end": "10:06",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-          "note": "sport.mq.edu.au"
+          "start": "10:05",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
         },
         {
-          "start": "10:07",
+          "cat": "personal",
           "end": "10:12",
-          "cat": "personal",
+          "note": "x.com",
           "src": "macos",
-          "title": "(2) ABC News (@abcnews) / X",
-          "note": "x.com"
+          "start": "10:07",
+          "title": "(2) ABC News (@abcnews) / X"
         },
         {
-          "start": "10:12",
+          "cat": "coding",
           "end": "10:26",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "10:12",
+          "title": "VSCode"
         },
         {
-          "start": "10:26",
+          "cat": "coding",
           "end": "10:30",
-          "cat": "coding",
+          "note": "51 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "51 hits"
+          "start": "10:26",
+          "title": "Claude session · bench"
         },
         {
-          "start": "10:31",
+          "cat": "coding",
           "end": "10:46",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "10:31",
+          "title": "VSCode"
         },
         {
-          "start": "10:51",
+          "cat": "coding",
           "end": "11:00",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "10:51",
+          "title": "VSCode"
         },
         {
-          "start": "11:03",
+          "cat": "coding",
           "end": "11:34",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "11:03",
+          "title": "VSCode"
         },
         {
-          "start": "11:34",
+          "cat": "admin",
           "end": "11:35",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "11:34",
+          "title": "Outlook"
         },
         {
-          "start": "11:36",
+          "cat": "admin",
           "end": "11:38",
-          "cat": "admin",
+          "note": "linkedin.com",
           "src": "macos",
-          "title": "Feed | LinkedIn",
-          "note": "linkedin.com"
+          "start": "11:36",
+          "title": "Feed | LinkedIn"
         },
         {
-          "start": "11:38",
+          "cat": "coding",
           "end": "11:43",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "11:38",
+          "title": "VSCode"
         },
         {
-          "start": "11:45",
+          "cat": "coding",
           "end": "12:05",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "11:45",
+          "title": "VSCode"
         },
         {
-          "start": "12:46",
+          "cat": "admin",
           "end": "12:49",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "DHL On Demand Delivery - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "12:46",
+          "title": "DHL On Demand Delivery - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "12:50",
+          "cat": "personal",
           "end": "12:51",
-          "cat": "personal",
+          "note": "culturally.co",
           "src": "macos",
-          "title": "One Minute History: Bugis Street",
-          "note": "culturally.co"
+          "start": "12:50",
+          "title": "One Minute History: Bugis Street"
         },
         {
-          "start": "12:52",
+          "cat": "personal",
           "end": "12:53",
-          "cat": "personal",
+          "note": "culturally.co",
           "src": "macos",
-          "title": "One Minute History: Bugis Street",
-          "note": "culturally.co"
+          "start": "12:52",
+          "title": "One Minute History: Bugis Street"
         },
         {
-          "start": "12:53",
+          "cat": "coding",
           "end": "13:22",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "12:53",
+          "title": "VSCode"
         },
         {
-          "start": "13:22",
+          "cat": "coding",
           "end": "13:48",
-          "cat": "coding",
+          "note": "31 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "31 hits"
+          "start": "13:22",
+          "title": "Claude session · bench"
         },
         {
-          "start": "13:48",
+          "cat": "admin",
           "end": "14:06",
-          "cat": "admin",
+          "note": "com.microsoft.Excel",
           "src": "macos",
-          "title": "Excel",
-          "note": "com.microsoft.Excel"
+          "start": "13:48",
+          "title": "Excel"
         },
         {
-          "start": "14:06",
+          "cat": "coding",
           "end": "14:15",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "14:06",
+          "title": "VSCode"
         },
         {
-          "start": "14:16",
+          "cat": "coding",
           "end": "14:17",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "14:16",
+          "title": "VSCode"
         },
         {
-          "start": "14:17",
+          "cat": "coding",
           "end": "14:37",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "14:17",
+          "title": "VSCode"
         },
         {
-          "start": "14:38",
-          "end": "14:40",
           "cat": "admin",
+          "end": "14:40",
+          "note": "com.microsoft.Excel",
           "src": "macos",
-          "title": "Excel",
-          "note": "com.microsoft.Excel"
+          "start": "14:38",
+          "title": "Excel"
         },
         {
-          "start": "14:40",
+          "cat": "coding",
           "end": "15:47",
-          "cat": "coding",
+          "note": "84 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "84 hits"
+          "start": "14:40",
+          "title": "Claude session · bench"
         },
         {
-          "start": "15:56",
+          "cat": "coding",
           "end": "16:27",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "15:56",
+          "title": "VSCode"
         },
         {
-          "start": "16:28",
-          "end": "16:37",
           "cat": "coding",
+          "end": "16:37",
+          "note": "132 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "132 hits"
+          "start": "16:28",
+          "title": "Claude session · bench"
         }
       ],
+      "key": "2026-12-4",
       "logged": 327,
-      "real": 292,
-      "deep": 292,
       "ratio": 0.8918624178548072,
+      "real": 292,
       "stats": {
         "contextSwitches": 11,
-        "tabsOpened": 0,
+        "justOneMoreThing": 1,
         "longestFocus": "1h 48m",
-        "justOneMoreThing": 1
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
       "key": "2026-12-5",
@@ -113492,17 +113509,34 @@
       "weekend": true,
       "dateShort": "Sat, Dec 5",
       "dateLong": "Saturday, December 5",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "10:26",
+      "dayEnd": "11:03",
+      "events": [
+        {
+          "start": "10:26",
+          "end": "10:31",
+          "cat": "coding",
+          "src": "local",
+          "title": "domain_cats.json",
+          "note": "4 hits"
+        },
+        {
+          "start": "10:58",
+          "end": "11:03",
+          "cat": "writing",
+          "src": "local",
+          "title": "2026-12-05-expanding-ai-access-california-government.md",
+          "note": "1 hit"
+        }
+      ],
+      "logged": 10,
+      "real": 10,
+      "deep": 10,
+      "ratio": 1.0,
       "stats": {
-        "contextSwitches": 0,
+        "contextSwitches": 1,
         "tabsOpened": 0,
-        "longestFocus": "0m",
+        "longestFocus": "10m",
         "justOneMoreThing": 0
       }
     },
