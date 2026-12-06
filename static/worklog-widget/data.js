@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-06T10:26:02+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-07T10:20:15+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -111205,42 +111205,42 @@
         "weekend": false
       },
       {
-        "key": "2026-12-5",
-        "dayNum": 5,
-        "dow": 6,
-        "weekend": true,
-        "dateShort": "Sat, Dec 5",
         "dateLong": "Saturday, December 5",
-        "dayStart": "10:26",
+        "dateShort": "Sat, Dec 5",
         "dayEnd": "11:03",
+        "dayNum": 5,
+        "dayStart": "10:26",
+        "deep": 10,
+        "dow": 6,
         "events": [
           {
-            "start": "10:26",
-            "end": "10:31",
             "cat": "coding",
+            "end": "10:31",
+            "note": "4 hits",
             "src": "local",
-            "title": "domain_cats.json",
-            "note": "4 hits"
+            "start": "10:26",
+            "title": "domain_cats.json"
           },
           {
-            "start": "10:58",
-            "end": "11:03",
             "cat": "writing",
+            "end": "11:03",
+            "note": "1 hit",
             "src": "local",
-            "title": "2026-12-05-expanding-ai-access-california-government.md",
-            "note": "1 hit"
+            "start": "10:58",
+            "title": "2026-12-05-expanding-ai-access-california-government.md"
           }
         ],
+        "key": "2026-12-5",
         "logged": 10,
-        "real": 10,
-        "deep": 10,
         "ratio": 1.0,
+        "real": 10,
         "stats": {
           "contextSwitches": 1,
-          "tabsOpened": 0,
+          "justOneMoreThing": 0,
           "longestFocus": "10m",
-          "justOneMoreThing": 0
-        }
+          "tabsOpened": 0
+        },
+        "weekend": true
       },
       {
         "key": "2026-12-6",
@@ -111249,13 +111249,22 @@
         "weekend": true,
         "dateShort": "Sun, Dec 6",
         "dateLong": "Sunday, December 6",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
+        "dayStart": "21:51",
+        "dayEnd": "21:54",
+        "events": [
+          {
+            "start": "21:51",
+            "end": "21:54",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,572) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          }
+        ],
+        "logged": 3,
         "real": 0,
         "deep": 0,
-        "ratio": 0,
+        "ratio": 0.0,
         "stats": {
           "contextSwitches": 0,
           "tabsOpened": 0,
@@ -111270,16 +111279,41 @@
         "weekend": false,
         "dateShort": "Mon, Dec 7",
         "dateLong": "Monday, December 7",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
+        "dayStart": "09:48",
+        "dayEnd": "10:27",
+        "events": [
+          {
+            "start": "09:48",
+            "end": "09:52",
+            "cat": "personal",
+            "src": "chrome",
+            "title": "Getting started with dots - YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "09:52",
+            "end": "10:06",
+            "cat": "admin",
+            "src": "chrome",
+            "title": "Inbox (3,572) - ada.ren.cn@gmail.com - Gmail",
+            "note": "accounts.google.com"
+          },
+          {
+            "start": "10:06",
+            "end": "10:27",
+            "cat": "admin",
+            "src": "chrome",
+            "title": "Inbox (3,572) - ada.ren.cn@gmail.com - Gmail",
+            "note": "accounts.google.com"
+          }
+        ],
+        "logged": 38,
         "real": 0,
         "deep": 0,
-        "ratio": 0,
+        "ratio": 0.0,
         "stats": {
-          "contextSwitches": 0,
-          "tabsOpened": 0,
+          "contextSwitches": 1,
+          "tabsOpened": 9,
           "longestFocus": "0m",
           "justOneMoreThing": 0
         }
@@ -113503,42 +113537,42 @@
       "weekend": false
     },
     {
-      "key": "2026-12-5",
-      "dayNum": 5,
-      "dow": 6,
-      "weekend": true,
-      "dateShort": "Sat, Dec 5",
       "dateLong": "Saturday, December 5",
-      "dayStart": "10:26",
+      "dateShort": "Sat, Dec 5",
       "dayEnd": "11:03",
+      "dayNum": 5,
+      "dayStart": "10:26",
+      "deep": 10,
+      "dow": 6,
       "events": [
         {
-          "start": "10:26",
-          "end": "10:31",
           "cat": "coding",
+          "end": "10:31",
+          "note": "4 hits",
           "src": "local",
-          "title": "domain_cats.json",
-          "note": "4 hits"
+          "start": "10:26",
+          "title": "domain_cats.json"
         },
         {
-          "start": "10:58",
-          "end": "11:03",
           "cat": "writing",
+          "end": "11:03",
+          "note": "1 hit",
           "src": "local",
-          "title": "2026-12-05-expanding-ai-access-california-government.md",
-          "note": "1 hit"
+          "start": "10:58",
+          "title": "2026-12-05-expanding-ai-access-california-government.md"
         }
       ],
+      "key": "2026-12-5",
       "logged": 10,
-      "real": 10,
-      "deep": 10,
       "ratio": 1.0,
+      "real": 10,
       "stats": {
         "contextSwitches": 1,
-        "tabsOpened": 0,
+        "justOneMoreThing": 0,
         "longestFocus": "10m",
-        "justOneMoreThing": 0
-      }
+        "tabsOpened": 0
+      },
+      "weekend": true
     },
     {
       "key": "2026-12-6",
@@ -113547,13 +113581,22 @@
       "weekend": true,
       "dateShort": "Sun, Dec 6",
       "dateLong": "Sunday, December 6",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
+      "dayStart": "21:51",
+      "dayEnd": "21:54",
+      "events": [
+        {
+          "start": "21:51",
+          "end": "21:54",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,572) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        }
+      ],
+      "logged": 3,
       "real": 0,
       "deep": 0,
-      "ratio": 0,
+      "ratio": 0.0,
       "stats": {
         "contextSwitches": 0,
         "tabsOpened": 0,
@@ -113568,16 +113611,41 @@
       "weekend": false,
       "dateShort": "Mon, Dec 7",
       "dateLong": "Monday, December 7",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
+      "dayStart": "09:48",
+      "dayEnd": "10:27",
+      "events": [
+        {
+          "start": "09:48",
+          "end": "09:52",
+          "cat": "personal",
+          "src": "chrome",
+          "title": "Getting started with dots - YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "09:52",
+          "end": "10:06",
+          "cat": "admin",
+          "src": "chrome",
+          "title": "Inbox (3,572) - ada.ren.cn@gmail.com - Gmail",
+          "note": "accounts.google.com"
+        },
+        {
+          "start": "10:06",
+          "end": "10:27",
+          "cat": "admin",
+          "src": "chrome",
+          "title": "Inbox (3,572) - ada.ren.cn@gmail.com - Gmail",
+          "note": "accounts.google.com"
+        }
+      ],
+      "logged": 38,
       "real": 0,
       "deep": 0,
-      "ratio": 0,
+      "ratio": 0.0,
       "stats": {
-        "contextSwitches": 0,
-        "tabsOpened": 0,
+        "contextSwitches": 1,
+        "tabsOpened": 9,
         "longestFocus": "0m",
         "justOneMoreThing": 0
       }
