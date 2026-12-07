@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-07T10:20:15+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-08T10:20:16+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -111243,34 +111243,34 @@
         "weekend": true
       },
       {
-        "key": "2026-12-6",
-        "dayNum": 6,
-        "dow": 0,
-        "weekend": true,
-        "dateShort": "Sun, Dec 6",
         "dateLong": "Sunday, December 6",
-        "dayStart": "21:51",
+        "dateShort": "Sun, Dec 6",
         "dayEnd": "21:54",
+        "dayNum": 6,
+        "dayStart": "21:51",
+        "deep": 0,
+        "dow": 0,
         "events": [
           {
-            "start": "21:51",
-            "end": "21:54",
             "cat": "admin",
+            "end": "21:54",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,572) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "21:51",
+            "title": "Inbox (3,572) - ada.ren.cn@gmail.com - Gmail"
           }
         ],
+        "key": "2026-12-6",
         "logged": 3,
-        "real": 0,
-        "deep": 0,
         "ratio": 0.0,
+        "real": 0,
         "stats": {
           "contextSwitches": 0,
-          "tabsOpened": 0,
+          "justOneMoreThing": 0,
           "longestFocus": "0m",
-          "justOneMoreThing": 0
-        }
+          "tabsOpened": 0
+        },
+        "weekend": true
       },
       {
         "key": "2026-12-7",
@@ -111279,43 +111279,587 @@
         "weekend": false,
         "dateShort": "Mon, Dec 7",
         "dateLong": "Monday, December 7",
-        "dayStart": "09:48",
-        "dayEnd": "10:27",
+        "dayStart": "09:47",
+        "dayEnd": "17:57",
         "events": [
+          {
+            "start": "09:47",
+            "end": "09:48",
+            "cat": "research",
+            "src": "macos",
+            "title": "HiL-Bench (Human-in-Loop Benchmark): Do Agents Know When to ",
+            "note": "arxiv.org"
+          },
           {
             "start": "09:48",
             "end": "09:52",
             "cat": "personal",
-            "src": "chrome",
+            "src": "macos",
             "title": "Getting started with dots - YouTube",
             "note": "youtube.com"
           },
           {
             "start": "09:52",
-            "end": "10:06",
+            "end": "09:54",
             "cat": "admin",
-            "src": "chrome",
-            "title": "Inbox (3,572) - ada.ren.cn@gmail.com - Gmail",
-            "note": "accounts.google.com"
+            "src": "macos",
+            "title": "Inbox (3,578) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
           },
           {
-            "start": "10:06",
-            "end": "10:27",
+            "start": "09:54",
+            "end": "09:55",
+            "cat": "personal",
+            "src": "macos",
+            "title": "Meet GPT-Live - YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "09:55",
+            "end": "09:58",
             "cat": "admin",
-            "src": "chrome",
-            "title": "Inbox (3,572) - ada.ren.cn@gmail.com - Gmail",
-            "note": "accounts.google.com"
+            "src": "macos",
+            "title": "Inbox (3,578) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "09:58",
+            "end": "10:02",
+            "cat": "personal",
+            "src": "macos",
+            "title": "Evolution of voice agents - YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "10:02",
+            "end": "10:06",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(5) 主页 / X",
+            "note": "x.com"
+          },
+          {
+            "start": "10:08",
+            "end": "10:11",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Overdue invoice for 908/112 Talavera Road, MACQUARIE PARK - ",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "10:13",
+            "end": "10:14",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Feed | LinkedIn",
+            "note": "linkedin.com"
+          },
+          {
+            "start": "10:17",
+            "end": "10:19",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,578) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "10:19",
+            "end": "10:21",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+            "note": "sport.mq.edu.au"
+          },
+          {
+            "start": "10:21",
+            "end": "10:23",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "10:23",
+            "end": "10:25",
+            "cat": "personal",
+            "src": "macos",
+            "title": "YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "10:25",
+            "end": "10:27",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "10:27",
+            "end": "10:36",
+            "cat": "personal",
+            "src": "macos",
+            "title": "📝 2 HOURS OF POMODORO (30/5) | 🌧️ Relaxing Piano & Rain Soun",
+            "note": "youtube.com"
+          },
+          {
+            "start": "10:39",
+            "end": "10:44",
+            "cat": "personal",
+            "src": "macos",
+            "title": "📝 2 HOURS OF POMODORO (30/5) | 🌧️ Relaxing Piano & Rain Soun",
+            "note": "youtube.com"
+          },
+          {
+            "start": "10:44",
+            "end": "10:45",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "10:47",
+            "end": "10:48",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "10:48",
+            "end": "10:50",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "10:50",
+            "end": "11:03",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "101 hits"
+          },
+          {
+            "start": "11:03",
+            "end": "11:04",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "11:06",
+            "end": "11:09",
+            "cat": "research",
+            "src": "macos",
+            "title": "Locating Hidden Failures Makes Long-Horizon Agents More Reli",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "11:09",
+            "end": "11:12",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "11:14",
+            "end": "11:16",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "11:16",
+            "end": "11:35",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "11:39",
+            "end": "11:48",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Excel",
+            "note": "com.microsoft.Excel"
+          },
+          {
+            "start": "11:48",
+            "end": "11:49",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "11:50",
+            "end": "11:51",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "11:52",
+            "end": "11:53",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "59 hits"
+          },
+          {
+            "start": "11:53",
+            "end": "11:58",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "59 hits"
+          },
+          {
+            "start": "11:59",
+            "end": "12:04",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · bench",
+            "note": "11 hits"
+          },
+          {
+            "start": "12:05",
+            "end": "12:06",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Search results for User - Flaticon",
+            "note": "flaticon.com"
+          },
+          {
+            "start": "12:07",
+            "end": "12:09",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Search results for Agent - Flaticon",
+            "note": "flaticon.com"
+          },
+          {
+            "start": "12:12",
+            "end": "12:16",
+            "cat": "coding",
+            "src": "macos",
+            "title": "public_sql_0 · baseline",
+            "note": "file:///Users/ada/Documents/MQ/repo/hil-"
+          },
+          {
+            "start": "12:52",
+            "end": "12:58",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "12:58",
+            "end": "13:00",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "13:01",
+            "end": "13:05",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Reading - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "13:05",
+            "end": "13:13",
+            "cat": "meeting",
+            "src": "macos",
+            "title": "xos",
+            "note": "us.zoom.xos"
+          },
+          {
+            "start": "13:23",
+            "end": "13:29",
+            "cat": "meeting",
+            "src": "macos",
+            "title": "xos",
+            "note": "us.zoom.xos"
+          },
+          {
+            "start": "13:44",
+            "end": "13:45",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "13:45",
+            "end": "13:47",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "13:47",
+            "end": "13:49",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "13:49",
+            "end": "13:50",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "13:51",
+            "end": "13:53",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "13:55",
+            "end": "13:56",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "13:56",
+            "end": "13:59",
+            "cat": "coding",
+            "src": "macos",
+            "title": "public_sql_0 · ask_human",
+            "note": "file:///Users/ada/Documents/MQ/repo/hil-"
+          },
+          {
+            "start": "14:00",
+            "end": "14:02",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "14:02",
+            "end": "14:04",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "14:04",
+            "end": "14:11",
+            "cat": "meeting",
+            "src": "macos",
+            "title": "xos",
+            "note": "us.zoom.xos"
+          },
+          {
+            "start": "14:44",
+            "end": "14:49",
+            "cat": "meeting",
+            "src": "macos",
+            "title": "xos",
+            "note": "us.zoom.xos"
+          },
+          {
+            "start": "14:54",
+            "end": "15:00",
+            "cat": "meeting",
+            "src": "macos",
+            "title": "xos",
+            "note": "us.zoom.xos"
+          },
+          {
+            "start": "15:07",
+            "end": "15:12",
+            "cat": "meeting",
+            "src": "macos",
+            "title": "xos",
+            "note": "us.zoom.xos"
+          },
+          {
+            "start": "15:26",
+            "end": "15:35",
+            "cat": "meeting",
+            "src": "macos",
+            "title": "xos",
+            "note": "us.zoom.xos"
+          },
+          {
+            "start": "15:38",
+            "end": "15:52",
+            "cat": "meeting",
+            "src": "macos",
+            "title": "xos",
+            "note": "us.zoom.xos"
+          },
+          {
+            "start": "15:55",
+            "end": "15:57",
+            "cat": "meeting",
+            "src": "macos",
+            "title": "xos",
+            "note": "us.zoom.xos"
+          },
+          {
+            "start": "16:07",
+            "end": "16:08",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "16:11",
+            "end": "16:12",
+            "cat": "research",
+            "src": "macos",
+            "title": "‪Yoshua Bengio‬ - ‪Google Scholar‬",
+            "note": "scholar.google.com"
+          },
+          {
+            "start": "16:13",
+            "end": "16:19",
+            "cat": "research",
+            "src": "macos",
+            "title": "Chain-of-Thought Is Not Explainability",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "16:19",
+            "end": "16:20",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Magentic-UI - Google Search",
+            "note": "google.com"
+          },
+          {
+            "start": "16:20",
+            "end": "16:21",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "16:22",
+            "end": "16:25",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "16:25",
+            "end": "16:26",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "16:28",
+            "end": "16:38",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "16:38",
+            "end": "16:46",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "16:46",
+            "end": "16:55",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Magentic-UI - Google Search",
+            "note": "google.com"
+          },
+          {
+            "start": "16:55",
+            "end": "16:56",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "16:56",
+            "end": "17:09",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Magentic-UI - Google Search",
+            "note": "google.com"
+          },
+          {
+            "start": "17:10",
+            "end": "17:16",
+            "cat": "admin",
+            "src": "macos",
+            "title": "slackmacgap",
+            "note": "com.tinyspeck.slackmacgap"
+          },
+          {
+            "start": "17:16",
+            "end": "17:42",
+            "cat": "research",
+            "src": "macos",
+            "title": "Spillover-Aware Multi-Value Steering for Pluralistic LLM Ali",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "17:42",
+            "end": "17:43",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "17:43",
+            "end": "17:57",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
           }
         ],
-        "logged": 38,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0.0,
+        "logged": 313,
+        "real": 235,
+        "deep": 235,
+        "ratio": 0.7510181766300946,
         "stats": {
-          "contextSwitches": 1,
-          "tabsOpened": 9,
-          "longestFocus": "0m",
-          "justOneMoreThing": 0
+          "contextSwitches": 37,
+          "tabsOpened": 0,
+          "longestFocus": "2h",
+          "justOneMoreThing": 4
         }
       },
       {
@@ -111325,16 +111869,25 @@
         "weekend": false,
         "dateShort": "Tue, Dec 8",
         "dateLong": "Tuesday, December 8",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
+        "dayStart": "10:12",
+        "dayEnd": "10:37",
+        "events": [
+          {
+            "start": "10:12",
+            "end": "10:37",
+            "cat": "admin",
+            "src": "chrome",
+            "title": "Daydrift High-Rise Wide-Leg Trouser *Asia Fit | Women's Trou",
+            "note": "googleadservices.com"
+          }
+        ],
+        "logged": 25,
         "real": 0,
         "deep": 0,
-        "ratio": 0,
+        "ratio": 0.0,
         "stats": {
           "contextSwitches": 0,
-          "tabsOpened": 0,
+          "tabsOpened": 3,
           "longestFocus": "0m",
           "justOneMoreThing": 0
         }
@@ -113575,34 +114128,34 @@
       "weekend": true
     },
     {
-      "key": "2026-12-6",
-      "dayNum": 6,
-      "dow": 0,
-      "weekend": true,
-      "dateShort": "Sun, Dec 6",
       "dateLong": "Sunday, December 6",
-      "dayStart": "21:51",
+      "dateShort": "Sun, Dec 6",
       "dayEnd": "21:54",
+      "dayNum": 6,
+      "dayStart": "21:51",
+      "deep": 0,
+      "dow": 0,
       "events": [
         {
-          "start": "21:51",
-          "end": "21:54",
           "cat": "admin",
+          "end": "21:54",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,572) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "21:51",
+          "title": "Inbox (3,572) - ada.ren.cn@gmail.com - Gmail"
         }
       ],
+      "key": "2026-12-6",
       "logged": 3,
-      "real": 0,
-      "deep": 0,
       "ratio": 0.0,
+      "real": 0,
       "stats": {
         "contextSwitches": 0,
-        "tabsOpened": 0,
+        "justOneMoreThing": 0,
         "longestFocus": "0m",
-        "justOneMoreThing": 0
-      }
+        "tabsOpened": 0
+      },
+      "weekend": true
     },
     {
       "key": "2026-12-7",
@@ -113611,43 +114164,587 @@
       "weekend": false,
       "dateShort": "Mon, Dec 7",
       "dateLong": "Monday, December 7",
-      "dayStart": "09:48",
-      "dayEnd": "10:27",
+      "dayStart": "09:47",
+      "dayEnd": "17:57",
       "events": [
+        {
+          "start": "09:47",
+          "end": "09:48",
+          "cat": "research",
+          "src": "macos",
+          "title": "HiL-Bench (Human-in-Loop Benchmark): Do Agents Know When to ",
+          "note": "arxiv.org"
+        },
         {
           "start": "09:48",
           "end": "09:52",
           "cat": "personal",
-          "src": "chrome",
+          "src": "macos",
           "title": "Getting started with dots - YouTube",
           "note": "youtube.com"
         },
         {
           "start": "09:52",
-          "end": "10:06",
+          "end": "09:54",
           "cat": "admin",
-          "src": "chrome",
-          "title": "Inbox (3,572) - ada.ren.cn@gmail.com - Gmail",
-          "note": "accounts.google.com"
+          "src": "macos",
+          "title": "Inbox (3,578) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
         },
         {
-          "start": "10:06",
-          "end": "10:27",
+          "start": "09:54",
+          "end": "09:55",
+          "cat": "personal",
+          "src": "macos",
+          "title": "Meet GPT-Live - YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "09:55",
+          "end": "09:58",
           "cat": "admin",
-          "src": "chrome",
-          "title": "Inbox (3,572) - ada.ren.cn@gmail.com - Gmail",
-          "note": "accounts.google.com"
+          "src": "macos",
+          "title": "Inbox (3,578) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "09:58",
+          "end": "10:02",
+          "cat": "personal",
+          "src": "macos",
+          "title": "Evolution of voice agents - YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "10:02",
+          "end": "10:06",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(5) 主页 / X",
+          "note": "x.com"
+        },
+        {
+          "start": "10:08",
+          "end": "10:11",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Overdue invoice for 908/112 Talavera Road, MACQUARIE PARK - ",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "10:13",
+          "end": "10:14",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Feed | LinkedIn",
+          "note": "linkedin.com"
+        },
+        {
+          "start": "10:17",
+          "end": "10:19",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,578) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "10:19",
+          "end": "10:21",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+          "note": "sport.mq.edu.au"
+        },
+        {
+          "start": "10:21",
+          "end": "10:23",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "10:23",
+          "end": "10:25",
+          "cat": "personal",
+          "src": "macos",
+          "title": "YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "10:25",
+          "end": "10:27",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "10:27",
+          "end": "10:36",
+          "cat": "personal",
+          "src": "macos",
+          "title": "📝 2 HOURS OF POMODORO (30/5) | 🌧️ Relaxing Piano & Rain Soun",
+          "note": "youtube.com"
+        },
+        {
+          "start": "10:39",
+          "end": "10:44",
+          "cat": "personal",
+          "src": "macos",
+          "title": "📝 2 HOURS OF POMODORO (30/5) | 🌧️ Relaxing Piano & Rain Soun",
+          "note": "youtube.com"
+        },
+        {
+          "start": "10:44",
+          "end": "10:45",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "10:47",
+          "end": "10:48",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "10:48",
+          "end": "10:50",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "10:50",
+          "end": "11:03",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "101 hits"
+        },
+        {
+          "start": "11:03",
+          "end": "11:04",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "11:06",
+          "end": "11:09",
+          "cat": "research",
+          "src": "macos",
+          "title": "Locating Hidden Failures Makes Long-Horizon Agents More Reli",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "11:09",
+          "end": "11:12",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "11:14",
+          "end": "11:16",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "11:16",
+          "end": "11:35",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "11:39",
+          "end": "11:48",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Excel",
+          "note": "com.microsoft.Excel"
+        },
+        {
+          "start": "11:48",
+          "end": "11:49",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "11:50",
+          "end": "11:51",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "11:52",
+          "end": "11:53",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "59 hits"
+        },
+        {
+          "start": "11:53",
+          "end": "11:58",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "59 hits"
+        },
+        {
+          "start": "11:59",
+          "end": "12:04",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · bench",
+          "note": "11 hits"
+        },
+        {
+          "start": "12:05",
+          "end": "12:06",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Search results for User - Flaticon",
+          "note": "flaticon.com"
+        },
+        {
+          "start": "12:07",
+          "end": "12:09",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Search results for Agent - Flaticon",
+          "note": "flaticon.com"
+        },
+        {
+          "start": "12:12",
+          "end": "12:16",
+          "cat": "coding",
+          "src": "macos",
+          "title": "public_sql_0 · baseline",
+          "note": "file:///Users/ada/Documents/MQ/repo/hil-"
+        },
+        {
+          "start": "12:52",
+          "end": "12:58",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "12:58",
+          "end": "13:00",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "13:01",
+          "end": "13:05",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Reading - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "13:05",
+          "end": "13:13",
+          "cat": "meeting",
+          "src": "macos",
+          "title": "xos",
+          "note": "us.zoom.xos"
+        },
+        {
+          "start": "13:23",
+          "end": "13:29",
+          "cat": "meeting",
+          "src": "macos",
+          "title": "xos",
+          "note": "us.zoom.xos"
+        },
+        {
+          "start": "13:44",
+          "end": "13:45",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "13:45",
+          "end": "13:47",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "13:47",
+          "end": "13:49",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "13:49",
+          "end": "13:50",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "13:51",
+          "end": "13:53",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "13:55",
+          "end": "13:56",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "13:56",
+          "end": "13:59",
+          "cat": "coding",
+          "src": "macos",
+          "title": "public_sql_0 · ask_human",
+          "note": "file:///Users/ada/Documents/MQ/repo/hil-"
+        },
+        {
+          "start": "14:00",
+          "end": "14:02",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "14:02",
+          "end": "14:04",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "14:04",
+          "end": "14:11",
+          "cat": "meeting",
+          "src": "macos",
+          "title": "xos",
+          "note": "us.zoom.xos"
+        },
+        {
+          "start": "14:44",
+          "end": "14:49",
+          "cat": "meeting",
+          "src": "macos",
+          "title": "xos",
+          "note": "us.zoom.xos"
+        },
+        {
+          "start": "14:54",
+          "end": "15:00",
+          "cat": "meeting",
+          "src": "macos",
+          "title": "xos",
+          "note": "us.zoom.xos"
+        },
+        {
+          "start": "15:07",
+          "end": "15:12",
+          "cat": "meeting",
+          "src": "macos",
+          "title": "xos",
+          "note": "us.zoom.xos"
+        },
+        {
+          "start": "15:26",
+          "end": "15:35",
+          "cat": "meeting",
+          "src": "macos",
+          "title": "xos",
+          "note": "us.zoom.xos"
+        },
+        {
+          "start": "15:38",
+          "end": "15:52",
+          "cat": "meeting",
+          "src": "macos",
+          "title": "xos",
+          "note": "us.zoom.xos"
+        },
+        {
+          "start": "15:55",
+          "end": "15:57",
+          "cat": "meeting",
+          "src": "macos",
+          "title": "xos",
+          "note": "us.zoom.xos"
+        },
+        {
+          "start": "16:07",
+          "end": "16:08",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "16:11",
+          "end": "16:12",
+          "cat": "research",
+          "src": "macos",
+          "title": "‪Yoshua Bengio‬ - ‪Google Scholar‬",
+          "note": "scholar.google.com"
+        },
+        {
+          "start": "16:13",
+          "end": "16:19",
+          "cat": "research",
+          "src": "macos",
+          "title": "Chain-of-Thought Is Not Explainability",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "16:19",
+          "end": "16:20",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Magentic-UI - Google Search",
+          "note": "google.com"
+        },
+        {
+          "start": "16:20",
+          "end": "16:21",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "16:22",
+          "end": "16:25",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "16:25",
+          "end": "16:26",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "16:28",
+          "end": "16:38",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "16:38",
+          "end": "16:46",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "16:46",
+          "end": "16:55",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Magentic-UI - Google Search",
+          "note": "google.com"
+        },
+        {
+          "start": "16:55",
+          "end": "16:56",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "16:56",
+          "end": "17:09",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Magentic-UI - Google Search",
+          "note": "google.com"
+        },
+        {
+          "start": "17:10",
+          "end": "17:16",
+          "cat": "admin",
+          "src": "macos",
+          "title": "slackmacgap",
+          "note": "com.tinyspeck.slackmacgap"
+        },
+        {
+          "start": "17:16",
+          "end": "17:42",
+          "cat": "research",
+          "src": "macos",
+          "title": "Spillover-Aware Multi-Value Steering for Pluralistic LLM Ali",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "17:42",
+          "end": "17:43",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "17:43",
+          "end": "17:57",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
         }
       ],
-      "logged": 38,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0.0,
+      "logged": 313,
+      "real": 235,
+      "deep": 235,
+      "ratio": 0.7510181766300946,
       "stats": {
-        "contextSwitches": 1,
-        "tabsOpened": 9,
-        "longestFocus": "0m",
-        "justOneMoreThing": 0
+        "contextSwitches": 37,
+        "tabsOpened": 0,
+        "longestFocus": "2h",
+        "justOneMoreThing": 4
       }
     },
     {
@@ -113657,16 +114754,25 @@
       "weekend": false,
       "dateShort": "Tue, Dec 8",
       "dateLong": "Tuesday, December 8",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
+      "dayStart": "10:12",
+      "dayEnd": "10:37",
+      "events": [
+        {
+          "start": "10:12",
+          "end": "10:37",
+          "cat": "admin",
+          "src": "chrome",
+          "title": "Daydrift High-Rise Wide-Leg Trouser *Asia Fit | Women's Trou",
+          "note": "googleadservices.com"
+        }
+      ],
+      "logged": 25,
       "real": 0,
       "deep": 0,
-      "ratio": 0,
+      "ratio": 0.0,
       "stats": {
         "contextSwitches": 0,
-        "tabsOpened": 0,
+        "tabsOpened": 3,
         "longestFocus": "0m",
         "justOneMoreThing": 0
       }
