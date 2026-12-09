@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-09T10:20:17+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-10T10:20:16+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -111863,426 +111863,426 @@
         "weekend": false
       },
       {
-        "key": "2026-12-8",
-        "dayNum": 8,
-        "dow": 2,
-        "weekend": false,
-        "dateShort": "Tue, Dec 8",
         "dateLong": "Tuesday, December 8",
-        "dayStart": "10:12",
+        "dateShort": "Tue, Dec 8",
         "dayEnd": "20:36",
+        "dayNum": 8,
+        "dayStart": "10:12",
+        "deep": 271,
+        "dow": 2,
         "events": [
           {
-            "start": "10:12",
+            "cat": "admin",
             "end": "10:14",
-            "cat": "admin",
+            "note": "discord.com",
             "src": "macos",
-            "title": "Discord - Group Chat That’s All Fun & Games",
-            "note": "discord.com"
+            "start": "10:12",
+            "title": "Discord - Group Chat That’s All Fun & Games"
           },
           {
-            "start": "10:18",
+            "cat": "admin",
             "end": "10:19",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "AI labs could check if rivals keep their word - ada.ren.cn@g",
-            "note": "mail.google.com"
+            "start": "10:18",
+            "title": "AI labs could check if rivals keep their word - ada.ren.cn@g"
           },
           {
-            "start": "10:20",
+            "cat": "personal",
             "end": "10:22",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "(2) Deep Work Music for the \"CEO MODE\" - Early Morning Befor",
-            "note": "youtube.com"
+            "start": "10:20",
+            "title": "(2) Deep Work Music for the \"CEO MODE\" - Early Morning Befor"
           },
           {
-            "start": "10:23",
+            "cat": "research",
             "end": "10:25",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "[2612.03329] Fantastic ML Discoveries and Where to Find Them",
-            "note": "arxiv.org"
+            "start": "10:23",
+            "title": "[2612.03329] Fantastic ML Discoveries and Where to Find Them"
           },
           {
-            "start": "10:25",
+            "cat": "admin",
             "end": "10:29",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Reminder to monitor your Travel Money Card transactions regu",
-            "note": "mail.google.com"
+            "start": "10:25",
+            "title": "Reminder to monitor your Travel Money Card transactions regu"
           },
           {
-            "start": "10:29",
+            "cat": "admin",
             "end": "10:41",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "How Arielle Shipper went from level 5.5 to 7.9 in AI (live w",
-            "note": "mail.google.com"
+            "start": "10:29",
+            "title": "How Arielle Shipper went from level 5.5 to 7.9 in AI (live w"
           },
           {
-            "start": "10:41",
+            "cat": "coding",
             "end": "10:42",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "10:41",
+            "title": "codex"
           },
           {
-            "start": "10:42",
+            "cat": "personal",
             "end": "10:51",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro ",
-            "note": "youtube.com"
+            "start": "10:42",
+            "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro "
           },
           {
-            "start": "10:51",
+            "cat": "coding",
             "end": "11:09",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "10:51",
+            "title": "codex"
           },
           {
-            "start": "11:09",
+            "cat": "personal",
             "end": "11:11",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro ",
-            "note": "youtube.com"
+            "start": "11:09",
+            "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro "
           },
           {
-            "start": "11:11",
+            "cat": "coding",
             "end": "11:14",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "11:11",
+            "title": "codex"
           },
           {
-            "start": "11:14",
+            "cat": "personal",
             "end": "11:17",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro ",
-            "note": "youtube.com"
+            "start": "11:14",
+            "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro "
           },
           {
-            "start": "11:17",
+            "cat": "coding",
             "end": "11:22",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "11:17",
+            "title": "codex"
           },
           {
-            "start": "11:22",
+            "cat": "personal",
             "end": "11:24",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro ",
-            "note": "youtube.com"
+            "start": "11:22",
+            "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro "
           },
           {
-            "start": "11:24",
+            "cat": "coding",
             "end": "11:25",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "11:24",
+            "title": "codex"
           },
           {
-            "start": "11:25",
+            "cat": "personal",
             "end": "12:00",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro ",
-            "note": "youtube.com"
+            "start": "11:25",
+            "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro "
           },
           {
-            "start": "12:06",
+            "cat": "personal",
             "end": "12:16",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro ",
-            "note": "youtube.com"
+            "start": "12:06",
+            "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro "
           },
           {
-            "start": "13:29",
+            "cat": "personal",
             "end": "13:33",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "(2) YouTube",
-            "note": "youtube.com"
+            "start": "13:29",
+            "title": "(2) YouTube"
           },
           {
-            "start": "13:33",
+            "cat": "coding",
             "end": "13:35",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "13:33",
+            "title": "VSCode"
           },
           {
-            "start": "13:35",
+            "cat": "coding",
             "end": "13:42",
-            "cat": "coding",
+            "note": "docs.skyrl.ai",
             "src": "macos",
-            "title": "Multi-Turn GRPO Text2SQL with Async Rollouts",
-            "note": "docs.skyrl.ai"
+            "start": "13:35",
+            "title": "Multi-Turn GRPO Text2SQL with Async Rollouts"
           },
           {
-            "start": "13:43",
+            "cat": "research",
             "end": "13:44",
-            "cat": "research",
+            "note": "transformer-circuits.pub",
             "src": "macos",
-            "title": "On the Biology of a Large Language Model",
-            "note": "transformer-circuits.pub"
+            "start": "13:43",
+            "title": "On the Biology of a Large Language Model"
           },
           {
-            "start": "13:44",
+            "cat": "coding",
             "end": "13:57",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "13:44",
+            "title": "codex"
           },
           {
-            "start": "13:57",
+            "cat": "coding",
             "end": "14:03",
-            "cat": "coding",
+            "note": "openrouter.ai",
             "src": "macos",
-            "title": "Chat | Workspace | OpenRouter",
-            "note": "openrouter.ai"
+            "start": "13:57",
+            "title": "Chat | Workspace | OpenRouter"
           },
           {
-            "start": "14:04",
+            "cat": "coding",
             "end": "14:14",
-            "cat": "coding",
+            "note": "github.com",
             "src": "macos",
-            "title": "gururise/AlpacaDataCleaned: Alpaca dataset from Stanford, cl",
-            "note": "github.com"
+            "start": "14:04",
+            "title": "gururise/AlpacaDataCleaned: Alpaca dataset from Stanford, cl"
           },
           {
-            "start": "14:14",
+            "cat": "coding",
             "end": "14:19",
-            "cat": "coding",
+            "note": "openrouter.ai",
             "src": "macos",
-            "title": "Chat | Workspace | OpenRouter",
-            "note": "openrouter.ai"
+            "start": "14:14",
+            "title": "Chat | Workspace | OpenRouter"
           },
           {
-            "start": "14:20",
+            "cat": "coding",
             "end": "14:32",
-            "cat": "coding",
+            "note": "openrouter.ai",
             "src": "macos",
-            "title": "Chat | Workspace | OpenRouter",
-            "note": "openrouter.ai"
+            "start": "14:20",
+            "title": "Chat | Workspace | OpenRouter"
           },
           {
-            "start": "14:32",
+            "cat": "research",
             "end": "14:34",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Pak3H: Evaluating the Cost of Cultural Mismatch in LLM Align",
-            "note": "arxiv.org"
+            "start": "14:32",
+            "title": "Pak3H: Evaluating the Cost of Cultural Mismatch in LLM Align"
           },
           {
-            "start": "14:34",
+            "cat": "coding",
             "end": "14:52",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "14:34",
+            "title": "codex"
           },
           {
-            "start": "14:52",
+            "cat": "research",
             "end": "14:54",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Instructions Are Evidence, Not Objectives: Measuring Outcome",
-            "note": "arxiv.org"
+            "start": "14:52",
+            "title": "Instructions Are Evidence, Not Objectives: Measuring Outcome"
           },
           {
-            "start": "14:54",
+            "cat": "personal",
             "end": "15:00",
-            "cat": "personal",
+            "note": "thailand-property.com",
             "src": "macos",
-            "title": "YOO Hotel Resort Phuket, Phuket - 0 Apartments for sale and ",
-            "note": "thailand-property.com"
+            "start": "14:54",
+            "title": "YOO Hotel Resort Phuket, Phuket - 0 Apartments for sale and "
           },
           {
-            "start": "15:00",
+            "cat": "coding",
             "end": "15:03",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "15:00",
+            "title": "codex"
           },
           {
-            "start": "15:03",
+            "cat": "personal",
             "end": "15:05",
-            "cat": "personal",
+            "note": "thailand-property.com",
             "src": "macos",
-            "title": "YOO Hotel Resort Phuket, Phuket - 0 Apartments for sale and ",
-            "note": "thailand-property.com"
+            "start": "15:03",
+            "title": "YOO Hotel Resort Phuket, Phuket - 0 Apartments for sale and "
           },
           {
-            "start": "15:05",
+            "cat": "coding",
             "end": "15:40",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "15:05",
+            "title": "VSCode"
           },
           {
-            "start": "15:40",
+            "cat": "coding",
             "end": "15:56",
-            "cat": "coding",
+            "note": "github.com",
             "src": "macos",
-            "title": "JustinzjDing/AmbiSQL",
-            "note": "github.com"
+            "start": "15:40",
+            "title": "JustinzjDing/AmbiSQL"
           },
           {
-            "start": "16:01",
+            "cat": "coding",
             "end": "16:33",
-            "cat": "coding",
+            "note": "80 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "80 hits"
+            "start": "16:01",
+            "title": "Claude session · bench"
           },
           {
-            "start": "16:33",
-            "end": "16:34",
             "cat": "admin",
+            "end": "16:34",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "16:33",
+            "title": "Outlook"
           },
           {
-            "start": "16:37",
+            "cat": "coding",
             "end": "16:39",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "16:37",
+            "title": "VSCode"
           },
           {
-            "start": "16:39",
-            "end": "16:41",
             "cat": "personal",
+            "end": "16:41",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "(2) YouTube",
-            "note": "youtube.com"
+            "start": "16:39",
+            "title": "(2) YouTube"
           },
           {
-            "start": "16:41",
-            "end": "16:43",
             "cat": "research",
+            "end": "16:43",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "HiL-Bench (Human-in-Loop Benchmark): Do Agents Know When to ",
-            "note": "arxiv.org"
+            "start": "16:41",
+            "title": "HiL-Bench (Human-in-Loop Benchmark): Do Agents Know When to "
           },
           {
-            "start": "16:43",
+            "cat": "coding",
             "end": "16:45",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "16:43",
+            "title": "VSCode"
           },
           {
-            "start": "16:45",
-            "end": "16:46",
             "cat": "writing",
+            "end": "16:46",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "16:45",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "16:47",
+            "cat": "coding",
             "end": "16:58",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "16:47",
+            "title": "VSCode"
           },
           {
-            "start": "17:03",
+            "cat": "coding",
             "end": "17:21",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "17:03",
+            "title": "VSCode"
           },
           {
-            "start": "17:24",
+            "cat": "coding",
             "end": "17:27",
-            "cat": "coding",
+            "note": "31 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "31 hits"
+            "start": "17:24",
+            "title": "Claude session · report"
           },
           {
-            "start": "17:33",
+            "cat": "coding",
             "end": "17:47",
-            "cat": "coding",
+            "note": "237 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "237 hits"
+            "start": "17:33",
+            "title": "Claude session · report"
           },
           {
-            "start": "17:57",
+            "cat": "coding",
             "end": "18:03",
-            "cat": "coding",
+            "note": "25 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "25 hits"
+            "start": "17:57",
+            "title": "Claude session · report"
           },
           {
-            "start": "18:13",
+            "cat": "coding",
             "end": "18:17",
-            "cat": "coding",
+            "note": "24 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "24 hits"
+            "start": "18:13",
+            "title": "Claude session · report"
           },
           {
-            "start": "19:44",
+            "cat": "coding",
             "end": "19:49",
-            "cat": "coding",
+            "note": "44 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "44 hits"
+            "start": "19:44",
+            "title": "Claude session · report"
           },
           {
-            "start": "19:51",
+            "cat": "coding",
             "end": "20:03",
-            "cat": "coding",
+            "note": "126 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "126 hits"
+            "start": "19:51",
+            "title": "Claude session · report"
           },
           {
-            "start": "20:33",
-            "end": "20:36",
             "cat": "coding",
+            "end": "20:36",
+            "note": "11 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "11 hits"
+            "start": "20:33",
+            "title": "Claude session · report"
           }
         ],
+        "key": "2026-12-8",
         "logged": 368,
-        "real": 271,
-        "deep": 271,
         "ratio": 0.7358997875272056,
+        "real": 271,
         "stats": {
           "contextSwitches": 30,
-          "tabsOpened": 0,
+          "justOneMoreThing": 8,
           "longestFocus": "1h 22m",
-          "justOneMoreThing": 8
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
         "key": "2026-12-9",
@@ -112292,34 +112292,410 @@
         "dateShort": "Wed, Dec 9",
         "dateLong": "Wednesday, December 9",
         "dayStart": "10:08",
-        "dayEnd": "10:30",
+        "dayEnd": "18:43",
         "events": [
           {
             "start": "10:08",
-            "end": "10:10",
+            "end": "10:16",
             "cat": "coding",
             "src": "claude",
             "title": "Claude session · report",
             "note": "93 hits"
           },
           {
-            "start": "10:11",
-            "end": "10:30",
+            "start": "10:17",
+            "end": "10:20",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Gemini CLI is moving to Antigravity | Gemini CLI",
+            "note": "geminicli.com"
+          },
+          {
+            "start": "10:21",
+            "end": "10:22",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,592) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "10:23",
+            "end": "10:25",
+            "cat": "research",
+            "src": "macos",
+            "title": "NeurIPS 2026 Getting Started",
+            "note": "neurips.cc"
+          },
+          {
+            "start": "10:25",
+            "end": "10:28",
+            "cat": "research",
+            "src": "macos",
+            "title": "NeurIPS 2026 Schedule",
+            "note": "neurips.cc"
+          },
+          {
+            "start": "10:30",
+            "end": "10:35",
+            "cat": "research",
+            "src": "macos",
+            "title": "NeurIPS 2026 Schedule",
+            "note": "neurips.cc"
+          },
+          {
+            "start": "10:45",
+            "end": "10:46",
+            "cat": "writing",
+            "src": "macos",
+            "title": "obsidian",
+            "note": "md.obsidian"
+          },
+          {
+            "start": "10:50",
+            "end": "10:55",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "10:58",
+            "end": "11:02",
+            "cat": "writing",
+            "src": "macos",
+            "title": "obsidian",
+            "note": "md.obsidian"
+          },
+          {
+            "start": "11:05",
+            "end": "11:17",
+            "cat": "writing",
+            "src": "macos",
+            "title": "obsidian",
+            "note": "md.obsidian"
+          },
+          {
+            "start": "11:28",
+            "end": "11:32",
+            "cat": "writing",
+            "src": "macos",
+            "title": "obsidian",
+            "note": "md.obsidian"
+          },
+          {
+            "start": "11:33",
+            "end": "11:36",
+            "cat": "research",
+            "src": "macos",
+            "title": "Abaka AI - AI Data Annotation & Solution - Your Data Partner",
+            "note": "abaka.ai"
+          },
+          {
+            "start": "11:36",
+            "end": "11:39",
+            "cat": "research",
+            "src": "macos",
+            "title": "Harbor Adapters and Harbor-Index: Infrastructure and a Curat",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "11:41",
+            "end": "11:46",
+            "cat": "research",
+            "src": "macos",
+            "title": "Harbor Adapters and Harbor-Index: Infrastructure and a Curat",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "11:46",
+            "end": "11:58",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "11:59",
+            "end": "12:10",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "13:09",
+            "end": "13:11",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "13:11",
+            "end": "13:15",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "13:15",
+            "end": "13:23",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "13:23",
+            "end": "13:25",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Google Translate",
+            "note": "translate.google.com"
+          },
+          {
+            "start": "13:26",
+            "end": "13:36",
             "cat": "coding",
             "src": "claude",
             "title": "Claude session · report",
-            "note": "93 hits"
+            "note": "48 hits"
+          },
+          {
+            "start": "13:39",
+            "end": "13:44",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "13:48",
+            "end": "14:08",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "14:09",
+            "end": "14:17",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "14:18",
+            "end": "14:21",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "14:21",
+            "end": "14:22",
+            "cat": "writing",
+            "src": "macos",
+            "title": "obsidian",
+            "note": "md.obsidian"
+          },
+          {
+            "start": "14:22",
+            "end": "14:24",
+            "cat": "writing",
+            "src": "macos",
+            "title": "obsidian",
+            "note": "md.obsidian"
+          },
+          {
+            "start": "14:25",
+            "end": "14:31",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "26 hits"
+          },
+          {
+            "start": "14:31",
+            "end": "14:38",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "76 hits"
+          },
+          {
+            "start": "14:38",
+            "end": "14:40",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "76 hits"
+          },
+          {
+            "start": "14:40",
+            "end": "14:50",
+            "cat": "personal",
+            "src": "macos",
+            "title": "X 上的 DAN KOE：“How to fix your entire life in 1 day” / X",
+            "note": "x.com"
+          },
+          {
+            "start": "14:50",
+            "end": "14:52",
+            "cat": "research",
+            "src": "macos",
+            "title": "Ask for Research Field - Grok",
+            "note": "grok.com"
+          },
+          {
+            "start": "14:53",
+            "end": "15:00",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "53 hits"
+          },
+          {
+            "start": "15:06",
+            "end": "15:09",
+            "cat": "coding",
+            "src": "macos",
+            "title": "hooks.stripe.com",
+            "note": "hooks.stripe.com"
+          },
+          {
+            "start": "15:09",
+            "end": "15:12",
+            "cat": "coding",
+            "src": "macos",
+            "title": "hooks.stripe.com",
+            "note": "hooks.stripe.com"
+          },
+          {
+            "start": "15:12",
+            "end": "15:14",
+            "cat": "research",
+            "src": "macos",
+            "title": "Monitoring Monitorability",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "15:14",
+            "end": "15:15",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Outlook",
+            "note": "com.microsoft.Outlook"
+          },
+          {
+            "start": "15:15",
+            "end": "15:23",
+            "cat": "research",
+            "src": "macos",
+            "title": "Monitoring Monitorability",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "15:24",
+            "end": "15:26",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Credits | OpenRouter",
+            "note": "openrouter.ai"
+          },
+          {
+            "start": "15:27",
+            "end": "15:46",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Home",
+            "note": "wallet.google.com"
+          },
+          {
+            "start": "15:46",
+            "end": "15:49",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "15 hits"
+          },
+          {
+            "start": "15:50",
+            "end": "15:56",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Home",
+            "note": "wallet.google.com"
+          },
+          {
+            "start": "15:56",
+            "end": "16:39",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "16:40",
+            "end": "16:59",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "17:12",
+            "end": "17:15",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "9 hits"
+          },
+          {
+            "start": "17:26",
+            "end": "17:33",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "33 hits"
+          },
+          {
+            "start": "17:40",
+            "end": "17:43",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "5 hits"
+          },
+          {
+            "start": "18:00",
+            "end": "18:03",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "10 hits"
+          },
+          {
+            "start": "18:38",
+            "end": "18:43",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "29 hits"
           }
         ],
-        "logged": 22,
-        "real": 22,
-        "deep": 22,
-        "ratio": 1.0,
+        "logged": 315,
+        "real": 275,
+        "deep": 275,
+        "ratio": 0.8742339095774971,
         "stats": {
-          "contextSwitches": 0,
+          "contextSwitches": 23,
           "tabsOpened": 0,
-          "longestFocus": "22m",
-          "justOneMoreThing": 0
+          "longestFocus": "1h 25m",
+          "justOneMoreThing": 4
         }
       },
       {
@@ -112329,17 +112705,34 @@
         "weekend": false,
         "dateShort": "Thu, Dec 10",
         "dateLong": "Thursday, December 10",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "10:16",
+        "dayEnd": "10:23",
+        "events": [
+          {
+            "start": "10:16",
+            "end": "10:18",
+            "cat": "admin",
+            "src": "chrome",
+            "title": "Inbox (3,592) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "10:18",
+            "end": "10:23",
+            "cat": "writing",
+            "src": "local",
+            "title": "2026-12-10-violence-interventions-in-chatgpt.md",
+            "note": "7 hits"
+          }
+        ],
+        "logged": 7,
+        "real": 5,
+        "deep": 5,
+        "ratio": 0.6340390984024155,
         "stats": {
-          "contextSwitches": 0,
-          "tabsOpened": 0,
-          "longestFocus": "0m",
+          "contextSwitches": 1,
+          "tabsOpened": 3,
+          "longestFocus": "5m",
           "justOneMoreThing": 0
         }
       },
@@ -115157,426 +115550,426 @@
       "weekend": false
     },
     {
-      "key": "2026-12-8",
-      "dayNum": 8,
-      "dow": 2,
-      "weekend": false,
-      "dateShort": "Tue, Dec 8",
       "dateLong": "Tuesday, December 8",
-      "dayStart": "10:12",
+      "dateShort": "Tue, Dec 8",
       "dayEnd": "20:36",
+      "dayNum": 8,
+      "dayStart": "10:12",
+      "deep": 271,
+      "dow": 2,
       "events": [
         {
-          "start": "10:12",
+          "cat": "admin",
           "end": "10:14",
-          "cat": "admin",
+          "note": "discord.com",
           "src": "macos",
-          "title": "Discord - Group Chat That’s All Fun & Games",
-          "note": "discord.com"
+          "start": "10:12",
+          "title": "Discord - Group Chat That’s All Fun & Games"
         },
         {
-          "start": "10:18",
+          "cat": "admin",
           "end": "10:19",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "AI labs could check if rivals keep their word - ada.ren.cn@g",
-          "note": "mail.google.com"
+          "start": "10:18",
+          "title": "AI labs could check if rivals keep their word - ada.ren.cn@g"
         },
         {
-          "start": "10:20",
+          "cat": "personal",
           "end": "10:22",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "(2) Deep Work Music for the \"CEO MODE\" - Early Morning Befor",
-          "note": "youtube.com"
+          "start": "10:20",
+          "title": "(2) Deep Work Music for the \"CEO MODE\" - Early Morning Befor"
         },
         {
-          "start": "10:23",
+          "cat": "research",
           "end": "10:25",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "[2612.03329] Fantastic ML Discoveries and Where to Find Them",
-          "note": "arxiv.org"
+          "start": "10:23",
+          "title": "[2612.03329] Fantastic ML Discoveries and Where to Find Them"
         },
         {
-          "start": "10:25",
+          "cat": "admin",
           "end": "10:29",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Reminder to monitor your Travel Money Card transactions regu",
-          "note": "mail.google.com"
+          "start": "10:25",
+          "title": "Reminder to monitor your Travel Money Card transactions regu"
         },
         {
-          "start": "10:29",
+          "cat": "admin",
           "end": "10:41",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "How Arielle Shipper went from level 5.5 to 7.9 in AI (live w",
-          "note": "mail.google.com"
+          "start": "10:29",
+          "title": "How Arielle Shipper went from level 5.5 to 7.9 in AI (live w"
         },
         {
-          "start": "10:41",
+          "cat": "coding",
           "end": "10:42",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "10:41",
+          "title": "codex"
         },
         {
-          "start": "10:42",
+          "cat": "personal",
           "end": "10:51",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro ",
-          "note": "youtube.com"
+          "start": "10:42",
+          "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro "
         },
         {
-          "start": "10:51",
+          "cat": "coding",
           "end": "11:09",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "10:51",
+          "title": "codex"
         },
         {
-          "start": "11:09",
+          "cat": "personal",
           "end": "11:11",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro ",
-          "note": "youtube.com"
+          "start": "11:09",
+          "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro "
         },
         {
-          "start": "11:11",
+          "cat": "coding",
           "end": "11:14",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "11:11",
+          "title": "codex"
         },
         {
-          "start": "11:14",
+          "cat": "personal",
           "end": "11:17",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro ",
-          "note": "youtube.com"
+          "start": "11:14",
+          "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro "
         },
         {
-          "start": "11:17",
+          "cat": "coding",
           "end": "11:22",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "11:17",
+          "title": "codex"
         },
         {
-          "start": "11:22",
+          "cat": "personal",
           "end": "11:24",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro ",
-          "note": "youtube.com"
+          "start": "11:22",
+          "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro "
         },
         {
-          "start": "11:24",
+          "cat": "coding",
           "end": "11:25",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "11:24",
+          "title": "codex"
         },
         {
-          "start": "11:25",
+          "cat": "personal",
           "end": "12:00",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro ",
-          "note": "youtube.com"
+          "start": "11:25",
+          "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro "
         },
         {
-          "start": "12:06",
+          "cat": "personal",
           "end": "12:16",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro ",
-          "note": "youtube.com"
+          "start": "12:06",
+          "title": "(2) 📝 START YOUR WEEK WITH 2 HOURS OF DEEP FOCUS | Pomodoro "
         },
         {
-          "start": "13:29",
+          "cat": "personal",
           "end": "13:33",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "(2) YouTube",
-          "note": "youtube.com"
+          "start": "13:29",
+          "title": "(2) YouTube"
         },
         {
-          "start": "13:33",
+          "cat": "coding",
           "end": "13:35",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "13:33",
+          "title": "VSCode"
         },
         {
-          "start": "13:35",
+          "cat": "coding",
           "end": "13:42",
-          "cat": "coding",
+          "note": "docs.skyrl.ai",
           "src": "macos",
-          "title": "Multi-Turn GRPO Text2SQL with Async Rollouts",
-          "note": "docs.skyrl.ai"
+          "start": "13:35",
+          "title": "Multi-Turn GRPO Text2SQL with Async Rollouts"
         },
         {
-          "start": "13:43",
+          "cat": "research",
           "end": "13:44",
-          "cat": "research",
+          "note": "transformer-circuits.pub",
           "src": "macos",
-          "title": "On the Biology of a Large Language Model",
-          "note": "transformer-circuits.pub"
+          "start": "13:43",
+          "title": "On the Biology of a Large Language Model"
         },
         {
-          "start": "13:44",
+          "cat": "coding",
           "end": "13:57",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "13:44",
+          "title": "codex"
         },
         {
-          "start": "13:57",
+          "cat": "coding",
           "end": "14:03",
-          "cat": "coding",
+          "note": "openrouter.ai",
           "src": "macos",
-          "title": "Chat | Workspace | OpenRouter",
-          "note": "openrouter.ai"
+          "start": "13:57",
+          "title": "Chat | Workspace | OpenRouter"
         },
         {
-          "start": "14:04",
+          "cat": "coding",
           "end": "14:14",
-          "cat": "coding",
+          "note": "github.com",
           "src": "macos",
-          "title": "gururise/AlpacaDataCleaned: Alpaca dataset from Stanford, cl",
-          "note": "github.com"
+          "start": "14:04",
+          "title": "gururise/AlpacaDataCleaned: Alpaca dataset from Stanford, cl"
         },
         {
-          "start": "14:14",
+          "cat": "coding",
           "end": "14:19",
-          "cat": "coding",
+          "note": "openrouter.ai",
           "src": "macos",
-          "title": "Chat | Workspace | OpenRouter",
-          "note": "openrouter.ai"
+          "start": "14:14",
+          "title": "Chat | Workspace | OpenRouter"
         },
         {
-          "start": "14:20",
+          "cat": "coding",
           "end": "14:32",
-          "cat": "coding",
+          "note": "openrouter.ai",
           "src": "macos",
-          "title": "Chat | Workspace | OpenRouter",
-          "note": "openrouter.ai"
+          "start": "14:20",
+          "title": "Chat | Workspace | OpenRouter"
         },
         {
-          "start": "14:32",
+          "cat": "research",
           "end": "14:34",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Pak3H: Evaluating the Cost of Cultural Mismatch in LLM Align",
-          "note": "arxiv.org"
+          "start": "14:32",
+          "title": "Pak3H: Evaluating the Cost of Cultural Mismatch in LLM Align"
         },
         {
-          "start": "14:34",
+          "cat": "coding",
           "end": "14:52",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "14:34",
+          "title": "codex"
         },
         {
-          "start": "14:52",
+          "cat": "research",
           "end": "14:54",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Instructions Are Evidence, Not Objectives: Measuring Outcome",
-          "note": "arxiv.org"
+          "start": "14:52",
+          "title": "Instructions Are Evidence, Not Objectives: Measuring Outcome"
         },
         {
-          "start": "14:54",
+          "cat": "personal",
           "end": "15:00",
-          "cat": "personal",
+          "note": "thailand-property.com",
           "src": "macos",
-          "title": "YOO Hotel Resort Phuket, Phuket - 0 Apartments for sale and ",
-          "note": "thailand-property.com"
+          "start": "14:54",
+          "title": "YOO Hotel Resort Phuket, Phuket - 0 Apartments for sale and "
         },
         {
-          "start": "15:00",
+          "cat": "coding",
           "end": "15:03",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "15:00",
+          "title": "codex"
         },
         {
-          "start": "15:03",
+          "cat": "personal",
           "end": "15:05",
-          "cat": "personal",
+          "note": "thailand-property.com",
           "src": "macos",
-          "title": "YOO Hotel Resort Phuket, Phuket - 0 Apartments for sale and ",
-          "note": "thailand-property.com"
+          "start": "15:03",
+          "title": "YOO Hotel Resort Phuket, Phuket - 0 Apartments for sale and "
         },
         {
-          "start": "15:05",
+          "cat": "coding",
           "end": "15:40",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "15:05",
+          "title": "VSCode"
         },
         {
-          "start": "15:40",
+          "cat": "coding",
           "end": "15:56",
-          "cat": "coding",
+          "note": "github.com",
           "src": "macos",
-          "title": "JustinzjDing/AmbiSQL",
-          "note": "github.com"
+          "start": "15:40",
+          "title": "JustinzjDing/AmbiSQL"
         },
         {
-          "start": "16:01",
+          "cat": "coding",
           "end": "16:33",
-          "cat": "coding",
+          "note": "80 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "80 hits"
+          "start": "16:01",
+          "title": "Claude session · bench"
         },
         {
-          "start": "16:33",
-          "end": "16:34",
           "cat": "admin",
+          "end": "16:34",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "16:33",
+          "title": "Outlook"
         },
         {
-          "start": "16:37",
+          "cat": "coding",
           "end": "16:39",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "16:37",
+          "title": "VSCode"
         },
         {
-          "start": "16:39",
-          "end": "16:41",
           "cat": "personal",
+          "end": "16:41",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "(2) YouTube",
-          "note": "youtube.com"
+          "start": "16:39",
+          "title": "(2) YouTube"
         },
         {
-          "start": "16:41",
-          "end": "16:43",
           "cat": "research",
+          "end": "16:43",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "HiL-Bench (Human-in-Loop Benchmark): Do Agents Know When to ",
-          "note": "arxiv.org"
+          "start": "16:41",
+          "title": "HiL-Bench (Human-in-Loop Benchmark): Do Agents Know When to "
         },
         {
-          "start": "16:43",
+          "cat": "coding",
           "end": "16:45",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "16:43",
+          "title": "VSCode"
         },
         {
-          "start": "16:45",
-          "end": "16:46",
           "cat": "writing",
+          "end": "16:46",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "16:45",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "16:47",
+          "cat": "coding",
           "end": "16:58",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "16:47",
+          "title": "VSCode"
         },
         {
-          "start": "17:03",
+          "cat": "coding",
           "end": "17:21",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "17:03",
+          "title": "VSCode"
         },
         {
-          "start": "17:24",
+          "cat": "coding",
           "end": "17:27",
-          "cat": "coding",
+          "note": "31 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "31 hits"
+          "start": "17:24",
+          "title": "Claude session · report"
         },
         {
-          "start": "17:33",
+          "cat": "coding",
           "end": "17:47",
-          "cat": "coding",
+          "note": "237 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "237 hits"
+          "start": "17:33",
+          "title": "Claude session · report"
         },
         {
-          "start": "17:57",
+          "cat": "coding",
           "end": "18:03",
-          "cat": "coding",
+          "note": "25 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "25 hits"
+          "start": "17:57",
+          "title": "Claude session · report"
         },
         {
-          "start": "18:13",
+          "cat": "coding",
           "end": "18:17",
-          "cat": "coding",
+          "note": "24 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "24 hits"
+          "start": "18:13",
+          "title": "Claude session · report"
         },
         {
-          "start": "19:44",
+          "cat": "coding",
           "end": "19:49",
-          "cat": "coding",
+          "note": "44 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "44 hits"
+          "start": "19:44",
+          "title": "Claude session · report"
         },
         {
-          "start": "19:51",
+          "cat": "coding",
           "end": "20:03",
-          "cat": "coding",
+          "note": "126 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "126 hits"
+          "start": "19:51",
+          "title": "Claude session · report"
         },
         {
-          "start": "20:33",
-          "end": "20:36",
           "cat": "coding",
+          "end": "20:36",
+          "note": "11 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "11 hits"
+          "start": "20:33",
+          "title": "Claude session · report"
         }
       ],
+      "key": "2026-12-8",
       "logged": 368,
-      "real": 271,
-      "deep": 271,
       "ratio": 0.7358997875272056,
+      "real": 271,
       "stats": {
         "contextSwitches": 30,
-        "tabsOpened": 0,
+        "justOneMoreThing": 8,
         "longestFocus": "1h 22m",
-        "justOneMoreThing": 8
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
       "key": "2026-12-9",
@@ -115586,34 +115979,410 @@
       "dateShort": "Wed, Dec 9",
       "dateLong": "Wednesday, December 9",
       "dayStart": "10:08",
-      "dayEnd": "10:30",
+      "dayEnd": "18:43",
       "events": [
         {
           "start": "10:08",
-          "end": "10:10",
+          "end": "10:16",
           "cat": "coding",
           "src": "claude",
           "title": "Claude session · report",
           "note": "93 hits"
         },
         {
-          "start": "10:11",
-          "end": "10:30",
+          "start": "10:17",
+          "end": "10:20",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Gemini CLI is moving to Antigravity | Gemini CLI",
+          "note": "geminicli.com"
+        },
+        {
+          "start": "10:21",
+          "end": "10:22",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,592) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "10:23",
+          "end": "10:25",
+          "cat": "research",
+          "src": "macos",
+          "title": "NeurIPS 2026 Getting Started",
+          "note": "neurips.cc"
+        },
+        {
+          "start": "10:25",
+          "end": "10:28",
+          "cat": "research",
+          "src": "macos",
+          "title": "NeurIPS 2026 Schedule",
+          "note": "neurips.cc"
+        },
+        {
+          "start": "10:30",
+          "end": "10:35",
+          "cat": "research",
+          "src": "macos",
+          "title": "NeurIPS 2026 Schedule",
+          "note": "neurips.cc"
+        },
+        {
+          "start": "10:45",
+          "end": "10:46",
+          "cat": "writing",
+          "src": "macos",
+          "title": "obsidian",
+          "note": "md.obsidian"
+        },
+        {
+          "start": "10:50",
+          "end": "10:55",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "10:58",
+          "end": "11:02",
+          "cat": "writing",
+          "src": "macos",
+          "title": "obsidian",
+          "note": "md.obsidian"
+        },
+        {
+          "start": "11:05",
+          "end": "11:17",
+          "cat": "writing",
+          "src": "macos",
+          "title": "obsidian",
+          "note": "md.obsidian"
+        },
+        {
+          "start": "11:28",
+          "end": "11:32",
+          "cat": "writing",
+          "src": "macos",
+          "title": "obsidian",
+          "note": "md.obsidian"
+        },
+        {
+          "start": "11:33",
+          "end": "11:36",
+          "cat": "research",
+          "src": "macos",
+          "title": "Abaka AI - AI Data Annotation & Solution - Your Data Partner",
+          "note": "abaka.ai"
+        },
+        {
+          "start": "11:36",
+          "end": "11:39",
+          "cat": "research",
+          "src": "macos",
+          "title": "Harbor Adapters and Harbor-Index: Infrastructure and a Curat",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "11:41",
+          "end": "11:46",
+          "cat": "research",
+          "src": "macos",
+          "title": "Harbor Adapters and Harbor-Index: Infrastructure and a Curat",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "11:46",
+          "end": "11:58",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "11:59",
+          "end": "12:10",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "13:09",
+          "end": "13:11",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "13:11",
+          "end": "13:15",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "13:15",
+          "end": "13:23",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "13:23",
+          "end": "13:25",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Google Translate",
+          "note": "translate.google.com"
+        },
+        {
+          "start": "13:26",
+          "end": "13:36",
           "cat": "coding",
           "src": "claude",
           "title": "Claude session · report",
-          "note": "93 hits"
+          "note": "48 hits"
+        },
+        {
+          "start": "13:39",
+          "end": "13:44",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "13:48",
+          "end": "14:08",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "14:09",
+          "end": "14:17",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "14:18",
+          "end": "14:21",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "14:21",
+          "end": "14:22",
+          "cat": "writing",
+          "src": "macos",
+          "title": "obsidian",
+          "note": "md.obsidian"
+        },
+        {
+          "start": "14:22",
+          "end": "14:24",
+          "cat": "writing",
+          "src": "macos",
+          "title": "obsidian",
+          "note": "md.obsidian"
+        },
+        {
+          "start": "14:25",
+          "end": "14:31",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "26 hits"
+        },
+        {
+          "start": "14:31",
+          "end": "14:38",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "76 hits"
+        },
+        {
+          "start": "14:38",
+          "end": "14:40",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "76 hits"
+        },
+        {
+          "start": "14:40",
+          "end": "14:50",
+          "cat": "personal",
+          "src": "macos",
+          "title": "X 上的 DAN KOE：“How to fix your entire life in 1 day” / X",
+          "note": "x.com"
+        },
+        {
+          "start": "14:50",
+          "end": "14:52",
+          "cat": "research",
+          "src": "macos",
+          "title": "Ask for Research Field - Grok",
+          "note": "grok.com"
+        },
+        {
+          "start": "14:53",
+          "end": "15:00",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "53 hits"
+        },
+        {
+          "start": "15:06",
+          "end": "15:09",
+          "cat": "coding",
+          "src": "macos",
+          "title": "hooks.stripe.com",
+          "note": "hooks.stripe.com"
+        },
+        {
+          "start": "15:09",
+          "end": "15:12",
+          "cat": "coding",
+          "src": "macos",
+          "title": "hooks.stripe.com",
+          "note": "hooks.stripe.com"
+        },
+        {
+          "start": "15:12",
+          "end": "15:14",
+          "cat": "research",
+          "src": "macos",
+          "title": "Monitoring Monitorability",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "15:14",
+          "end": "15:15",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Outlook",
+          "note": "com.microsoft.Outlook"
+        },
+        {
+          "start": "15:15",
+          "end": "15:23",
+          "cat": "research",
+          "src": "macos",
+          "title": "Monitoring Monitorability",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "15:24",
+          "end": "15:26",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Credits | OpenRouter",
+          "note": "openrouter.ai"
+        },
+        {
+          "start": "15:27",
+          "end": "15:46",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Home",
+          "note": "wallet.google.com"
+        },
+        {
+          "start": "15:46",
+          "end": "15:49",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "15 hits"
+        },
+        {
+          "start": "15:50",
+          "end": "15:56",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Home",
+          "note": "wallet.google.com"
+        },
+        {
+          "start": "15:56",
+          "end": "16:39",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "16:40",
+          "end": "16:59",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "17:12",
+          "end": "17:15",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "9 hits"
+        },
+        {
+          "start": "17:26",
+          "end": "17:33",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "33 hits"
+        },
+        {
+          "start": "17:40",
+          "end": "17:43",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "5 hits"
+        },
+        {
+          "start": "18:00",
+          "end": "18:03",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "10 hits"
+        },
+        {
+          "start": "18:38",
+          "end": "18:43",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "29 hits"
         }
       ],
-      "logged": 22,
-      "real": 22,
-      "deep": 22,
-      "ratio": 1.0,
+      "logged": 315,
+      "real": 275,
+      "deep": 275,
+      "ratio": 0.8742339095774971,
       "stats": {
-        "contextSwitches": 0,
+        "contextSwitches": 23,
         "tabsOpened": 0,
-        "longestFocus": "22m",
-        "justOneMoreThing": 0
+        "longestFocus": "1h 25m",
+        "justOneMoreThing": 4
       }
     },
     {
@@ -115623,17 +116392,34 @@
       "weekend": false,
       "dateShort": "Thu, Dec 10",
       "dateLong": "Thursday, December 10",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "10:16",
+      "dayEnd": "10:23",
+      "events": [
+        {
+          "start": "10:16",
+          "end": "10:18",
+          "cat": "admin",
+          "src": "chrome",
+          "title": "Inbox (3,592) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "10:18",
+          "end": "10:23",
+          "cat": "writing",
+          "src": "local",
+          "title": "2026-12-10-violence-interventions-in-chatgpt.md",
+          "note": "7 hits"
+        }
+      ],
+      "logged": 7,
+      "real": 5,
+      "deep": 5,
+      "ratio": 0.6340390984024155,
       "stats": {
-        "contextSwitches": 0,
-        "tabsOpened": 0,
-        "longestFocus": "0m",
+        "contextSwitches": 1,
+        "tabsOpened": 3,
+        "longestFocus": "5m",
         "justOneMoreThing": 0
       }
     },
