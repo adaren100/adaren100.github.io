@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-11T10:20:21+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-12T10:20:18+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -112699,178 +112699,178 @@
         "weekend": false
       },
       {
-        "key": "2026-12-10",
-        "dayNum": 10,
-        "dow": 4,
-        "weekend": false,
-        "dateShort": "Thu, Dec 10",
         "dateLong": "Thursday, December 10",
-        "dayStart": "10:28",
+        "dateShort": "Thu, Dec 10",
         "dayEnd": "15:39",
+        "dayNum": 10,
+        "dayStart": "10:28",
+        "deep": 133,
+        "dow": 4,
         "events": [
           {
-            "start": "10:28",
+            "cat": "research",
             "end": "10:34",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Alignment Investigation of Mythos 5's behaviour in UK AISI's",
-            "note": "arxiv.org"
+            "start": "10:28",
+            "title": "Alignment Investigation of Mythos 5's behaviour in UK AISI's"
           },
           {
-            "start": "10:35",
+            "cat": "writing",
             "end": "10:41",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "10:35",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "10:45",
+            "cat": "writing",
             "end": "10:51",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "10:45",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "10:53",
+            "cat": "research",
             "end": "10:55",
-            "cat": "research",
+            "note": "redwoodresearch.org",
             "src": "macos",
-            "title": "Latent reasoning architectures would likely undermine CoT, o",
-            "note": "redwoodresearch.org"
+            "start": "10:53",
+            "title": "Latent reasoning architectures would likely undermine CoT, o"
           },
           {
-            "start": "10:55",
+            "cat": "research",
             "end": "11:02",
-            "cat": "research",
+            "note": "redwoodresearch.org",
             "src": "macos",
-            "title": "Latent reasoning architectures would likely undermine CoT, o",
-            "note": "redwoodresearch.org"
+            "start": "10:55",
+            "title": "Latent reasoning architectures would likely undermine CoT, o"
           },
           {
-            "start": "11:02",
+            "cat": "research",
             "end": "11:04",
-            "cat": "research",
+            "note": "redwoodresearch.org",
             "src": "macos",
-            "title": "Latent reasoning architectures would likely undermine CoT, o",
-            "note": "redwoodresearch.org"
+            "start": "11:02",
+            "title": "Latent reasoning architectures would likely undermine CoT, o"
           },
           {
-            "start": "11:04",
+            "cat": "coding",
             "end": "11:14",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "11:04",
+            "title": "codex"
           },
           {
-            "start": "11:14",
+            "cat": "research",
             "end": "11:38",
-            "cat": "research",
+            "note": "proceedings.iclr.cc",
             "src": "macos",
-            "title": "ICLR-2026-bird-interact-re-imagining-text-to-sql-evaluation-",
-            "note": "proceedings.iclr.cc"
+            "start": "11:14",
+            "title": "ICLR-2026-bird-interact-re-imagining-text-to-sql-evaluation-"
           },
           {
-            "start": "11:49",
+            "cat": "research",
             "end": "12:23",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Locating Hidden Failures Makes Long-Horizon Agents More Reli",
-            "note": "arxiv.org"
+            "start": "11:49",
+            "title": "Locating Hidden Failures Makes Long-Horizon Agents More Reli"
           },
           {
-            "start": "12:23",
+            "cat": "research",
             "end": "12:24",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Locating Hidden Failures Makes Long-Horizon Agents More Reli",
-            "note": "arxiv.org"
+            "start": "12:23",
+            "title": "Locating Hidden Failures Makes Long-Horizon Agents More Reli"
           },
           {
-            "start": "13:17",
+            "cat": "research",
             "end": "13:20",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Locating Hidden Failures Makes Long-Horizon Agents More Reli",
-            "note": "arxiv.org"
+            "start": "13:17",
+            "title": "Locating Hidden Failures Makes Long-Horizon Agents More Reli"
           },
           {
-            "start": "13:30",
+            "cat": "writing",
             "end": "13:35",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "13:30",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "13:35",
+            "cat": "writing",
             "end": "13:42",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "13:35",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "13:43",
+            "cat": "research",
             "end": "13:45",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Bird-Interact: Re-imagining Text-to-SQL Evaluation for Large",
-            "note": "arxiv.org"
+            "start": "13:43",
+            "title": "Bird-Interact: Re-imagining Text-to-SQL Evaluation for Large"
           },
           {
-            "start": "15:17",
+            "cat": "research",
             "end": "15:25",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Bird-Interact: Re-imagining Text-to-SQL Evaluation for Large",
-            "note": "arxiv.org"
+            "start": "15:17",
+            "title": "Bird-Interact: Re-imagining Text-to-SQL Evaluation for Large"
           },
           {
-            "start": "15:28",
+            "cat": "coding",
             "end": "15:29",
-            "cat": "coding",
+            "note": "com.google.antigravity",
             "src": "macos",
-            "title": "antigravity",
-            "note": "com.google.antigravity"
+            "start": "15:28",
+            "title": "antigravity"
           },
           {
-            "start": "15:29",
-            "end": "15:30",
             "cat": "admin",
+            "end": "15:30",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,605) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "15:29",
+            "title": "Inbox (3,605) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "15:30",
+            "cat": "coding",
             "end": "15:34",
-            "cat": "coding",
+            "note": "com.google.antigravity",
             "src": "macos",
-            "title": "antigravity",
-            "note": "com.google.antigravity"
+            "start": "15:30",
+            "title": "antigravity"
           },
           {
-            "start": "15:35",
-            "end": "15:39",
             "cat": "coding",
+            "end": "15:39",
+            "note": "30 hits",
             "src": "claude",
-            "title": "Claude session · bench",
-            "note": "30 hits"
+            "start": "15:35",
+            "title": "Claude session · bench"
           }
         ],
+        "key": "2026-12-10",
         "logged": 134,
-        "real": 133,
-        "deep": 133,
         "ratio": 0.9917538220104155,
+        "real": 133,
         "stats": {
           "contextSwitches": 9,
-          "tabsOpened": 0,
+          "justOneMoreThing": 1,
           "longestFocus": "2h 5m",
-          "justOneMoreThing": 1
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
         "key": "2026-12-11",
@@ -112879,163 +112879,267 @@
         "weekend": false,
         "dateShort": "Fri, Dec 11",
         "dateLong": "Friday, December 11",
-        "dayStart": "09:54",
-        "dayEnd": "10:29",
+        "dayStart": "09:56",
+        "dayEnd": "16:46",
         "events": [
           {
-            "start": "09:54",
-            "end": "09:55",
-            "cat": "personal",
-            "src": "chrome",
-            "title": "X 上的 Addy Osmani：“Good writing, with or without an agent” / ",
-            "note": "x.com"
-          },
-          {
             "start": "09:56",
-            "end": "09:57",
-            "cat": "personal",
-            "src": "chrome",
-            "title": "X 上的 Addy Osmani：“Good writing, with or without an agent” / ",
-            "note": "x.com"
-          },
-          {
-            "start": "09:57",
-            "end": "09:58",
-            "cat": "personal",
-            "src": "chrome",
-            "title": "X 上的 Addy Osmani：“Good writing, with or without an agent” / ",
-            "note": "x.com"
-          },
-          {
-            "start": "09:58",
             "end": "09:59",
-            "cat": "personal",
-            "src": "chrome",
-            "title": "X 上的 Addy Osmani：“Good writing, with or without an agent” / ",
-            "note": "x.com"
-          },
-          {
-            "start": "09:59",
-            "end": "09:59",
-            "cat": "personal",
-            "src": "chrome",
-            "title": "X 上的 Addy Osmani：“Good writing, with or without an agent” / ",
-            "note": "x.com"
-          },
-          {
-            "start": "09:59",
-            "end": "10:00",
-            "cat": "personal",
-            "src": "chrome",
-            "title": "X 上的 Addy Osmani：“Good writing, with or without an agent” / ",
-            "note": "x.com"
-          },
-          {
-            "start": "10:01",
-            "end": "10:01",
-            "cat": "writing",
-            "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "cat": "admin",
+            "src": "macos",
+            "title": "Outlook",
+            "note": "com.microsoft.Outlook"
           },
           {
             "start": "10:02",
-            "end": "10:03",
+            "end": "10:07",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+            "note": "sport.mq.edu.au"
+          },
+          {
+            "start": "10:09",
+            "end": "10:46",
+            "cat": "research",
+            "src": "macos",
+            "title": "Language Model Harnesses can be Compositional Generalizers |",
+            "note": "alphaxiv.org"
+          },
+          {
+            "start": "10:55",
+            "end": "10:58",
+            "cat": "personal",
+            "src": "macos",
+            "title": "主页 / X",
+            "note": "x.com"
+          },
+          {
+            "start": "10:58",
+            "end": "12:01",
+            "cat": "meeting",
+            "src": "macos",
+            "title": "xos",
+            "note": "us.zoom.xos"
+          },
+          {
+            "start": "12:05",
+            "end": "12:06",
+            "cat": "personal",
+            "src": "macos",
+            "title": "主页 / X",
+            "note": "x.com"
+          },
+          {
+            "start": "13:33",
+            "end": "13:34",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Outlook",
+            "note": "com.microsoft.Outlook"
+          },
+          {
+            "start": "13:34",
+            "end": "13:35",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Outlook",
+            "note": "com.microsoft.Outlook"
+          },
+          {
+            "start": "13:35",
+            "end": "13:47",
+            "cat": "personal",
+            "src": "macos",
+            "title": "Taronga Zoo | Checkout",
+            "note": "ticketsales.taronga.org.au"
+          },
+          {
+            "start": "13:47",
+            "end": "13:49",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "13:49",
+            "end": "13:50",
+            "cat": "personal",
+            "src": "macos",
+            "title": "Taronga Zoo | Checkout",
+            "note": "ticketsales.taronga.org.au"
+          },
+          {
+            "start": "13:50",
+            "end": "13:52",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Outlook",
+            "note": "com.microsoft.Outlook"
+          },
+          {
+            "start": "13:52",
+            "end": "13:53",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Outlook",
+            "note": "com.microsoft.Outlook"
+          },
+          {
+            "start": "13:53",
+            "end": "13:54",
             "cat": "writing",
-            "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "src": "macos",
+            "title": "DIVE Member Registration S2 2026",
+            "note": "docs.google.com"
           },
           {
-            "start": "10:04",
-            "end": "10:05",
-            "cat": "writing",
-            "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "13:55",
+            "end": "14:06",
+            "cat": "research",
+            "src": "macos",
+            "title": "‪Wenrui Yu‬ - ‪Google Scholar‬",
+            "note": "scholar.google.com"
           },
           {
-            "start": "10:06",
-            "end": "10:06",
-            "cat": "writing",
-            "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "14:06",
+            "end": "14:11",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Activity | OpenRouter",
+            "note": "openrouter.ai"
           },
           {
-            "start": "10:13",
-            "end": "10:13",
+            "start": "14:11",
+            "end": "14:23",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "14:32",
+            "end": "14:36",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Claude",
+            "note": "claude.ai"
+          },
+          {
+            "start": "14:36",
+            "end": "14:38",
             "cat": "admin",
-            "src": "chrome",
-            "title": "Language Model Harnesses can be Compositional Generalizers |",
-            "note": "google.com"
+            "src": "macos",
+            "title": "slackmacgap",
+            "note": "com.tinyspeck.slackmacgap"
           },
           {
-            "start": "10:15",
-            "end": "10:16",
-            "cat": "admin",
-            "src": "chrome",
-            "title": "Language Model Harnesses can be Compositional Generalizers |",
-            "note": "google.com"
+            "start": "14:38",
+            "end": "14:39",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Claude",
+            "note": "claude.ai"
           },
           {
-            "start": "10:17",
-            "end": "10:18",
-            "cat": "admin",
-            "src": "chrome",
-            "title": "Language Model Harnesses can be Compositional Generalizers |",
-            "note": "google.com"
+            "start": "14:55",
+            "end": "14:57",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
           },
           {
-            "start": "10:20",
-            "end": "10:21",
-            "cat": "admin",
-            "src": "chrome",
-            "title": "Language Model Harnesses can be Compositional Generalizers |",
-            "note": "google.com"
+            "start": "14:57",
+            "end": "14:59",
+            "cat": "research",
+            "src": "macos",
+            "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+            "note": "arxiv.org"
           },
           {
-            "start": "10:21",
-            "end": "10:22",
-            "cat": "admin",
-            "src": "chrome",
-            "title": "Language Model Harnesses can be Compositional Generalizers |",
-            "note": "google.com"
+            "start": "15:01",
+            "end": "15:09",
+            "cat": "coding",
+            "src": "macos",
+            "title": "FreeHand/README.zh-CN.md at main · microsoft/FreeHand",
+            "note": "github.com"
           },
           {
-            "start": "10:22",
-            "end": "10:23",
-            "cat": "admin",
-            "src": "chrome",
-            "title": "Language Model Harnesses can be Compositional Generalizers |",
-            "note": "google.com"
+            "start": "15:09",
+            "end": "15:12",
+            "cat": "coding",
+            "src": "macos",
+            "title": "earendil-works/pi: AI agent toolkit: unified LLM API, agent ",
+            "note": "github.com"
           },
           {
-            "start": "10:23",
-            "end": "10:24",
+            "start": "15:12",
+            "end": "15:13",
             "cat": "admin",
-            "src": "chrome",
-            "title": "Language Model Harnesses can be Compositional Generalizers |",
-            "note": "google.com"
+            "src": "macos",
+            "title": "Outlook",
+            "note": "com.microsoft.Outlook"
           },
           {
-            "start": "10:25",
-            "end": "10:29",
+            "start": "15:14",
+            "end": "15:23",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "15:23",
+            "end": "16:14",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "16:15",
+            "end": "16:17",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "16:17",
+            "end": "16:18",
             "cat": "admin",
-            "src": "chrome",
-            "title": "Language Model Harnesses can be Compositional Generalizers |",
+            "src": "macos",
+            "title": "slackmacgap",
+            "note": "com.tinyspeck.slackmacgap"
+          },
+          {
+            "start": "16:18",
+            "end": "16:34",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "16:38",
+            "end": "16:46",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Arts Precinct B - Faculty of Arts, Macquarie University - Go",
             "note": "google.com"
           }
         ],
-        "logged": 17,
-        "real": 3,
-        "deep": 3,
-        "ratio": 0.15789119816625397,
+        "logged": 270,
+        "real": 228,
+        "deep": 228,
+        "ratio": 0.8438253110515812,
         "stats": {
-          "contextSwitches": 2,
-          "tabsOpened": 42,
-          "longestFocus": "3m",
-          "justOneMoreThing": 0
+          "contextSwitches": 24,
+          "tabsOpened": 0,
+          "longestFocus": "1h 3m",
+          "justOneMoreThing": 4
         }
       },
       {
@@ -113045,16 +113149,33 @@
         "weekend": true,
         "dateShort": "Sat, Dec 12",
         "dateLong": "Saturday, December 12",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
+        "dayStart": "09:33",
+        "dayEnd": "10:21",
+        "events": [
+          {
+            "start": "09:33",
+            "end": "09:53",
+            "cat": "admin",
+            "src": "chrome",
+            "title": "My Drive - Google Drive",
+            "note": "accounts.google.com"
+          },
+          {
+            "start": "10:01",
+            "end": "10:21",
+            "cat": "personal",
+            "src": "chrome",
+            "title": "mlx-serve — Run any LLM on your Mac · MLX + GGUF · faster th",
+            "note": "mlxserve.com"
+          }
+        ],
+        "logged": 40,
         "real": 0,
         "deep": 0,
-        "ratio": 0,
+        "ratio": 0.0,
         "stats": {
-          "contextSwitches": 0,
-          "tabsOpened": 0,
+          "contextSwitches": 1,
+          "tabsOpened": 6,
           "longestFocus": "0m",
           "justOneMoreThing": 0
         }
@@ -116667,178 +116788,178 @@
       "weekend": false
     },
     {
-      "key": "2026-12-10",
-      "dayNum": 10,
-      "dow": 4,
-      "weekend": false,
-      "dateShort": "Thu, Dec 10",
       "dateLong": "Thursday, December 10",
-      "dayStart": "10:28",
+      "dateShort": "Thu, Dec 10",
       "dayEnd": "15:39",
+      "dayNum": 10,
+      "dayStart": "10:28",
+      "deep": 133,
+      "dow": 4,
       "events": [
         {
-          "start": "10:28",
+          "cat": "research",
           "end": "10:34",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Alignment Investigation of Mythos 5's behaviour in UK AISI's",
-          "note": "arxiv.org"
+          "start": "10:28",
+          "title": "Alignment Investigation of Mythos 5's behaviour in UK AISI's"
         },
         {
-          "start": "10:35",
+          "cat": "writing",
           "end": "10:41",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "10:35",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "10:45",
+          "cat": "writing",
           "end": "10:51",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "10:45",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "10:53",
+          "cat": "research",
           "end": "10:55",
-          "cat": "research",
+          "note": "redwoodresearch.org",
           "src": "macos",
-          "title": "Latent reasoning architectures would likely undermine CoT, o",
-          "note": "redwoodresearch.org"
+          "start": "10:53",
+          "title": "Latent reasoning architectures would likely undermine CoT, o"
         },
         {
-          "start": "10:55",
+          "cat": "research",
           "end": "11:02",
-          "cat": "research",
+          "note": "redwoodresearch.org",
           "src": "macos",
-          "title": "Latent reasoning architectures would likely undermine CoT, o",
-          "note": "redwoodresearch.org"
+          "start": "10:55",
+          "title": "Latent reasoning architectures would likely undermine CoT, o"
         },
         {
-          "start": "11:02",
+          "cat": "research",
           "end": "11:04",
-          "cat": "research",
+          "note": "redwoodresearch.org",
           "src": "macos",
-          "title": "Latent reasoning architectures would likely undermine CoT, o",
-          "note": "redwoodresearch.org"
+          "start": "11:02",
+          "title": "Latent reasoning architectures would likely undermine CoT, o"
         },
         {
-          "start": "11:04",
+          "cat": "coding",
           "end": "11:14",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "11:04",
+          "title": "codex"
         },
         {
-          "start": "11:14",
+          "cat": "research",
           "end": "11:38",
-          "cat": "research",
+          "note": "proceedings.iclr.cc",
           "src": "macos",
-          "title": "ICLR-2026-bird-interact-re-imagining-text-to-sql-evaluation-",
-          "note": "proceedings.iclr.cc"
+          "start": "11:14",
+          "title": "ICLR-2026-bird-interact-re-imagining-text-to-sql-evaluation-"
         },
         {
-          "start": "11:49",
+          "cat": "research",
           "end": "12:23",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Locating Hidden Failures Makes Long-Horizon Agents More Reli",
-          "note": "arxiv.org"
+          "start": "11:49",
+          "title": "Locating Hidden Failures Makes Long-Horizon Agents More Reli"
         },
         {
-          "start": "12:23",
+          "cat": "research",
           "end": "12:24",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Locating Hidden Failures Makes Long-Horizon Agents More Reli",
-          "note": "arxiv.org"
+          "start": "12:23",
+          "title": "Locating Hidden Failures Makes Long-Horizon Agents More Reli"
         },
         {
-          "start": "13:17",
+          "cat": "research",
           "end": "13:20",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Locating Hidden Failures Makes Long-Horizon Agents More Reli",
-          "note": "arxiv.org"
+          "start": "13:17",
+          "title": "Locating Hidden Failures Makes Long-Horizon Agents More Reli"
         },
         {
-          "start": "13:30",
+          "cat": "writing",
           "end": "13:35",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "13:30",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "13:35",
+          "cat": "writing",
           "end": "13:42",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "13:35",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "13:43",
+          "cat": "research",
           "end": "13:45",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Bird-Interact: Re-imagining Text-to-SQL Evaluation for Large",
-          "note": "arxiv.org"
+          "start": "13:43",
+          "title": "Bird-Interact: Re-imagining Text-to-SQL Evaluation for Large"
         },
         {
-          "start": "15:17",
+          "cat": "research",
           "end": "15:25",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Bird-Interact: Re-imagining Text-to-SQL Evaluation for Large",
-          "note": "arxiv.org"
+          "start": "15:17",
+          "title": "Bird-Interact: Re-imagining Text-to-SQL Evaluation for Large"
         },
         {
-          "start": "15:28",
+          "cat": "coding",
           "end": "15:29",
-          "cat": "coding",
+          "note": "com.google.antigravity",
           "src": "macos",
-          "title": "antigravity",
-          "note": "com.google.antigravity"
+          "start": "15:28",
+          "title": "antigravity"
         },
         {
-          "start": "15:29",
-          "end": "15:30",
           "cat": "admin",
+          "end": "15:30",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,605) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "15:29",
+          "title": "Inbox (3,605) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "15:30",
+          "cat": "coding",
           "end": "15:34",
-          "cat": "coding",
+          "note": "com.google.antigravity",
           "src": "macos",
-          "title": "antigravity",
-          "note": "com.google.antigravity"
+          "start": "15:30",
+          "title": "antigravity"
         },
         {
-          "start": "15:35",
-          "end": "15:39",
           "cat": "coding",
+          "end": "15:39",
+          "note": "30 hits",
           "src": "claude",
-          "title": "Claude session · bench",
-          "note": "30 hits"
+          "start": "15:35",
+          "title": "Claude session · bench"
         }
       ],
+      "key": "2026-12-10",
       "logged": 134,
-      "real": 133,
-      "deep": 133,
       "ratio": 0.9917538220104155,
+      "real": 133,
       "stats": {
         "contextSwitches": 9,
-        "tabsOpened": 0,
+        "justOneMoreThing": 1,
         "longestFocus": "2h 5m",
-        "justOneMoreThing": 1
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
       "key": "2026-12-11",
@@ -116847,163 +116968,267 @@
       "weekend": false,
       "dateShort": "Fri, Dec 11",
       "dateLong": "Friday, December 11",
-      "dayStart": "09:54",
-      "dayEnd": "10:29",
+      "dayStart": "09:56",
+      "dayEnd": "16:46",
       "events": [
         {
-          "start": "09:54",
-          "end": "09:55",
-          "cat": "personal",
-          "src": "chrome",
-          "title": "X 上的 Addy Osmani：“Good writing, with or without an agent” / ",
-          "note": "x.com"
-        },
-        {
           "start": "09:56",
-          "end": "09:57",
-          "cat": "personal",
-          "src": "chrome",
-          "title": "X 上的 Addy Osmani：“Good writing, with or without an agent” / ",
-          "note": "x.com"
-        },
-        {
-          "start": "09:57",
-          "end": "09:58",
-          "cat": "personal",
-          "src": "chrome",
-          "title": "X 上的 Addy Osmani：“Good writing, with or without an agent” / ",
-          "note": "x.com"
-        },
-        {
-          "start": "09:58",
           "end": "09:59",
-          "cat": "personal",
-          "src": "chrome",
-          "title": "X 上的 Addy Osmani：“Good writing, with or without an agent” / ",
-          "note": "x.com"
-        },
-        {
-          "start": "09:59",
-          "end": "09:59",
-          "cat": "personal",
-          "src": "chrome",
-          "title": "X 上的 Addy Osmani：“Good writing, with or without an agent” / ",
-          "note": "x.com"
-        },
-        {
-          "start": "09:59",
-          "end": "10:00",
-          "cat": "personal",
-          "src": "chrome",
-          "title": "X 上的 Addy Osmani：“Good writing, with or without an agent” / ",
-          "note": "x.com"
-        },
-        {
-          "start": "10:01",
-          "end": "10:01",
-          "cat": "writing",
-          "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "cat": "admin",
+          "src": "macos",
+          "title": "Outlook",
+          "note": "com.microsoft.Outlook"
         },
         {
           "start": "10:02",
-          "end": "10:03",
+          "end": "10:07",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+          "note": "sport.mq.edu.au"
+        },
+        {
+          "start": "10:09",
+          "end": "10:46",
+          "cat": "research",
+          "src": "macos",
+          "title": "Language Model Harnesses can be Compositional Generalizers |",
+          "note": "alphaxiv.org"
+        },
+        {
+          "start": "10:55",
+          "end": "10:58",
+          "cat": "personal",
+          "src": "macos",
+          "title": "主页 / X",
+          "note": "x.com"
+        },
+        {
+          "start": "10:58",
+          "end": "12:01",
+          "cat": "meeting",
+          "src": "macos",
+          "title": "xos",
+          "note": "us.zoom.xos"
+        },
+        {
+          "start": "12:05",
+          "end": "12:06",
+          "cat": "personal",
+          "src": "macos",
+          "title": "主页 / X",
+          "note": "x.com"
+        },
+        {
+          "start": "13:33",
+          "end": "13:34",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Outlook",
+          "note": "com.microsoft.Outlook"
+        },
+        {
+          "start": "13:34",
+          "end": "13:35",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Outlook",
+          "note": "com.microsoft.Outlook"
+        },
+        {
+          "start": "13:35",
+          "end": "13:47",
+          "cat": "personal",
+          "src": "macos",
+          "title": "Taronga Zoo | Checkout",
+          "note": "ticketsales.taronga.org.au"
+        },
+        {
+          "start": "13:47",
+          "end": "13:49",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "13:49",
+          "end": "13:50",
+          "cat": "personal",
+          "src": "macos",
+          "title": "Taronga Zoo | Checkout",
+          "note": "ticketsales.taronga.org.au"
+        },
+        {
+          "start": "13:50",
+          "end": "13:52",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Outlook",
+          "note": "com.microsoft.Outlook"
+        },
+        {
+          "start": "13:52",
+          "end": "13:53",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Outlook",
+          "note": "com.microsoft.Outlook"
+        },
+        {
+          "start": "13:53",
+          "end": "13:54",
           "cat": "writing",
-          "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "src": "macos",
+          "title": "DIVE Member Registration S2 2026",
+          "note": "docs.google.com"
         },
         {
-          "start": "10:04",
-          "end": "10:05",
-          "cat": "writing",
-          "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "13:55",
+          "end": "14:06",
+          "cat": "research",
+          "src": "macos",
+          "title": "‪Wenrui Yu‬ - ‪Google Scholar‬",
+          "note": "scholar.google.com"
         },
         {
-          "start": "10:06",
-          "end": "10:06",
-          "cat": "writing",
-          "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "14:06",
+          "end": "14:11",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Activity | OpenRouter",
+          "note": "openrouter.ai"
         },
         {
-          "start": "10:13",
-          "end": "10:13",
+          "start": "14:11",
+          "end": "14:23",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "14:32",
+          "end": "14:36",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Claude",
+          "note": "claude.ai"
+        },
+        {
+          "start": "14:36",
+          "end": "14:38",
           "cat": "admin",
-          "src": "chrome",
-          "title": "Language Model Harnesses can be Compositional Generalizers |",
-          "note": "google.com"
+          "src": "macos",
+          "title": "slackmacgap",
+          "note": "com.tinyspeck.slackmacgap"
         },
         {
-          "start": "10:15",
-          "end": "10:16",
-          "cat": "admin",
-          "src": "chrome",
-          "title": "Language Model Harnesses can be Compositional Generalizers |",
-          "note": "google.com"
+          "start": "14:38",
+          "end": "14:39",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Claude",
+          "note": "claude.ai"
         },
         {
-          "start": "10:17",
-          "end": "10:18",
-          "cat": "admin",
-          "src": "chrome",
-          "title": "Language Model Harnesses can be Compositional Generalizers |",
-          "note": "google.com"
+          "start": "14:55",
+          "end": "14:57",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
         },
         {
-          "start": "10:20",
-          "end": "10:21",
-          "cat": "admin",
-          "src": "chrome",
-          "title": "Language Model Harnesses can be Compositional Generalizers |",
-          "note": "google.com"
+          "start": "14:57",
+          "end": "14:59",
+          "cat": "research",
+          "src": "macos",
+          "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+          "note": "arxiv.org"
         },
         {
-          "start": "10:21",
-          "end": "10:22",
-          "cat": "admin",
-          "src": "chrome",
-          "title": "Language Model Harnesses can be Compositional Generalizers |",
-          "note": "google.com"
+          "start": "15:01",
+          "end": "15:09",
+          "cat": "coding",
+          "src": "macos",
+          "title": "FreeHand/README.zh-CN.md at main · microsoft/FreeHand",
+          "note": "github.com"
         },
         {
-          "start": "10:22",
-          "end": "10:23",
-          "cat": "admin",
-          "src": "chrome",
-          "title": "Language Model Harnesses can be Compositional Generalizers |",
-          "note": "google.com"
+          "start": "15:09",
+          "end": "15:12",
+          "cat": "coding",
+          "src": "macos",
+          "title": "earendil-works/pi: AI agent toolkit: unified LLM API, agent ",
+          "note": "github.com"
         },
         {
-          "start": "10:23",
-          "end": "10:24",
+          "start": "15:12",
+          "end": "15:13",
           "cat": "admin",
-          "src": "chrome",
-          "title": "Language Model Harnesses can be Compositional Generalizers |",
-          "note": "google.com"
+          "src": "macos",
+          "title": "Outlook",
+          "note": "com.microsoft.Outlook"
         },
         {
-          "start": "10:25",
-          "end": "10:29",
+          "start": "15:14",
+          "end": "15:23",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "15:23",
+          "end": "16:14",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "16:15",
+          "end": "16:17",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "16:17",
+          "end": "16:18",
           "cat": "admin",
-          "src": "chrome",
-          "title": "Language Model Harnesses can be Compositional Generalizers |",
+          "src": "macos",
+          "title": "slackmacgap",
+          "note": "com.tinyspeck.slackmacgap"
+        },
+        {
+          "start": "16:18",
+          "end": "16:34",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "16:38",
+          "end": "16:46",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Arts Precinct B - Faculty of Arts, Macquarie University - Go",
           "note": "google.com"
         }
       ],
-      "logged": 17,
-      "real": 3,
-      "deep": 3,
-      "ratio": 0.15789119816625397,
+      "logged": 270,
+      "real": 228,
+      "deep": 228,
+      "ratio": 0.8438253110515812,
       "stats": {
-        "contextSwitches": 2,
-        "tabsOpened": 42,
-        "longestFocus": "3m",
-        "justOneMoreThing": 0
+        "contextSwitches": 24,
+        "tabsOpened": 0,
+        "longestFocus": "1h 3m",
+        "justOneMoreThing": 4
       }
     },
     {
@@ -117013,16 +117238,33 @@
       "weekend": true,
       "dateShort": "Sat, Dec 12",
       "dateLong": "Saturday, December 12",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
+      "dayStart": "09:33",
+      "dayEnd": "10:21",
+      "events": [
+        {
+          "start": "09:33",
+          "end": "09:53",
+          "cat": "admin",
+          "src": "chrome",
+          "title": "My Drive - Google Drive",
+          "note": "accounts.google.com"
+        },
+        {
+          "start": "10:01",
+          "end": "10:21",
+          "cat": "personal",
+          "src": "chrome",
+          "title": "mlx-serve — Run any LLM on your Mac · MLX + GGUF · faster th",
+          "note": "mlxserve.com"
+        }
+      ],
+      "logged": 40,
       "real": 0,
       "deep": 0,
-      "ratio": 0,
+      "ratio": 0.0,
       "stats": {
-        "contextSwitches": 0,
-        "tabsOpened": 0,
+        "contextSwitches": 1,
+        "tabsOpened": 6,
         "longestFocus": "0m",
         "justOneMoreThing": 0
       }
