@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-12T10:20:18+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-13T10:23:07+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -113149,34 +113149,26 @@
         "weekend": true,
         "dateShort": "Sat, Dec 12",
         "dateLong": "Saturday, December 12",
-        "dayStart": "09:33",
-        "dayEnd": "10:21",
+        "dayStart": "09:36",
+        "dayEnd": "10:01",
         "events": [
           {
-            "start": "09:33",
-            "end": "09:53",
-            "cat": "admin",
-            "src": "chrome",
+            "start": "09:36",
+            "end": "10:01",
+            "cat": "writing",
+            "src": "macos",
             "title": "My Drive - Google Drive",
-            "note": "accounts.google.com"
-          },
-          {
-            "start": "10:01",
-            "end": "10:21",
-            "cat": "personal",
-            "src": "chrome",
-            "title": "mlx-serve — Run any LLM on your Mac · MLX + GGUF · faster th",
-            "note": "mlxserve.com"
+            "note": "drive.google.com"
           }
         ],
-        "logged": 40,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0.0,
+        "logged": 25,
+        "real": 25,
+        "deep": 25,
+        "ratio": 1.0,
         "stats": {
-          "contextSwitches": 1,
-          "tabsOpened": 6,
-          "longestFocus": "0m",
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "25m",
           "justOneMoreThing": 0
         }
       },
@@ -113187,17 +113179,26 @@
         "weekend": true,
         "dateShort": "Sun, Dec 13",
         "dateLong": "Sunday, December 13",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "08:46",
+        "dayEnd": "08:52",
+        "events": [
+          {
+            "start": "08:46",
+            "end": "08:52",
+            "cat": "coding",
+            "src": "macos",
+            "title": "mlx-serve — Run any LLM on your Mac · MLX + GGUF · faster th",
+            "note": "mlxserve.com"
+          }
+        ],
+        "logged": 5,
+        "real": 5,
+        "deep": 5,
+        "ratio": 1.0,
         "stats": {
           "contextSwitches": 0,
           "tabsOpened": 0,
-          "longestFocus": "0m",
+          "longestFocus": "5m",
           "justOneMoreThing": 0
         }
       },
@@ -117238,34 +117239,26 @@
       "weekend": true,
       "dateShort": "Sat, Dec 12",
       "dateLong": "Saturday, December 12",
-      "dayStart": "09:33",
-      "dayEnd": "10:21",
+      "dayStart": "09:36",
+      "dayEnd": "10:01",
       "events": [
         {
-          "start": "09:33",
-          "end": "09:53",
-          "cat": "admin",
-          "src": "chrome",
+          "start": "09:36",
+          "end": "10:01",
+          "cat": "writing",
+          "src": "macos",
           "title": "My Drive - Google Drive",
-          "note": "accounts.google.com"
-        },
-        {
-          "start": "10:01",
-          "end": "10:21",
-          "cat": "personal",
-          "src": "chrome",
-          "title": "mlx-serve — Run any LLM on your Mac · MLX + GGUF · faster th",
-          "note": "mlxserve.com"
+          "note": "drive.google.com"
         }
       ],
-      "logged": 40,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0.0,
+      "logged": 25,
+      "real": 25,
+      "deep": 25,
+      "ratio": 1.0,
       "stats": {
-        "contextSwitches": 1,
-        "tabsOpened": 6,
-        "longestFocus": "0m",
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "25m",
         "justOneMoreThing": 0
       }
     },
@@ -117276,17 +117269,26 @@
       "weekend": true,
       "dateShort": "Sun, Dec 13",
       "dateLong": "Sunday, December 13",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "08:46",
+      "dayEnd": "08:52",
+      "events": [
+        {
+          "start": "08:46",
+          "end": "08:52",
+          "cat": "coding",
+          "src": "macos",
+          "title": "mlx-serve — Run any LLM on your Mac · MLX + GGUF · faster th",
+          "note": "mlxserve.com"
+        }
+      ],
+      "logged": 5,
+      "real": 5,
+      "deep": 5,
+      "ratio": 1.0,
       "stats": {
         "contextSwitches": 0,
         "tabsOpened": 0,
-        "longestFocus": "0m",
+        "longestFocus": "5m",
         "justOneMoreThing": 0
       }
     },
