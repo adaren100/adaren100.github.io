@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-13T10:23:07+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-14T10:20:17+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -112873,304 +112873,304 @@
         "weekend": false
       },
       {
-        "key": "2026-12-11",
-        "dayNum": 11,
-        "dow": 5,
-        "weekend": false,
-        "dateShort": "Fri, Dec 11",
         "dateLong": "Friday, December 11",
-        "dayStart": "09:56",
+        "dateShort": "Fri, Dec 11",
         "dayEnd": "16:46",
+        "dayNum": 11,
+        "dayStart": "09:56",
+        "deep": 228,
+        "dow": 5,
         "events": [
           {
-            "start": "09:56",
+            "cat": "admin",
             "end": "09:59",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "09:56",
+            "title": "Outlook"
           },
           {
-            "start": "10:02",
+            "cat": "admin",
             "end": "10:07",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-            "note": "sport.mq.edu.au"
+            "start": "10:02",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
           },
           {
-            "start": "10:09",
+            "cat": "research",
             "end": "10:46",
-            "cat": "research",
+            "note": "alphaxiv.org",
             "src": "macos",
-            "title": "Language Model Harnesses can be Compositional Generalizers |",
-            "note": "alphaxiv.org"
+            "start": "10:09",
+            "title": "Language Model Harnesses can be Compositional Generalizers |"
           },
           {
-            "start": "10:55",
+            "cat": "personal",
             "end": "10:58",
-            "cat": "personal",
+            "note": "x.com",
             "src": "macos",
-            "title": "主页 / X",
-            "note": "x.com"
+            "start": "10:55",
+            "title": "主页 / X"
           },
           {
-            "start": "10:58",
-            "end": "12:01",
             "cat": "meeting",
+            "end": "12:01",
+            "note": "us.zoom.xos",
             "src": "macos",
-            "title": "xos",
-            "note": "us.zoom.xos"
+            "start": "10:58",
+            "title": "xos"
           },
           {
-            "start": "12:05",
+            "cat": "personal",
             "end": "12:06",
-            "cat": "personal",
+            "note": "x.com",
             "src": "macos",
-            "title": "主页 / X",
-            "note": "x.com"
+            "start": "12:05",
+            "title": "主页 / X"
           },
           {
-            "start": "13:33",
+            "cat": "admin",
             "end": "13:34",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "13:33",
+            "title": "Outlook"
           },
           {
-            "start": "13:34",
+            "cat": "admin",
             "end": "13:35",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "13:34",
+            "title": "Outlook"
           },
           {
-            "start": "13:35",
+            "cat": "personal",
             "end": "13:47",
-            "cat": "personal",
+            "note": "ticketsales.taronga.org.au",
             "src": "macos",
-            "title": "Taronga Zoo | Checkout",
-            "note": "ticketsales.taronga.org.au"
+            "start": "13:35",
+            "title": "Taronga Zoo | Checkout"
           },
           {
-            "start": "13:47",
+            "cat": "research",
             "end": "13:49",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "13:47",
+            "title": "zotero"
           },
           {
-            "start": "13:49",
-            "end": "13:50",
             "cat": "personal",
+            "end": "13:50",
+            "note": "ticketsales.taronga.org.au",
             "src": "macos",
-            "title": "Taronga Zoo | Checkout",
-            "note": "ticketsales.taronga.org.au"
+            "start": "13:49",
+            "title": "Taronga Zoo | Checkout"
           },
           {
-            "start": "13:50",
+            "cat": "admin",
             "end": "13:52",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "13:50",
+            "title": "Outlook"
           },
           {
-            "start": "13:52",
+            "cat": "admin",
             "end": "13:53",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "13:52",
+            "title": "Outlook"
           },
           {
-            "start": "13:53",
-            "end": "13:54",
             "cat": "writing",
+            "end": "13:54",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "DIVE Member Registration S2 2026",
-            "note": "docs.google.com"
+            "start": "13:53",
+            "title": "DIVE Member Registration S2 2026"
           },
           {
-            "start": "13:55",
+            "cat": "research",
             "end": "14:06",
-            "cat": "research",
+            "note": "scholar.google.com",
             "src": "macos",
-            "title": "‪Wenrui Yu‬ - ‪Google Scholar‬",
-            "note": "scholar.google.com"
+            "start": "13:55",
+            "title": "‪Wenrui Yu‬ - ‪Google Scholar‬"
           },
           {
-            "start": "14:06",
+            "cat": "coding",
             "end": "14:11",
-            "cat": "coding",
+            "note": "openrouter.ai",
             "src": "macos",
-            "title": "Activity | OpenRouter",
-            "note": "openrouter.ai"
+            "start": "14:06",
+            "title": "Activity | OpenRouter"
           },
           {
-            "start": "14:11",
+            "cat": "research",
             "end": "14:23",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "14:11",
+            "title": "zotero"
           },
           {
-            "start": "14:32",
+            "cat": "coding",
             "end": "14:36",
-            "cat": "coding",
+            "note": "claude.ai",
             "src": "macos",
-            "title": "Claude",
-            "note": "claude.ai"
+            "start": "14:32",
+            "title": "Claude"
           },
           {
-            "start": "14:36",
+            "cat": "admin",
             "end": "14:38",
-            "cat": "admin",
+            "note": "com.tinyspeck.slackmacgap",
             "src": "macos",
-            "title": "slackmacgap",
-            "note": "com.tinyspeck.slackmacgap"
+            "start": "14:36",
+            "title": "slackmacgap"
           },
           {
-            "start": "14:38",
+            "cat": "coding",
             "end": "14:39",
-            "cat": "coding",
+            "note": "claude.ai",
             "src": "macos",
-            "title": "Claude",
-            "note": "claude.ai"
+            "start": "14:38",
+            "title": "Claude"
           },
           {
-            "start": "14:55",
+            "cat": "coding",
             "end": "14:57",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "14:55",
+            "title": "codex"
           },
           {
-            "start": "14:57",
+            "cat": "research",
             "end": "14:59",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-            "note": "arxiv.org"
+            "start": "14:57",
+            "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses"
           },
           {
-            "start": "15:01",
+            "cat": "coding",
             "end": "15:09",
-            "cat": "coding",
+            "note": "github.com",
             "src": "macos",
-            "title": "FreeHand/README.zh-CN.md at main · microsoft/FreeHand",
-            "note": "github.com"
+            "start": "15:01",
+            "title": "FreeHand/README.zh-CN.md at main · microsoft/FreeHand"
           },
           {
-            "start": "15:09",
+            "cat": "coding",
             "end": "15:12",
-            "cat": "coding",
+            "note": "github.com",
             "src": "macos",
-            "title": "earendil-works/pi: AI agent toolkit: unified LLM API, agent ",
-            "note": "github.com"
+            "start": "15:09",
+            "title": "earendil-works/pi: AI agent toolkit: unified LLM API, agent "
           },
           {
-            "start": "15:12",
+            "cat": "admin",
             "end": "15:13",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "15:12",
+            "title": "Outlook"
           },
           {
-            "start": "15:14",
-            "end": "15:23",
             "cat": "research",
+            "end": "15:23",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "15:14",
+            "title": "zotero"
           },
           {
-            "start": "15:23",
+            "cat": "coding",
             "end": "16:14",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "15:23",
+            "title": "VSCode"
           },
           {
-            "start": "16:15",
+            "cat": "coding",
             "end": "16:17",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "16:15",
+            "title": "VSCode"
           },
           {
-            "start": "16:17",
+            "cat": "admin",
             "end": "16:18",
-            "cat": "admin",
+            "note": "com.tinyspeck.slackmacgap",
             "src": "macos",
-            "title": "slackmacgap",
-            "note": "com.tinyspeck.slackmacgap"
+            "start": "16:17",
+            "title": "slackmacgap"
           },
           {
-            "start": "16:18",
-            "end": "16:34",
             "cat": "coding",
+            "end": "16:34",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "16:18",
+            "title": "VSCode"
           },
           {
-            "start": "16:38",
-            "end": "16:46",
             "cat": "admin",
+            "end": "16:46",
+            "note": "google.com",
             "src": "macos",
-            "title": "Arts Precinct B - Faculty of Arts, Macquarie University - Go",
-            "note": "google.com"
+            "start": "16:38",
+            "title": "Arts Precinct B - Faculty of Arts, Macquarie University - Go"
           }
         ],
+        "key": "2026-12-11",
         "logged": 270,
-        "real": 228,
-        "deep": 228,
         "ratio": 0.8438253110515812,
+        "real": 228,
         "stats": {
           "contextSwitches": 24,
-          "tabsOpened": 0,
+          "justOneMoreThing": 4,
           "longestFocus": "1h 3m",
-          "justOneMoreThing": 4
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
-        "key": "2026-12-12",
-        "dayNum": 12,
-        "dow": 6,
-        "weekend": true,
-        "dateShort": "Sat, Dec 12",
         "dateLong": "Saturday, December 12",
-        "dayStart": "09:36",
+        "dateShort": "Sat, Dec 12",
         "dayEnd": "10:01",
+        "dayNum": 12,
+        "dayStart": "09:36",
+        "deep": 25,
+        "dow": 6,
         "events": [
           {
-            "start": "09:36",
-            "end": "10:01",
             "cat": "writing",
+            "end": "10:01",
+            "note": "drive.google.com",
             "src": "macos",
-            "title": "My Drive - Google Drive",
-            "note": "drive.google.com"
+            "start": "09:36",
+            "title": "My Drive - Google Drive"
           }
         ],
+        "key": "2026-12-12",
         "logged": 25,
-        "real": 25,
-        "deep": 25,
         "ratio": 1.0,
+        "real": 25,
         "stats": {
           "contextSwitches": 0,
-          "tabsOpened": 0,
+          "justOneMoreThing": 0,
           "longestFocus": "25m",
-          "justOneMoreThing": 0
-        }
+          "tabsOpened": 0
+        },
+        "weekend": true
       },
       {
         "key": "2026-12-13",
@@ -113179,27 +113179,203 @@
         "weekend": true,
         "dateShort": "Sun, Dec 13",
         "dateLong": "Sunday, December 13",
-        "dayStart": "08:46",
-        "dayEnd": "08:52",
+        "dayStart": "10:12",
+        "dayEnd": "20:52",
         "events": [
           {
-            "start": "08:46",
-            "end": "08:52",
+            "start": "10:12",
+            "end": "10:15",
             "cat": "coding",
             "src": "macos",
-            "title": "mlx-serve — Run any LLM on your Mac · MLX + GGUF · faster th",
-            "note": "mlxserve.com"
+            "title": "iterm2",
+            "note": "com.googlecode.iterm2"
+          },
+          {
+            "start": "10:45",
+            "end": "10:47",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "11:10",
+            "end": "11:11",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Facilitate your arrival",
+            "note": "api.clubmed.com"
+          },
+          {
+            "start": "11:12",
+            "end": "11:13",
+            "cat": "personal",
+            "src": "macos",
+            "title": "My stay at Pragelato Sestriere",
+            "note": "clubmed.com.au"
+          },
+          {
+            "start": "11:15",
+            "end": "11:16",
+            "cat": "personal",
+            "src": "macos",
+            "title": "FAQ - en-AU",
+            "note": "clubmed.com.au"
+          },
+          {
+            "start": "11:32",
+            "end": "11:36",
+            "cat": "personal",
+            "src": "macos",
+            "title": "Your Orders",
+            "note": "amazon.com.au"
+          },
+          {
+            "start": "13:40",
+            "end": "13:43",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "13:45",
+            "end": "13:50",
+            "cat": "admin",
+            "src": "macos",
+            "title": "mac uni gym - Google Search",
+            "note": "google.com"
+          },
+          {
+            "start": "14:09",
+            "end": "14:15",
+            "cat": "coding",
+            "src": "macos",
+            "title": "train.jsonl (336 examples)",
+            "note": "file:///Users/ada/Documents/MQ/repo/agen"
+          },
+          {
+            "start": "14:58",
+            "end": "14:59",
+            "cat": "coding",
+            "src": "macos",
+            "title": "figure1_print.html",
+            "note": "file:///Users/ada/Documents/MQ/repo/agen"
+          },
+          {
+            "start": "15:16",
+            "end": "15:18",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Your projects - Overleaf, Online LaTeX Editor",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "15:18",
+            "end": "15:22",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Your projects - Overleaf, Online LaTeX Editor",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "15:45",
+            "end": "15:51",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "16:19",
+            "end": "16:23",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "16:23",
+            "end": "16:27",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "16:28",
+            "end": "16:30",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "16:30",
+            "end": "16:32",
+            "cat": "research",
+            "src": "macos",
+            "title": "zotero",
+            "note": "org.zotero.zotero"
+          },
+          {
+            "start": "16:32",
+            "end": "16:36",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "16:43",
+            "end": "17:00",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "17:01",
+            "end": "17:02",
+            "cat": "research",
+            "src": "macos",
+            "title": "[2310.06770] SWE-bench: Can Language Models Resolve Real-Wor",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "17:03",
+            "end": "17:24",
+            "cat": "research",
+            "src": "macos",
+            "title": "SABER: Small Actions, Big Errors -- Safeguarding Mutating St",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "17:26",
+            "end": "17:45",
+            "cat": "research",
+            "src": "macos",
+            "title": "SABER: Small Actions, Big Errors -- Safeguarding Mutating St",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "20:48",
+            "end": "20:52",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
           }
         ],
-        "logged": 5,
-        "real": 5,
-        "deep": 5,
-        "ratio": 1.0,
+        "logged": 118,
+        "real": 106,
+        "deep": 106,
+        "ratio": 0.899371025577468,
         "stats": {
-          "contextSwitches": 0,
+          "contextSwitches": 10,
           "tabsOpened": 0,
-          "longestFocus": "5m",
-          "justOneMoreThing": 0
+          "longestFocus": "1h 38m",
+          "justOneMoreThing": 1
         }
       },
       {
@@ -113209,17 +113385,26 @@
         "weekend": false,
         "dateShort": "Mon, Dec 14",
         "dateLong": "Monday, December 14",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "09:38",
+        "dayEnd": "09:39",
+        "events": [
+          {
+            "start": "09:38",
+            "end": "09:39",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          }
+        ],
+        "logged": 1,
+        "real": 1,
+        "deep": 1,
+        "ratio": 1.0,
         "stats": {
           "contextSwitches": 0,
           "tabsOpened": 0,
-          "longestFocus": "0m",
+          "longestFocus": "1m",
           "justOneMoreThing": 0
         }
       },
@@ -116963,304 +117148,304 @@
       "weekend": false
     },
     {
-      "key": "2026-12-11",
-      "dayNum": 11,
-      "dow": 5,
-      "weekend": false,
-      "dateShort": "Fri, Dec 11",
       "dateLong": "Friday, December 11",
-      "dayStart": "09:56",
+      "dateShort": "Fri, Dec 11",
       "dayEnd": "16:46",
+      "dayNum": 11,
+      "dayStart": "09:56",
+      "deep": 228,
+      "dow": 5,
       "events": [
         {
-          "start": "09:56",
+          "cat": "admin",
           "end": "09:59",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "09:56",
+          "title": "Outlook"
         },
         {
-          "start": "10:02",
+          "cat": "admin",
           "end": "10:07",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-          "note": "sport.mq.edu.au"
+          "start": "10:02",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
         },
         {
-          "start": "10:09",
+          "cat": "research",
           "end": "10:46",
-          "cat": "research",
+          "note": "alphaxiv.org",
           "src": "macos",
-          "title": "Language Model Harnesses can be Compositional Generalizers |",
-          "note": "alphaxiv.org"
+          "start": "10:09",
+          "title": "Language Model Harnesses can be Compositional Generalizers |"
         },
         {
-          "start": "10:55",
+          "cat": "personal",
           "end": "10:58",
-          "cat": "personal",
+          "note": "x.com",
           "src": "macos",
-          "title": "主页 / X",
-          "note": "x.com"
+          "start": "10:55",
+          "title": "主页 / X"
         },
         {
-          "start": "10:58",
-          "end": "12:01",
           "cat": "meeting",
+          "end": "12:01",
+          "note": "us.zoom.xos",
           "src": "macos",
-          "title": "xos",
-          "note": "us.zoom.xos"
+          "start": "10:58",
+          "title": "xos"
         },
         {
-          "start": "12:05",
+          "cat": "personal",
           "end": "12:06",
-          "cat": "personal",
+          "note": "x.com",
           "src": "macos",
-          "title": "主页 / X",
-          "note": "x.com"
+          "start": "12:05",
+          "title": "主页 / X"
         },
         {
-          "start": "13:33",
+          "cat": "admin",
           "end": "13:34",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "13:33",
+          "title": "Outlook"
         },
         {
-          "start": "13:34",
+          "cat": "admin",
           "end": "13:35",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "13:34",
+          "title": "Outlook"
         },
         {
-          "start": "13:35",
+          "cat": "personal",
           "end": "13:47",
-          "cat": "personal",
+          "note": "ticketsales.taronga.org.au",
           "src": "macos",
-          "title": "Taronga Zoo | Checkout",
-          "note": "ticketsales.taronga.org.au"
+          "start": "13:35",
+          "title": "Taronga Zoo | Checkout"
         },
         {
-          "start": "13:47",
+          "cat": "research",
           "end": "13:49",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "13:47",
+          "title": "zotero"
         },
         {
-          "start": "13:49",
-          "end": "13:50",
           "cat": "personal",
+          "end": "13:50",
+          "note": "ticketsales.taronga.org.au",
           "src": "macos",
-          "title": "Taronga Zoo | Checkout",
-          "note": "ticketsales.taronga.org.au"
+          "start": "13:49",
+          "title": "Taronga Zoo | Checkout"
         },
         {
-          "start": "13:50",
+          "cat": "admin",
           "end": "13:52",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "13:50",
+          "title": "Outlook"
         },
         {
-          "start": "13:52",
+          "cat": "admin",
           "end": "13:53",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "13:52",
+          "title": "Outlook"
         },
         {
-          "start": "13:53",
-          "end": "13:54",
           "cat": "writing",
+          "end": "13:54",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "DIVE Member Registration S2 2026",
-          "note": "docs.google.com"
+          "start": "13:53",
+          "title": "DIVE Member Registration S2 2026"
         },
         {
-          "start": "13:55",
+          "cat": "research",
           "end": "14:06",
-          "cat": "research",
+          "note": "scholar.google.com",
           "src": "macos",
-          "title": "‪Wenrui Yu‬ - ‪Google Scholar‬",
-          "note": "scholar.google.com"
+          "start": "13:55",
+          "title": "‪Wenrui Yu‬ - ‪Google Scholar‬"
         },
         {
-          "start": "14:06",
+          "cat": "coding",
           "end": "14:11",
-          "cat": "coding",
+          "note": "openrouter.ai",
           "src": "macos",
-          "title": "Activity | OpenRouter",
-          "note": "openrouter.ai"
+          "start": "14:06",
+          "title": "Activity | OpenRouter"
         },
         {
-          "start": "14:11",
+          "cat": "research",
           "end": "14:23",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "14:11",
+          "title": "zotero"
         },
         {
-          "start": "14:32",
+          "cat": "coding",
           "end": "14:36",
-          "cat": "coding",
+          "note": "claude.ai",
           "src": "macos",
-          "title": "Claude",
-          "note": "claude.ai"
+          "start": "14:32",
+          "title": "Claude"
         },
         {
-          "start": "14:36",
+          "cat": "admin",
           "end": "14:38",
-          "cat": "admin",
+          "note": "com.tinyspeck.slackmacgap",
           "src": "macos",
-          "title": "slackmacgap",
-          "note": "com.tinyspeck.slackmacgap"
+          "start": "14:36",
+          "title": "slackmacgap"
         },
         {
-          "start": "14:38",
+          "cat": "coding",
           "end": "14:39",
-          "cat": "coding",
+          "note": "claude.ai",
           "src": "macos",
-          "title": "Claude",
-          "note": "claude.ai"
+          "start": "14:38",
+          "title": "Claude"
         },
         {
-          "start": "14:55",
+          "cat": "coding",
           "end": "14:57",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "14:55",
+          "title": "codex"
         },
         {
-          "start": "14:57",
+          "cat": "research",
           "end": "14:59",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-          "note": "arxiv.org"
+          "start": "14:57",
+          "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses"
         },
         {
-          "start": "15:01",
+          "cat": "coding",
           "end": "15:09",
-          "cat": "coding",
+          "note": "github.com",
           "src": "macos",
-          "title": "FreeHand/README.zh-CN.md at main · microsoft/FreeHand",
-          "note": "github.com"
+          "start": "15:01",
+          "title": "FreeHand/README.zh-CN.md at main · microsoft/FreeHand"
         },
         {
-          "start": "15:09",
+          "cat": "coding",
           "end": "15:12",
-          "cat": "coding",
+          "note": "github.com",
           "src": "macos",
-          "title": "earendil-works/pi: AI agent toolkit: unified LLM API, agent ",
-          "note": "github.com"
+          "start": "15:09",
+          "title": "earendil-works/pi: AI agent toolkit: unified LLM API, agent "
         },
         {
-          "start": "15:12",
+          "cat": "admin",
           "end": "15:13",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "15:12",
+          "title": "Outlook"
         },
         {
-          "start": "15:14",
-          "end": "15:23",
           "cat": "research",
+          "end": "15:23",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "15:14",
+          "title": "zotero"
         },
         {
-          "start": "15:23",
+          "cat": "coding",
           "end": "16:14",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "15:23",
+          "title": "VSCode"
         },
         {
-          "start": "16:15",
+          "cat": "coding",
           "end": "16:17",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "16:15",
+          "title": "VSCode"
         },
         {
-          "start": "16:17",
+          "cat": "admin",
           "end": "16:18",
-          "cat": "admin",
+          "note": "com.tinyspeck.slackmacgap",
           "src": "macos",
-          "title": "slackmacgap",
-          "note": "com.tinyspeck.slackmacgap"
+          "start": "16:17",
+          "title": "slackmacgap"
         },
         {
-          "start": "16:18",
-          "end": "16:34",
           "cat": "coding",
+          "end": "16:34",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "16:18",
+          "title": "VSCode"
         },
         {
-          "start": "16:38",
-          "end": "16:46",
           "cat": "admin",
+          "end": "16:46",
+          "note": "google.com",
           "src": "macos",
-          "title": "Arts Precinct B - Faculty of Arts, Macquarie University - Go",
-          "note": "google.com"
+          "start": "16:38",
+          "title": "Arts Precinct B - Faculty of Arts, Macquarie University - Go"
         }
       ],
+      "key": "2026-12-11",
       "logged": 270,
-      "real": 228,
-      "deep": 228,
       "ratio": 0.8438253110515812,
+      "real": 228,
       "stats": {
         "contextSwitches": 24,
-        "tabsOpened": 0,
+        "justOneMoreThing": 4,
         "longestFocus": "1h 3m",
-        "justOneMoreThing": 4
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
-      "key": "2026-12-12",
-      "dayNum": 12,
-      "dow": 6,
-      "weekend": true,
-      "dateShort": "Sat, Dec 12",
       "dateLong": "Saturday, December 12",
-      "dayStart": "09:36",
+      "dateShort": "Sat, Dec 12",
       "dayEnd": "10:01",
+      "dayNum": 12,
+      "dayStart": "09:36",
+      "deep": 25,
+      "dow": 6,
       "events": [
         {
-          "start": "09:36",
-          "end": "10:01",
           "cat": "writing",
+          "end": "10:01",
+          "note": "drive.google.com",
           "src": "macos",
-          "title": "My Drive - Google Drive",
-          "note": "drive.google.com"
+          "start": "09:36",
+          "title": "My Drive - Google Drive"
         }
       ],
+      "key": "2026-12-12",
       "logged": 25,
-      "real": 25,
-      "deep": 25,
       "ratio": 1.0,
+      "real": 25,
       "stats": {
         "contextSwitches": 0,
-        "tabsOpened": 0,
+        "justOneMoreThing": 0,
         "longestFocus": "25m",
-        "justOneMoreThing": 0
-      }
+        "tabsOpened": 0
+      },
+      "weekend": true
     },
     {
       "key": "2026-12-13",
@@ -117269,27 +117454,203 @@
       "weekend": true,
       "dateShort": "Sun, Dec 13",
       "dateLong": "Sunday, December 13",
-      "dayStart": "08:46",
-      "dayEnd": "08:52",
+      "dayStart": "10:12",
+      "dayEnd": "20:52",
       "events": [
         {
-          "start": "08:46",
-          "end": "08:52",
+          "start": "10:12",
+          "end": "10:15",
           "cat": "coding",
           "src": "macos",
-          "title": "mlx-serve — Run any LLM on your Mac · MLX + GGUF · faster th",
-          "note": "mlxserve.com"
+          "title": "iterm2",
+          "note": "com.googlecode.iterm2"
+        },
+        {
+          "start": "10:45",
+          "end": "10:47",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "11:10",
+          "end": "11:11",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Facilitate your arrival",
+          "note": "api.clubmed.com"
+        },
+        {
+          "start": "11:12",
+          "end": "11:13",
+          "cat": "personal",
+          "src": "macos",
+          "title": "My stay at Pragelato Sestriere",
+          "note": "clubmed.com.au"
+        },
+        {
+          "start": "11:15",
+          "end": "11:16",
+          "cat": "personal",
+          "src": "macos",
+          "title": "FAQ - en-AU",
+          "note": "clubmed.com.au"
+        },
+        {
+          "start": "11:32",
+          "end": "11:36",
+          "cat": "personal",
+          "src": "macos",
+          "title": "Your Orders",
+          "note": "amazon.com.au"
+        },
+        {
+          "start": "13:40",
+          "end": "13:43",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "13:45",
+          "end": "13:50",
+          "cat": "admin",
+          "src": "macos",
+          "title": "mac uni gym - Google Search",
+          "note": "google.com"
+        },
+        {
+          "start": "14:09",
+          "end": "14:15",
+          "cat": "coding",
+          "src": "macos",
+          "title": "train.jsonl (336 examples)",
+          "note": "file:///Users/ada/Documents/MQ/repo/agen"
+        },
+        {
+          "start": "14:58",
+          "end": "14:59",
+          "cat": "coding",
+          "src": "macos",
+          "title": "figure1_print.html",
+          "note": "file:///Users/ada/Documents/MQ/repo/agen"
+        },
+        {
+          "start": "15:16",
+          "end": "15:18",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Your projects - Overleaf, Online LaTeX Editor",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "15:18",
+          "end": "15:22",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Your projects - Overleaf, Online LaTeX Editor",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "15:45",
+          "end": "15:51",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "16:19",
+          "end": "16:23",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "16:23",
+          "end": "16:27",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "16:28",
+          "end": "16:30",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "16:30",
+          "end": "16:32",
+          "cat": "research",
+          "src": "macos",
+          "title": "zotero",
+          "note": "org.zotero.zotero"
+        },
+        {
+          "start": "16:32",
+          "end": "16:36",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "16:43",
+          "end": "17:00",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "17:01",
+          "end": "17:02",
+          "cat": "research",
+          "src": "macos",
+          "title": "[2310.06770] SWE-bench: Can Language Models Resolve Real-Wor",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "17:03",
+          "end": "17:24",
+          "cat": "research",
+          "src": "macos",
+          "title": "SABER: Small Actions, Big Errors -- Safeguarding Mutating St",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "17:26",
+          "end": "17:45",
+          "cat": "research",
+          "src": "macos",
+          "title": "SABER: Small Actions, Big Errors -- Safeguarding Mutating St",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "20:48",
+          "end": "20:52",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
         }
       ],
-      "logged": 5,
-      "real": 5,
-      "deep": 5,
-      "ratio": 1.0,
+      "logged": 118,
+      "real": 106,
+      "deep": 106,
+      "ratio": 0.899371025577468,
       "stats": {
-        "contextSwitches": 0,
+        "contextSwitches": 10,
         "tabsOpened": 0,
-        "longestFocus": "5m",
-        "justOneMoreThing": 0
+        "longestFocus": "1h 38m",
+        "justOneMoreThing": 1
       }
     },
     {
@@ -117299,17 +117660,26 @@
       "weekend": false,
       "dateShort": "Mon, Dec 14",
       "dateLong": "Monday, December 14",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "09:38",
+      "dayEnd": "09:39",
+      "events": [
+        {
+          "start": "09:38",
+          "end": "09:39",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        }
+      ],
+      "logged": 1,
+      "real": 1,
+      "deep": 1,
+      "ratio": 1.0,
       "stats": {
         "contextSwitches": 0,
         "tabsOpened": 0,
-        "longestFocus": "0m",
+        "longestFocus": "1m",
         "justOneMoreThing": 0
       }
     },
