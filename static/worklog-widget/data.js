@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-14T10:20:17+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-15T10:20:23+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -113173,210 +113173,210 @@
         "weekend": true
       },
       {
-        "key": "2026-12-13",
-        "dayNum": 13,
-        "dow": 0,
-        "weekend": true,
-        "dateShort": "Sun, Dec 13",
         "dateLong": "Sunday, December 13",
-        "dayStart": "10:12",
+        "dateShort": "Sun, Dec 13",
         "dayEnd": "20:52",
+        "dayNum": 13,
+        "dayStart": "10:12",
+        "deep": 106,
+        "dow": 0,
         "events": [
           {
-            "start": "10:12",
+            "cat": "coding",
             "end": "10:15",
-            "cat": "coding",
+            "note": "com.googlecode.iterm2",
             "src": "macos",
-            "title": "iterm2",
-            "note": "com.googlecode.iterm2"
+            "start": "10:12",
+            "title": "iterm2"
           },
           {
-            "start": "10:45",
+            "cat": "coding",
             "end": "10:47",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "10:45",
+            "title": "codex"
           },
           {
-            "start": "11:10",
+            "cat": "admin",
             "end": "11:11",
-            "cat": "admin",
+            "note": "api.clubmed.com",
             "src": "macos",
-            "title": "Facilitate your arrival",
-            "note": "api.clubmed.com"
+            "start": "11:10",
+            "title": "Facilitate your arrival"
           },
           {
-            "start": "11:12",
+            "cat": "personal",
             "end": "11:13",
-            "cat": "personal",
+            "note": "clubmed.com.au",
             "src": "macos",
-            "title": "My stay at Pragelato Sestriere",
-            "note": "clubmed.com.au"
+            "start": "11:12",
+            "title": "My stay at Pragelato Sestriere"
           },
           {
-            "start": "11:15",
+            "cat": "personal",
             "end": "11:16",
-            "cat": "personal",
+            "note": "clubmed.com.au",
             "src": "macos",
-            "title": "FAQ - en-AU",
-            "note": "clubmed.com.au"
+            "start": "11:15",
+            "title": "FAQ - en-AU"
           },
           {
-            "start": "11:32",
+            "cat": "personal",
             "end": "11:36",
-            "cat": "personal",
+            "note": "amazon.com.au",
             "src": "macos",
-            "title": "Your Orders",
-            "note": "amazon.com.au"
+            "start": "11:32",
+            "title": "Your Orders"
           },
           {
-            "start": "13:40",
+            "cat": "coding",
             "end": "13:43",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "13:40",
+            "title": "codex"
           },
           {
-            "start": "13:45",
-            "end": "13:50",
             "cat": "admin",
+            "end": "13:50",
+            "note": "google.com",
             "src": "macos",
-            "title": "mac uni gym - Google Search",
-            "note": "google.com"
+            "start": "13:45",
+            "title": "mac uni gym - Google Search"
           },
           {
-            "start": "14:09",
+            "cat": "coding",
             "end": "14:15",
-            "cat": "coding",
+            "note": "file:///Users/ada/Documents/MQ/repo/agen",
             "src": "macos",
-            "title": "train.jsonl (336 examples)",
-            "note": "file:///Users/ada/Documents/MQ/repo/agen"
+            "start": "14:09",
+            "title": "train.jsonl (336 examples)"
           },
           {
-            "start": "14:58",
+            "cat": "coding",
             "end": "14:59",
-            "cat": "coding",
+            "note": "file:///Users/ada/Documents/MQ/repo/agen",
             "src": "macos",
-            "title": "figure1_print.html",
-            "note": "file:///Users/ada/Documents/MQ/repo/agen"
+            "start": "14:58",
+            "title": "figure1_print.html"
           },
           {
-            "start": "15:16",
+            "cat": "writing",
             "end": "15:18",
-            "cat": "writing",
+            "note": "overleaf.com",
             "src": "macos",
-            "title": "Your projects - Overleaf, Online LaTeX Editor",
-            "note": "overleaf.com"
+            "start": "15:16",
+            "title": "Your projects - Overleaf, Online LaTeX Editor"
           },
           {
-            "start": "15:18",
+            "cat": "writing",
             "end": "15:22",
-            "cat": "writing",
+            "note": "overleaf.com",
             "src": "macos",
-            "title": "Your projects - Overleaf, Online LaTeX Editor",
-            "note": "overleaf.com"
+            "start": "15:18",
+            "title": "Your projects - Overleaf, Online LaTeX Editor"
           },
           {
-            "start": "15:45",
+            "cat": "writing",
             "end": "15:51",
-            "cat": "writing",
+            "note": "overleaf.com",
             "src": "macos",
-            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
-            "note": "overleaf.com"
+            "start": "15:45",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
           },
           {
-            "start": "16:19",
+            "cat": "writing",
             "end": "16:23",
-            "cat": "writing",
+            "note": "overleaf.com",
             "src": "macos",
-            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
-            "note": "overleaf.com"
+            "start": "16:19",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
           },
           {
-            "start": "16:23",
+            "cat": "writing",
             "end": "16:27",
-            "cat": "writing",
+            "note": "overleaf.com",
             "src": "macos",
-            "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf",
-            "note": "overleaf.com"
+            "start": "16:23",
+            "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf"
           },
           {
-            "start": "16:28",
+            "cat": "writing",
             "end": "16:30",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "16:28",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "16:30",
+            "cat": "research",
             "end": "16:32",
-            "cat": "research",
+            "note": "org.zotero.zotero",
             "src": "macos",
-            "title": "zotero",
-            "note": "org.zotero.zotero"
+            "start": "16:30",
+            "title": "zotero"
           },
           {
-            "start": "16:32",
+            "cat": "writing",
             "end": "16:36",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "16:32",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "16:43",
+            "cat": "writing",
             "end": "17:00",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "16:43",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "17:01",
+            "cat": "research",
             "end": "17:02",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "[2310.06770] SWE-bench: Can Language Models Resolve Real-Wor",
-            "note": "arxiv.org"
+            "start": "17:01",
+            "title": "[2310.06770] SWE-bench: Can Language Models Resolve Real-Wor"
           },
           {
-            "start": "17:03",
+            "cat": "research",
             "end": "17:24",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "SABER: Small Actions, Big Errors -- Safeguarding Mutating St",
-            "note": "arxiv.org"
+            "start": "17:03",
+            "title": "SABER: Small Actions, Big Errors -- Safeguarding Mutating St"
           },
           {
-            "start": "17:26",
+            "cat": "research",
             "end": "17:45",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "SABER: Small Actions, Big Errors -- Safeguarding Mutating St",
-            "note": "arxiv.org"
+            "start": "17:26",
+            "title": "SABER: Small Actions, Big Errors -- Safeguarding Mutating St"
           },
           {
-            "start": "20:48",
-            "end": "20:52",
             "cat": "coding",
+            "end": "20:52",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "20:48",
+            "title": "codex"
           }
         ],
+        "key": "2026-12-13",
         "logged": 118,
-        "real": 106,
-        "deep": 106,
         "ratio": 0.899371025577468,
+        "real": 106,
         "stats": {
           "contextSwitches": 10,
-          "tabsOpened": 0,
+          "justOneMoreThing": 1,
           "longestFocus": "1h 38m",
-          "justOneMoreThing": 1
-        }
+          "tabsOpened": 0
+        },
+        "weekend": true
       },
       {
         "key": "2026-12-14",
@@ -113386,7 +113386,7 @@
         "dateShort": "Mon, Dec 14",
         "dateLong": "Monday, December 14",
         "dayStart": "09:38",
-        "dayEnd": "09:39",
+        "dayEnd": "17:14",
         "events": [
           {
             "start": "09:38",
@@ -113395,17 +113395,321 @@
             "src": "macos",
             "title": "codex",
             "note": "com.openai.codex"
+          },
+          {
+            "start": "10:12",
+            "end": "10:13",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+            "note": "sport.mq.edu.au"
+          },
+          {
+            "start": "10:17",
+            "end": "10:19",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Credits | OpenRouter",
+            "note": "openrouter.ai"
+          },
+          {
+            "start": "10:40",
+            "end": "10:44",
+            "cat": "coding",
+            "src": "macos",
+            "title": "ml-explore/mlx-lm: Run LLMs with MLX",
+            "note": "github.com"
+          },
+          {
+            "start": "11:20",
+            "end": "11:24",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Outlook",
+            "note": "com.microsoft.Outlook"
+          },
+          {
+            "start": "11:24",
+            "end": "11:27",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Sign in to your account",
+            "note": "login.microsoftonline.com"
+          },
+          {
+            "start": "11:31",
+            "end": "11:32",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Postgraduate Study - Study Options | MQ Sydney",
+            "note": "students.mq.edu.au"
+          },
+          {
+            "start": "11:37",
+            "end": "11:38",
+            "cat": "research",
+            "src": "macos",
+            "title": "30218_Chain_of_Thought_Control.pdf",
+            "note": "openreview.net"
+          },
+          {
+            "start": "11:39",
+            "end": "11:41",
+            "cat": "research",
+            "src": "macos",
+            "title": "Controllable Chains of Thought Can Reveal Less, Even Without",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "11:43",
+            "end": "11:46",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "11:52",
+            "end": "11:55",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "12:07",
+            "end": "12:10",
+            "cat": "meeting",
+            "src": "macos",
+            "title": "Join from Zoom Workplace app - Zoom",
+            "note": "macquarie.zoom.us"
+          },
+          {
+            "start": "12:10",
+            "end": "12:19",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "12:19",
+            "end": "12:22",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "12:22",
+            "end": "12:23",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "12:23",
+            "end": "12:25",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "12:26",
+            "end": "12:28",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "12:28",
+            "end": "12:31",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "12:31",
+            "end": "12:41",
+            "cat": "research",
+            "src": "macos",
+            "title": "HiL-Bench (Human-in-Loop Benchmark): Do Agents Know When to ",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "12:41",
+            "end": "12:42",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "12:43",
+            "end": "12:46",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "12:47",
+            "end": "12:50",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "12:50",
+            "end": "12:52",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Agents - Google Slides",
+            "note": "docs.google.com"
+          },
+          {
+            "start": "12:52",
+            "end": "12:53",
+            "cat": "meeting",
+            "src": "macos",
+            "title": "xos",
+            "note": "us.zoom.xos"
+          },
+          {
+            "start": "13:12",
+            "end": "13:15",
+            "cat": "personal",
+            "src": "macos",
+            "title": "主页 / X",
+            "note": "x.com"
+          },
+          {
+            "start": "14:25",
+            "end": "14:32",
+            "cat": "personal",
+            "src": "macos",
+            "title": "X 上的 Kyle_13 (烹饪版)👨‍🍳：“你不一定知道的 Ashley 超现实人生。 23 岁生下第一个孩子，25 ",
+            "note": "x.com"
+          },
+          {
+            "start": "14:32",
+            "end": "14:34",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Gifts to come bearing - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "14:39",
+            "end": "14:40",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Gifts to come bearing - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "14:40",
+            "end": "15:23",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+            "note": "sport.mq.edu.au"
+          },
+          {
+            "start": "15:23",
+            "end": "15:30",
+            "cat": "research",
+            "src": "macos",
+            "title": "Levels of Autonomy for AI Agents",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "15:30",
+            "end": "15:40",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "15:43",
+            "end": "15:44",
+            "cat": "research",
+            "src": "macos",
+            "title": "aclanthology.org",
+            "note": "aclanthology.org"
+          },
+          {
+            "start": "15:47",
+            "end": "16:11",
+            "cat": "research",
+            "src": "macos",
+            "title": "aclanthology.org",
+            "note": "aclanthology.org"
+          },
+          {
+            "start": "16:12",
+            "end": "16:13",
+            "cat": "research",
+            "src": "macos",
+            "title": "2404.12494v3.pdf",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "16:13",
+            "end": "16:14",
+            "cat": "research",
+            "src": "macos",
+            "title": "GDPval: Evaluating AI Model Performance on Real-World Econom",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "16:14",
+            "end": "16:19",
+            "cat": "research",
+            "src": "macos",
+            "title": "Beyond Correctness: Resolving Underspecification in Agentic ",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "16:19",
+            "end": "16:42",
+            "cat": "research",
+            "src": "macos",
+            "title": "2026.findings-emnlp.15.pdf",
+            "note": "aclanthology.org"
+          },
+          {
+            "start": "17:03",
+            "end": "17:07",
+            "cat": "research",
+            "src": "macos",
+            "title": "2026.findings-emnlp.15.pdf",
+            "note": "aclanthology.org"
+          },
+          {
+            "start": "17:12",
+            "end": "17:14",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
           }
         ],
-        "logged": 1,
-        "real": 1,
-        "deep": 1,
-        "ratio": 1.0,
+        "logged": 202,
+        "real": 138,
+        "deep": 138,
+        "ratio": 0.6836435089490738,
         "stats": {
-          "contextSwitches": 0,
+          "contextSwitches": 16,
           "tabsOpened": 0,
-          "longestFocus": "1m",
-          "justOneMoreThing": 0
+          "longestFocus": "1h 18m",
+          "justOneMoreThing": 1
         }
       },
       {
@@ -113415,17 +113719,42 @@
         "weekend": false,
         "dateShort": "Tue, Dec 15",
         "dateLong": "Tuesday, December 15",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "10:09",
+        "dayEnd": "10:39",
+        "events": [
+          {
+            "start": "10:09",
+            "end": "10:15",
+            "cat": "writing",
+            "src": "local",
+            "title": "2026-12-15-meet-skydive.md",
+            "note": "4 hits"
+          },
+          {
+            "start": "10:18",
+            "end": "10:19",
+            "cat": "coding",
+            "src": "local",
+            "title": "eval_two_stage.py",
+            "note": "1 hit"
+          },
+          {
+            "start": "10:19",
+            "end": "10:39",
+            "cat": "admin",
+            "src": "chrome",
+            "title": "Google AI Studio",
+            "note": "google.com"
+          }
+        ],
+        "logged": 27,
+        "real": 7,
+        "deep": 7,
+        "ratio": 0.2676690469584324,
         "stats": {
-          "contextSwitches": 0,
-          "tabsOpened": 0,
-          "longestFocus": "0m",
+          "contextSwitches": 2,
+          "tabsOpened": 3,
+          "longestFocus": "7m",
           "justOneMoreThing": 0
         }
       },
@@ -117448,210 +117777,210 @@
       "weekend": true
     },
     {
-      "key": "2026-12-13",
-      "dayNum": 13,
-      "dow": 0,
-      "weekend": true,
-      "dateShort": "Sun, Dec 13",
       "dateLong": "Sunday, December 13",
-      "dayStart": "10:12",
+      "dateShort": "Sun, Dec 13",
       "dayEnd": "20:52",
+      "dayNum": 13,
+      "dayStart": "10:12",
+      "deep": 106,
+      "dow": 0,
       "events": [
         {
-          "start": "10:12",
+          "cat": "coding",
           "end": "10:15",
-          "cat": "coding",
+          "note": "com.googlecode.iterm2",
           "src": "macos",
-          "title": "iterm2",
-          "note": "com.googlecode.iterm2"
+          "start": "10:12",
+          "title": "iterm2"
         },
         {
-          "start": "10:45",
+          "cat": "coding",
           "end": "10:47",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "10:45",
+          "title": "codex"
         },
         {
-          "start": "11:10",
+          "cat": "admin",
           "end": "11:11",
-          "cat": "admin",
+          "note": "api.clubmed.com",
           "src": "macos",
-          "title": "Facilitate your arrival",
-          "note": "api.clubmed.com"
+          "start": "11:10",
+          "title": "Facilitate your arrival"
         },
         {
-          "start": "11:12",
+          "cat": "personal",
           "end": "11:13",
-          "cat": "personal",
+          "note": "clubmed.com.au",
           "src": "macos",
-          "title": "My stay at Pragelato Sestriere",
-          "note": "clubmed.com.au"
+          "start": "11:12",
+          "title": "My stay at Pragelato Sestriere"
         },
         {
-          "start": "11:15",
+          "cat": "personal",
           "end": "11:16",
-          "cat": "personal",
+          "note": "clubmed.com.au",
           "src": "macos",
-          "title": "FAQ - en-AU",
-          "note": "clubmed.com.au"
+          "start": "11:15",
+          "title": "FAQ - en-AU"
         },
         {
-          "start": "11:32",
+          "cat": "personal",
           "end": "11:36",
-          "cat": "personal",
+          "note": "amazon.com.au",
           "src": "macos",
-          "title": "Your Orders",
-          "note": "amazon.com.au"
+          "start": "11:32",
+          "title": "Your Orders"
         },
         {
-          "start": "13:40",
+          "cat": "coding",
           "end": "13:43",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "13:40",
+          "title": "codex"
         },
         {
-          "start": "13:45",
-          "end": "13:50",
           "cat": "admin",
+          "end": "13:50",
+          "note": "google.com",
           "src": "macos",
-          "title": "mac uni gym - Google Search",
-          "note": "google.com"
+          "start": "13:45",
+          "title": "mac uni gym - Google Search"
         },
         {
-          "start": "14:09",
+          "cat": "coding",
           "end": "14:15",
-          "cat": "coding",
+          "note": "file:///Users/ada/Documents/MQ/repo/agen",
           "src": "macos",
-          "title": "train.jsonl (336 examples)",
-          "note": "file:///Users/ada/Documents/MQ/repo/agen"
+          "start": "14:09",
+          "title": "train.jsonl (336 examples)"
         },
         {
-          "start": "14:58",
+          "cat": "coding",
           "end": "14:59",
-          "cat": "coding",
+          "note": "file:///Users/ada/Documents/MQ/repo/agen",
           "src": "macos",
-          "title": "figure1_print.html",
-          "note": "file:///Users/ada/Documents/MQ/repo/agen"
+          "start": "14:58",
+          "title": "figure1_print.html"
         },
         {
-          "start": "15:16",
+          "cat": "writing",
           "end": "15:18",
-          "cat": "writing",
+          "note": "overleaf.com",
           "src": "macos",
-          "title": "Your projects - Overleaf, Online LaTeX Editor",
-          "note": "overleaf.com"
+          "start": "15:16",
+          "title": "Your projects - Overleaf, Online LaTeX Editor"
         },
         {
-          "start": "15:18",
+          "cat": "writing",
           "end": "15:22",
-          "cat": "writing",
+          "note": "overleaf.com",
           "src": "macos",
-          "title": "Your projects - Overleaf, Online LaTeX Editor",
-          "note": "overleaf.com"
+          "start": "15:18",
+          "title": "Your projects - Overleaf, Online LaTeX Editor"
         },
         {
-          "start": "15:45",
+          "cat": "writing",
           "end": "15:51",
-          "cat": "writing",
+          "note": "overleaf.com",
           "src": "macos",
-          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
-          "note": "overleaf.com"
+          "start": "15:45",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
         },
         {
-          "start": "16:19",
+          "cat": "writing",
           "end": "16:23",
-          "cat": "writing",
+          "note": "overleaf.com",
           "src": "macos",
-          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
-          "note": "overleaf.com"
+          "start": "16:19",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
         },
         {
-          "start": "16:23",
+          "cat": "writing",
           "end": "16:27",
-          "cat": "writing",
+          "note": "overleaf.com",
           "src": "macos",
-          "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf",
-          "note": "overleaf.com"
+          "start": "16:23",
+          "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf"
         },
         {
-          "start": "16:28",
+          "cat": "writing",
           "end": "16:30",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "16:28",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "16:30",
+          "cat": "research",
           "end": "16:32",
-          "cat": "research",
+          "note": "org.zotero.zotero",
           "src": "macos",
-          "title": "zotero",
-          "note": "org.zotero.zotero"
+          "start": "16:30",
+          "title": "zotero"
         },
         {
-          "start": "16:32",
+          "cat": "writing",
           "end": "16:36",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "16:32",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "16:43",
+          "cat": "writing",
           "end": "17:00",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "16:43",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "17:01",
+          "cat": "research",
           "end": "17:02",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "[2310.06770] SWE-bench: Can Language Models Resolve Real-Wor",
-          "note": "arxiv.org"
+          "start": "17:01",
+          "title": "[2310.06770] SWE-bench: Can Language Models Resolve Real-Wor"
         },
         {
-          "start": "17:03",
+          "cat": "research",
           "end": "17:24",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "SABER: Small Actions, Big Errors -- Safeguarding Mutating St",
-          "note": "arxiv.org"
+          "start": "17:03",
+          "title": "SABER: Small Actions, Big Errors -- Safeguarding Mutating St"
         },
         {
-          "start": "17:26",
+          "cat": "research",
           "end": "17:45",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "SABER: Small Actions, Big Errors -- Safeguarding Mutating St",
-          "note": "arxiv.org"
+          "start": "17:26",
+          "title": "SABER: Small Actions, Big Errors -- Safeguarding Mutating St"
         },
         {
-          "start": "20:48",
-          "end": "20:52",
           "cat": "coding",
+          "end": "20:52",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "20:48",
+          "title": "codex"
         }
       ],
+      "key": "2026-12-13",
       "logged": 118,
-      "real": 106,
-      "deep": 106,
       "ratio": 0.899371025577468,
+      "real": 106,
       "stats": {
         "contextSwitches": 10,
-        "tabsOpened": 0,
+        "justOneMoreThing": 1,
         "longestFocus": "1h 38m",
-        "justOneMoreThing": 1
-      }
+        "tabsOpened": 0
+      },
+      "weekend": true
     },
     {
       "key": "2026-12-14",
@@ -117661,7 +117990,7 @@
       "dateShort": "Mon, Dec 14",
       "dateLong": "Monday, December 14",
       "dayStart": "09:38",
-      "dayEnd": "09:39",
+      "dayEnd": "17:14",
       "events": [
         {
           "start": "09:38",
@@ -117670,17 +117999,321 @@
           "src": "macos",
           "title": "codex",
           "note": "com.openai.codex"
+        },
+        {
+          "start": "10:12",
+          "end": "10:13",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+          "note": "sport.mq.edu.au"
+        },
+        {
+          "start": "10:17",
+          "end": "10:19",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Credits | OpenRouter",
+          "note": "openrouter.ai"
+        },
+        {
+          "start": "10:40",
+          "end": "10:44",
+          "cat": "coding",
+          "src": "macos",
+          "title": "ml-explore/mlx-lm: Run LLMs with MLX",
+          "note": "github.com"
+        },
+        {
+          "start": "11:20",
+          "end": "11:24",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Outlook",
+          "note": "com.microsoft.Outlook"
+        },
+        {
+          "start": "11:24",
+          "end": "11:27",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Sign in to your account",
+          "note": "login.microsoftonline.com"
+        },
+        {
+          "start": "11:31",
+          "end": "11:32",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Postgraduate Study - Study Options | MQ Sydney",
+          "note": "students.mq.edu.au"
+        },
+        {
+          "start": "11:37",
+          "end": "11:38",
+          "cat": "research",
+          "src": "macos",
+          "title": "30218_Chain_of_Thought_Control.pdf",
+          "note": "openreview.net"
+        },
+        {
+          "start": "11:39",
+          "end": "11:41",
+          "cat": "research",
+          "src": "macos",
+          "title": "Controllable Chains of Thought Can Reveal Less, Even Without",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "11:43",
+          "end": "11:46",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "11:52",
+          "end": "11:55",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "12:07",
+          "end": "12:10",
+          "cat": "meeting",
+          "src": "macos",
+          "title": "Join from Zoom Workplace app - Zoom",
+          "note": "macquarie.zoom.us"
+        },
+        {
+          "start": "12:10",
+          "end": "12:19",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "12:19",
+          "end": "12:22",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "12:22",
+          "end": "12:23",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "12:23",
+          "end": "12:25",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "12:26",
+          "end": "12:28",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "12:28",
+          "end": "12:31",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "12:31",
+          "end": "12:41",
+          "cat": "research",
+          "src": "macos",
+          "title": "HiL-Bench (Human-in-Loop Benchmark): Do Agents Know When to ",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "12:41",
+          "end": "12:42",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "12:43",
+          "end": "12:46",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "12:47",
+          "end": "12:50",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "12:50",
+          "end": "12:52",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Agents - Google Slides",
+          "note": "docs.google.com"
+        },
+        {
+          "start": "12:52",
+          "end": "12:53",
+          "cat": "meeting",
+          "src": "macos",
+          "title": "xos",
+          "note": "us.zoom.xos"
+        },
+        {
+          "start": "13:12",
+          "end": "13:15",
+          "cat": "personal",
+          "src": "macos",
+          "title": "主页 / X",
+          "note": "x.com"
+        },
+        {
+          "start": "14:25",
+          "end": "14:32",
+          "cat": "personal",
+          "src": "macos",
+          "title": "X 上的 Kyle_13 (烹饪版)👨‍🍳：“你不一定知道的 Ashley 超现实人生。 23 岁生下第一个孩子，25 ",
+          "note": "x.com"
+        },
+        {
+          "start": "14:32",
+          "end": "14:34",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Gifts to come bearing - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "14:39",
+          "end": "14:40",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Gifts to come bearing - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "14:40",
+          "end": "15:23",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+          "note": "sport.mq.edu.au"
+        },
+        {
+          "start": "15:23",
+          "end": "15:30",
+          "cat": "research",
+          "src": "macos",
+          "title": "Levels of Autonomy for AI Agents",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "15:30",
+          "end": "15:40",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "15:43",
+          "end": "15:44",
+          "cat": "research",
+          "src": "macos",
+          "title": "aclanthology.org",
+          "note": "aclanthology.org"
+        },
+        {
+          "start": "15:47",
+          "end": "16:11",
+          "cat": "research",
+          "src": "macos",
+          "title": "aclanthology.org",
+          "note": "aclanthology.org"
+        },
+        {
+          "start": "16:12",
+          "end": "16:13",
+          "cat": "research",
+          "src": "macos",
+          "title": "2404.12494v3.pdf",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "16:13",
+          "end": "16:14",
+          "cat": "research",
+          "src": "macos",
+          "title": "GDPval: Evaluating AI Model Performance on Real-World Econom",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "16:14",
+          "end": "16:19",
+          "cat": "research",
+          "src": "macos",
+          "title": "Beyond Correctness: Resolving Underspecification in Agentic ",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "16:19",
+          "end": "16:42",
+          "cat": "research",
+          "src": "macos",
+          "title": "2026.findings-emnlp.15.pdf",
+          "note": "aclanthology.org"
+        },
+        {
+          "start": "17:03",
+          "end": "17:07",
+          "cat": "research",
+          "src": "macos",
+          "title": "2026.findings-emnlp.15.pdf",
+          "note": "aclanthology.org"
+        },
+        {
+          "start": "17:12",
+          "end": "17:14",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
         }
       ],
-      "logged": 1,
-      "real": 1,
-      "deep": 1,
-      "ratio": 1.0,
+      "logged": 202,
+      "real": 138,
+      "deep": 138,
+      "ratio": 0.6836435089490738,
       "stats": {
-        "contextSwitches": 0,
+        "contextSwitches": 16,
         "tabsOpened": 0,
-        "longestFocus": "1m",
-        "justOneMoreThing": 0
+        "longestFocus": "1h 18m",
+        "justOneMoreThing": 1
       }
     },
     {
@@ -117690,17 +118323,42 @@
       "weekend": false,
       "dateShort": "Tue, Dec 15",
       "dateLong": "Tuesday, December 15",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "10:09",
+      "dayEnd": "10:39",
+      "events": [
+        {
+          "start": "10:09",
+          "end": "10:15",
+          "cat": "writing",
+          "src": "local",
+          "title": "2026-12-15-meet-skydive.md",
+          "note": "4 hits"
+        },
+        {
+          "start": "10:18",
+          "end": "10:19",
+          "cat": "coding",
+          "src": "local",
+          "title": "eval_two_stage.py",
+          "note": "1 hit"
+        },
+        {
+          "start": "10:19",
+          "end": "10:39",
+          "cat": "admin",
+          "src": "chrome",
+          "title": "Google AI Studio",
+          "note": "google.com"
+        }
+      ],
+      "logged": 27,
+      "real": 7,
+      "deep": 7,
+      "ratio": 0.2676690469584324,
       "stats": {
-        "contextSwitches": 0,
-        "tabsOpened": 0,
-        "longestFocus": "0m",
+        "contextSwitches": 2,
+        "tabsOpened": 3,
+        "longestFocus": "7m",
         "justOneMoreThing": 0
       }
     },
