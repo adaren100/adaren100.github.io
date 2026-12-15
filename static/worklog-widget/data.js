@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-15T10:20:23+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-16T10:20:39+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -113379,338 +113379,338 @@
         "weekend": true
       },
       {
-        "key": "2026-12-14",
-        "dayNum": 14,
-        "dow": 1,
-        "weekend": false,
-        "dateShort": "Mon, Dec 14",
         "dateLong": "Monday, December 14",
-        "dayStart": "09:38",
+        "dateShort": "Mon, Dec 14",
         "dayEnd": "17:14",
+        "dayNum": 14,
+        "dayStart": "09:38",
+        "deep": 138,
+        "dow": 1,
         "events": [
           {
-            "start": "09:38",
+            "cat": "coding",
             "end": "09:39",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "09:38",
+            "title": "codex"
           },
           {
-            "start": "10:12",
+            "cat": "admin",
             "end": "10:13",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-            "note": "sport.mq.edu.au"
+            "start": "10:12",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
           },
           {
-            "start": "10:17",
+            "cat": "coding",
             "end": "10:19",
-            "cat": "coding",
+            "note": "openrouter.ai",
             "src": "macos",
-            "title": "Credits | OpenRouter",
-            "note": "openrouter.ai"
+            "start": "10:17",
+            "title": "Credits | OpenRouter"
           },
           {
-            "start": "10:40",
+            "cat": "coding",
             "end": "10:44",
-            "cat": "coding",
+            "note": "github.com",
             "src": "macos",
-            "title": "ml-explore/mlx-lm: Run LLMs with MLX",
-            "note": "github.com"
+            "start": "10:40",
+            "title": "ml-explore/mlx-lm: Run LLMs with MLX"
           },
           {
-            "start": "11:20",
+            "cat": "admin",
             "end": "11:24",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "11:20",
+            "title": "Outlook"
           },
           {
-            "start": "11:24",
+            "cat": "admin",
             "end": "11:27",
-            "cat": "admin",
+            "note": "login.microsoftonline.com",
             "src": "macos",
-            "title": "Sign in to your account",
-            "note": "login.microsoftonline.com"
+            "start": "11:24",
+            "title": "Sign in to your account"
           },
           {
-            "start": "11:31",
+            "cat": "admin",
             "end": "11:32",
-            "cat": "admin",
+            "note": "students.mq.edu.au",
             "src": "macos",
-            "title": "Postgraduate Study - Study Options | MQ Sydney",
-            "note": "students.mq.edu.au"
+            "start": "11:31",
+            "title": "Postgraduate Study - Study Options | MQ Sydney"
           },
           {
-            "start": "11:37",
+            "cat": "research",
             "end": "11:38",
-            "cat": "research",
+            "note": "openreview.net",
             "src": "macos",
-            "title": "30218_Chain_of_Thought_Control.pdf",
-            "note": "openreview.net"
+            "start": "11:37",
+            "title": "30218_Chain_of_Thought_Control.pdf"
           },
           {
-            "start": "11:39",
+            "cat": "research",
             "end": "11:41",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Controllable Chains of Thought Can Reveal Less, Even Without",
-            "note": "arxiv.org"
+            "start": "11:39",
+            "title": "Controllable Chains of Thought Can Reveal Less, Even Without"
           },
           {
-            "start": "11:43",
+            "cat": "writing",
             "end": "11:46",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "11:43",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "11:52",
+            "cat": "writing",
             "end": "11:55",
-            "cat": "writing",
+            "note": "overleaf.com",
             "src": "macos",
-            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
-            "note": "overleaf.com"
+            "start": "11:52",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
           },
           {
-            "start": "12:07",
+            "cat": "meeting",
             "end": "12:10",
-            "cat": "meeting",
+            "note": "macquarie.zoom.us",
             "src": "macos",
-            "title": "Join from Zoom Workplace app - Zoom",
-            "note": "macquarie.zoom.us"
+            "start": "12:07",
+            "title": "Join from Zoom Workplace app - Zoom"
           },
           {
-            "start": "12:10",
+            "cat": "writing",
             "end": "12:19",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "12:10",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "12:19",
+            "cat": "writing",
             "end": "12:22",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "12:19",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "12:22",
+            "cat": "writing",
             "end": "12:23",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "12:22",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "12:23",
+            "cat": "writing",
             "end": "12:25",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "12:23",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "12:26",
+            "cat": "writing",
             "end": "12:28",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "12:26",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "12:28",
+            "cat": "writing",
             "end": "12:31",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "12:28",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "12:31",
+            "cat": "research",
             "end": "12:41",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "HiL-Bench (Human-in-Loop Benchmark): Do Agents Know When to ",
-            "note": "arxiv.org"
+            "start": "12:31",
+            "title": "HiL-Bench (Human-in-Loop Benchmark): Do Agents Know When to "
           },
           {
-            "start": "12:41",
+            "cat": "writing",
             "end": "12:42",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "12:41",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "12:43",
+            "cat": "writing",
             "end": "12:46",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "12:43",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "12:47",
+            "cat": "writing",
             "end": "12:50",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "12:47",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "12:50",
+            "cat": "writing",
             "end": "12:52",
-            "cat": "writing",
+            "note": "docs.google.com",
             "src": "macos",
-            "title": "Agents - Google Slides",
-            "note": "docs.google.com"
+            "start": "12:50",
+            "title": "Agents - Google Slides"
           },
           {
-            "start": "12:52",
-            "end": "12:53",
             "cat": "meeting",
+            "end": "12:53",
+            "note": "us.zoom.xos",
             "src": "macos",
-            "title": "xos",
-            "note": "us.zoom.xos"
+            "start": "12:52",
+            "title": "xos"
           },
           {
-            "start": "13:12",
+            "cat": "personal",
             "end": "13:15",
-            "cat": "personal",
+            "note": "x.com",
             "src": "macos",
-            "title": "主页 / X",
-            "note": "x.com"
+            "start": "13:12",
+            "title": "主页 / X"
           },
           {
-            "start": "14:25",
+            "cat": "personal",
             "end": "14:32",
-            "cat": "personal",
+            "note": "x.com",
             "src": "macos",
-            "title": "X 上的 Kyle_13 (烹饪版)👨‍🍳：“你不一定知道的 Ashley 超现实人生。 23 岁生下第一个孩子，25 ",
-            "note": "x.com"
+            "start": "14:25",
+            "title": "X 上的 Kyle_13 (烹饪版)👨‍🍳：“你不一定知道的 Ashley 超现实人生。 23 岁生下第一个孩子，25 "
           },
           {
-            "start": "14:32",
+            "cat": "admin",
             "end": "14:34",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Gifts to come bearing - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "14:32",
+            "title": "Gifts to come bearing - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "14:39",
+            "cat": "admin",
             "end": "14:40",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Gifts to come bearing - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "14:39",
+            "title": "Gifts to come bearing - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "14:40",
+            "cat": "admin",
             "end": "15:23",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-            "note": "sport.mq.edu.au"
+            "start": "14:40",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
           },
           {
-            "start": "15:23",
+            "cat": "research",
             "end": "15:30",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Levels of Autonomy for AI Agents",
-            "note": "arxiv.org"
+            "start": "15:23",
+            "title": "Levels of Autonomy for AI Agents"
           },
           {
-            "start": "15:30",
-            "end": "15:40",
             "cat": "writing",
+            "end": "15:40",
+            "note": "overleaf.com",
             "src": "macos",
-            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
-            "note": "overleaf.com"
+            "start": "15:30",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
           },
           {
-            "start": "15:43",
+            "cat": "research",
             "end": "15:44",
-            "cat": "research",
+            "note": "aclanthology.org",
             "src": "macos",
-            "title": "aclanthology.org",
-            "note": "aclanthology.org"
+            "start": "15:43",
+            "title": "aclanthology.org"
           },
           {
-            "start": "15:47",
+            "cat": "research",
             "end": "16:11",
-            "cat": "research",
+            "note": "aclanthology.org",
             "src": "macos",
-            "title": "aclanthology.org",
-            "note": "aclanthology.org"
+            "start": "15:47",
+            "title": "aclanthology.org"
           },
           {
-            "start": "16:12",
+            "cat": "research",
             "end": "16:13",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "2404.12494v3.pdf",
-            "note": "arxiv.org"
+            "start": "16:12",
+            "title": "2404.12494v3.pdf"
           },
           {
-            "start": "16:13",
+            "cat": "research",
             "end": "16:14",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "GDPval: Evaluating AI Model Performance on Real-World Econom",
-            "note": "arxiv.org"
+            "start": "16:13",
+            "title": "GDPval: Evaluating AI Model Performance on Real-World Econom"
           },
           {
-            "start": "16:14",
+            "cat": "research",
             "end": "16:19",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Beyond Correctness: Resolving Underspecification in Agentic ",
-            "note": "arxiv.org"
+            "start": "16:14",
+            "title": "Beyond Correctness: Resolving Underspecification in Agentic "
           },
           {
-            "start": "16:19",
+            "cat": "research",
             "end": "16:42",
-            "cat": "research",
+            "note": "aclanthology.org",
             "src": "macos",
-            "title": "2026.findings-emnlp.15.pdf",
-            "note": "aclanthology.org"
+            "start": "16:19",
+            "title": "2026.findings-emnlp.15.pdf"
           },
           {
-            "start": "17:03",
+            "cat": "research",
             "end": "17:07",
-            "cat": "research",
+            "note": "aclanthology.org",
             "src": "macos",
-            "title": "2026.findings-emnlp.15.pdf",
-            "note": "aclanthology.org"
+            "start": "17:03",
+            "title": "2026.findings-emnlp.15.pdf"
           },
           {
-            "start": "17:12",
-            "end": "17:14",
             "cat": "coding",
+            "end": "17:14",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "17:12",
+            "title": "codex"
           }
         ],
+        "key": "2026-12-14",
         "logged": 202,
-        "real": 138,
-        "deep": 138,
         "ratio": 0.6836435089490738,
+        "real": 138,
         "stats": {
           "contextSwitches": 16,
-          "tabsOpened": 0,
+          "justOneMoreThing": 1,
           "longestFocus": "1h 18m",
-          "justOneMoreThing": 1
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
         "key": "2026-12-15",
@@ -113719,43 +113719,203 @@
         "weekend": false,
         "dateShort": "Tue, Dec 15",
         "dateLong": "Tuesday, December 15",
-        "dayStart": "10:09",
-        "dayEnd": "10:39",
+        "dayStart": "10:33",
+        "dayEnd": "16:54",
         "events": [
           {
-            "start": "10:09",
-            "end": "10:15",
-            "cat": "writing",
-            "src": "local",
-            "title": "2026-12-15-meet-skydive.md",
-            "note": "4 hits"
-          },
-          {
-            "start": "10:18",
-            "end": "10:19",
-            "cat": "coding",
-            "src": "local",
-            "title": "eval_two_stage.py",
-            "note": "1 hit"
-          },
-          {
-            "start": "10:19",
-            "end": "10:39",
+            "start": "10:33",
+            "end": "10:41",
             "cat": "admin",
-            "src": "chrome",
-            "title": "Google AI Studio",
-            "note": "google.com"
+            "src": "macos",
+            "title": "Small model edits can remove AI refusal behavior, but a trai",
+            "note": "microsoft.com"
+          },
+          {
+            "start": "10:52",
+            "end": "10:54",
+            "cat": "research",
+            "src": "macos",
+            "title": "FABLoc: Forward Alarm Triggering and Backward Error Localiza",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "10:54",
+            "end": "10:56",
+            "cat": "research",
+            "src": "macos",
+            "title": "Flag or Proceed – Investigating When AI Agents Reach Out to ",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "10:56",
+            "end": "11:01",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "11:01",
+            "end": "11:15",
+            "cat": "research",
+            "src": "macos",
+            "title": "Flag or Proceed – Investigating When AI Agents Reach Out to ",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "13:40",
+            "end": "13:43",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "14:03",
+            "end": "14:05",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "14:05",
+            "end": "14:08",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(2) CMU AI Agents 2026: 15. Orchestration and Monitoring - Y",
+            "note": "youtube.com"
+          },
+          {
+            "start": "14:10",
+            "end": "14:24",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "14:27",
+            "end": "14:33",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "14:33",
+            "end": "14:40",
+            "cat": "admin",
+            "src": "macos",
+            "title": "slackmacgap",
+            "note": "com.tinyspeck.slackmacgap"
+          },
+          {
+            "start": "14:40",
+            "end": "14:44",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "14:44",
+            "end": "14:57",
+            "cat": "admin",
+            "src": "macos",
+            "title": "slackmacgap",
+            "note": "com.tinyspeck.slackmacgap"
+          },
+          {
+            "start": "15:04",
+            "end": "15:12",
+            "cat": "admin",
+            "src": "macos",
+            "title": "slackmacgap",
+            "note": "com.tinyspeck.slackmacgap"
+          },
+          {
+            "start": "15:19",
+            "end": "15:22",
+            "cat": "admin",
+            "src": "macos",
+            "title": "slackmacgap",
+            "note": "com.tinyspeck.slackmacgap"
+          },
+          {
+            "start": "15:23",
+            "end": "15:26",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "15:32",
+            "end": "15:37",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "15:37",
+            "end": "15:41",
+            "cat": "personal",
+            "src": "macos",
+            "title": "My Moshtix",
+            "note": "my.moshtix.com.au"
+          },
+          {
+            "start": "15:45",
+            "end": "15:48",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,633) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "16:08",
+            "end": "16:10",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Activity | OpenRouter",
+            "note": "openrouter.ai"
+          },
+          {
+            "start": "16:45",
+            "end": "16:49",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Excel",
+            "note": "com.microsoft.Excel"
+          },
+          {
+            "start": "16:49",
+            "end": "16:51",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Activity | OpenRouter",
+            "note": "openrouter.ai"
+          },
+          {
+            "start": "16:51",
+            "end": "16:54",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Excel",
+            "note": "com.microsoft.Excel"
           }
         ],
-        "logged": 27,
-        "real": 7,
-        "deep": 7,
-        "ratio": 0.2676690469584324,
+        "logged": 120,
+        "real": 63,
+        "deep": 63,
+        "ratio": 0.5251473104913484,
         "stats": {
-          "contextSwitches": 2,
-          "tabsOpened": 3,
-          "longestFocus": "7m",
-          "justOneMoreThing": 0
+          "contextSwitches": 16,
+          "tabsOpened": 0,
+          "longestFocus": "27m",
+          "justOneMoreThing": 3
         }
       },
       {
@@ -113765,18 +113925,43 @@
         "weekend": false,
         "dateShort": "Wed, Dec 16",
         "dateLong": "Wednesday, December 16",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "10:14",
+        "dayEnd": "10:23",
+        "events": [
+          {
+            "start": "10:14",
+            "end": "10:18",
+            "cat": "writing",
+            "src": "local",
+            "title": "2026-12-16-lyria-4-evolving-music-generation-into-co-product",
+            "note": "12 hits"
+          },
+          {
+            "start": "10:18",
+            "end": "10:21",
+            "cat": "admin",
+            "src": "chrome",
+            "title": "Google Translate",
+            "note": "translate.google.com"
+          },
+          {
+            "start": "10:21",
+            "end": "10:23",
+            "cat": "writing",
+            "src": "local",
+            "title": "2026-12-16-lyria-4-evolving-music-generation-into-co-product",
+            "note": "12 hits"
+          }
+        ],
+        "logged": 10,
+        "real": 6,
+        "deep": 6,
+        "ratio": 0.6178442509913595,
         "stats": {
-          "contextSwitches": 0,
-          "tabsOpened": 0,
-          "longestFocus": "0m",
-          "justOneMoreThing": 0
+          "contextSwitches": 2,
+          "tabsOpened": 3,
+          "longestFocus": "4m",
+          "justOneMoreThing": 1
         }
       },
       {
@@ -117983,338 +118168,338 @@
       "weekend": true
     },
     {
-      "key": "2026-12-14",
-      "dayNum": 14,
-      "dow": 1,
-      "weekend": false,
-      "dateShort": "Mon, Dec 14",
       "dateLong": "Monday, December 14",
-      "dayStart": "09:38",
+      "dateShort": "Mon, Dec 14",
       "dayEnd": "17:14",
+      "dayNum": 14,
+      "dayStart": "09:38",
+      "deep": 138,
+      "dow": 1,
       "events": [
         {
-          "start": "09:38",
+          "cat": "coding",
           "end": "09:39",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "09:38",
+          "title": "codex"
         },
         {
-          "start": "10:12",
+          "cat": "admin",
           "end": "10:13",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-          "note": "sport.mq.edu.au"
+          "start": "10:12",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
         },
         {
-          "start": "10:17",
+          "cat": "coding",
           "end": "10:19",
-          "cat": "coding",
+          "note": "openrouter.ai",
           "src": "macos",
-          "title": "Credits | OpenRouter",
-          "note": "openrouter.ai"
+          "start": "10:17",
+          "title": "Credits | OpenRouter"
         },
         {
-          "start": "10:40",
+          "cat": "coding",
           "end": "10:44",
-          "cat": "coding",
+          "note": "github.com",
           "src": "macos",
-          "title": "ml-explore/mlx-lm: Run LLMs with MLX",
-          "note": "github.com"
+          "start": "10:40",
+          "title": "ml-explore/mlx-lm: Run LLMs with MLX"
         },
         {
-          "start": "11:20",
+          "cat": "admin",
           "end": "11:24",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "11:20",
+          "title": "Outlook"
         },
         {
-          "start": "11:24",
+          "cat": "admin",
           "end": "11:27",
-          "cat": "admin",
+          "note": "login.microsoftonline.com",
           "src": "macos",
-          "title": "Sign in to your account",
-          "note": "login.microsoftonline.com"
+          "start": "11:24",
+          "title": "Sign in to your account"
         },
         {
-          "start": "11:31",
+          "cat": "admin",
           "end": "11:32",
-          "cat": "admin",
+          "note": "students.mq.edu.au",
           "src": "macos",
-          "title": "Postgraduate Study - Study Options | MQ Sydney",
-          "note": "students.mq.edu.au"
+          "start": "11:31",
+          "title": "Postgraduate Study - Study Options | MQ Sydney"
         },
         {
-          "start": "11:37",
+          "cat": "research",
           "end": "11:38",
-          "cat": "research",
+          "note": "openreview.net",
           "src": "macos",
-          "title": "30218_Chain_of_Thought_Control.pdf",
-          "note": "openreview.net"
+          "start": "11:37",
+          "title": "30218_Chain_of_Thought_Control.pdf"
         },
         {
-          "start": "11:39",
+          "cat": "research",
           "end": "11:41",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Controllable Chains of Thought Can Reveal Less, Even Without",
-          "note": "arxiv.org"
+          "start": "11:39",
+          "title": "Controllable Chains of Thought Can Reveal Less, Even Without"
         },
         {
-          "start": "11:43",
+          "cat": "writing",
           "end": "11:46",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "11:43",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "11:52",
+          "cat": "writing",
           "end": "11:55",
-          "cat": "writing",
+          "note": "overleaf.com",
           "src": "macos",
-          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
-          "note": "overleaf.com"
+          "start": "11:52",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
         },
         {
-          "start": "12:07",
+          "cat": "meeting",
           "end": "12:10",
-          "cat": "meeting",
+          "note": "macquarie.zoom.us",
           "src": "macos",
-          "title": "Join from Zoom Workplace app - Zoom",
-          "note": "macquarie.zoom.us"
+          "start": "12:07",
+          "title": "Join from Zoom Workplace app - Zoom"
         },
         {
-          "start": "12:10",
+          "cat": "writing",
           "end": "12:19",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "12:10",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "12:19",
+          "cat": "writing",
           "end": "12:22",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "12:19",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "12:22",
+          "cat": "writing",
           "end": "12:23",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "12:22",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "12:23",
+          "cat": "writing",
           "end": "12:25",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "12:23",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "12:26",
+          "cat": "writing",
           "end": "12:28",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "12:26",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "12:28",
+          "cat": "writing",
           "end": "12:31",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "12:28",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "12:31",
+          "cat": "research",
           "end": "12:41",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "HiL-Bench (Human-in-Loop Benchmark): Do Agents Know When to ",
-          "note": "arxiv.org"
+          "start": "12:31",
+          "title": "HiL-Bench (Human-in-Loop Benchmark): Do Agents Know When to "
         },
         {
-          "start": "12:41",
+          "cat": "writing",
           "end": "12:42",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "12:41",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "12:43",
+          "cat": "writing",
           "end": "12:46",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "12:43",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "12:47",
+          "cat": "writing",
           "end": "12:50",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "12:47",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "12:50",
+          "cat": "writing",
           "end": "12:52",
-          "cat": "writing",
+          "note": "docs.google.com",
           "src": "macos",
-          "title": "Agents - Google Slides",
-          "note": "docs.google.com"
+          "start": "12:50",
+          "title": "Agents - Google Slides"
         },
         {
-          "start": "12:52",
-          "end": "12:53",
           "cat": "meeting",
+          "end": "12:53",
+          "note": "us.zoom.xos",
           "src": "macos",
-          "title": "xos",
-          "note": "us.zoom.xos"
+          "start": "12:52",
+          "title": "xos"
         },
         {
-          "start": "13:12",
+          "cat": "personal",
           "end": "13:15",
-          "cat": "personal",
+          "note": "x.com",
           "src": "macos",
-          "title": "主页 / X",
-          "note": "x.com"
+          "start": "13:12",
+          "title": "主页 / X"
         },
         {
-          "start": "14:25",
+          "cat": "personal",
           "end": "14:32",
-          "cat": "personal",
+          "note": "x.com",
           "src": "macos",
-          "title": "X 上的 Kyle_13 (烹饪版)👨‍🍳：“你不一定知道的 Ashley 超现实人生。 23 岁生下第一个孩子，25 ",
-          "note": "x.com"
+          "start": "14:25",
+          "title": "X 上的 Kyle_13 (烹饪版)👨‍🍳：“你不一定知道的 Ashley 超现实人生。 23 岁生下第一个孩子，25 "
         },
         {
-          "start": "14:32",
+          "cat": "admin",
           "end": "14:34",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Gifts to come bearing - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "14:32",
+          "title": "Gifts to come bearing - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "14:39",
+          "cat": "admin",
           "end": "14:40",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Gifts to come bearing - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "14:39",
+          "title": "Gifts to come bearing - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "14:40",
+          "cat": "admin",
           "end": "15:23",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-          "note": "sport.mq.edu.au"
+          "start": "14:40",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
         },
         {
-          "start": "15:23",
+          "cat": "research",
           "end": "15:30",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Levels of Autonomy for AI Agents",
-          "note": "arxiv.org"
+          "start": "15:23",
+          "title": "Levels of Autonomy for AI Agents"
         },
         {
-          "start": "15:30",
-          "end": "15:40",
           "cat": "writing",
+          "end": "15:40",
+          "note": "overleaf.com",
           "src": "macos",
-          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
-          "note": "overleaf.com"
+          "start": "15:30",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
         },
         {
-          "start": "15:43",
+          "cat": "research",
           "end": "15:44",
-          "cat": "research",
+          "note": "aclanthology.org",
           "src": "macos",
-          "title": "aclanthology.org",
-          "note": "aclanthology.org"
+          "start": "15:43",
+          "title": "aclanthology.org"
         },
         {
-          "start": "15:47",
+          "cat": "research",
           "end": "16:11",
-          "cat": "research",
+          "note": "aclanthology.org",
           "src": "macos",
-          "title": "aclanthology.org",
-          "note": "aclanthology.org"
+          "start": "15:47",
+          "title": "aclanthology.org"
         },
         {
-          "start": "16:12",
+          "cat": "research",
           "end": "16:13",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "2404.12494v3.pdf",
-          "note": "arxiv.org"
+          "start": "16:12",
+          "title": "2404.12494v3.pdf"
         },
         {
-          "start": "16:13",
+          "cat": "research",
           "end": "16:14",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "GDPval: Evaluating AI Model Performance on Real-World Econom",
-          "note": "arxiv.org"
+          "start": "16:13",
+          "title": "GDPval: Evaluating AI Model Performance on Real-World Econom"
         },
         {
-          "start": "16:14",
+          "cat": "research",
           "end": "16:19",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Beyond Correctness: Resolving Underspecification in Agentic ",
-          "note": "arxiv.org"
+          "start": "16:14",
+          "title": "Beyond Correctness: Resolving Underspecification in Agentic "
         },
         {
-          "start": "16:19",
+          "cat": "research",
           "end": "16:42",
-          "cat": "research",
+          "note": "aclanthology.org",
           "src": "macos",
-          "title": "2026.findings-emnlp.15.pdf",
-          "note": "aclanthology.org"
+          "start": "16:19",
+          "title": "2026.findings-emnlp.15.pdf"
         },
         {
-          "start": "17:03",
+          "cat": "research",
           "end": "17:07",
-          "cat": "research",
+          "note": "aclanthology.org",
           "src": "macos",
-          "title": "2026.findings-emnlp.15.pdf",
-          "note": "aclanthology.org"
+          "start": "17:03",
+          "title": "2026.findings-emnlp.15.pdf"
         },
         {
-          "start": "17:12",
-          "end": "17:14",
           "cat": "coding",
+          "end": "17:14",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "17:12",
+          "title": "codex"
         }
       ],
+      "key": "2026-12-14",
       "logged": 202,
-      "real": 138,
-      "deep": 138,
       "ratio": 0.6836435089490738,
+      "real": 138,
       "stats": {
         "contextSwitches": 16,
-        "tabsOpened": 0,
+        "justOneMoreThing": 1,
         "longestFocus": "1h 18m",
-        "justOneMoreThing": 1
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
       "key": "2026-12-15",
@@ -118323,43 +118508,203 @@
       "weekend": false,
       "dateShort": "Tue, Dec 15",
       "dateLong": "Tuesday, December 15",
-      "dayStart": "10:09",
-      "dayEnd": "10:39",
+      "dayStart": "10:33",
+      "dayEnd": "16:54",
       "events": [
         {
-          "start": "10:09",
-          "end": "10:15",
-          "cat": "writing",
-          "src": "local",
-          "title": "2026-12-15-meet-skydive.md",
-          "note": "4 hits"
-        },
-        {
-          "start": "10:18",
-          "end": "10:19",
-          "cat": "coding",
-          "src": "local",
-          "title": "eval_two_stage.py",
-          "note": "1 hit"
-        },
-        {
-          "start": "10:19",
-          "end": "10:39",
+          "start": "10:33",
+          "end": "10:41",
           "cat": "admin",
-          "src": "chrome",
-          "title": "Google AI Studio",
-          "note": "google.com"
+          "src": "macos",
+          "title": "Small model edits can remove AI refusal behavior, but a trai",
+          "note": "microsoft.com"
+        },
+        {
+          "start": "10:52",
+          "end": "10:54",
+          "cat": "research",
+          "src": "macos",
+          "title": "FABLoc: Forward Alarm Triggering and Backward Error Localiza",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "10:54",
+          "end": "10:56",
+          "cat": "research",
+          "src": "macos",
+          "title": "Flag or Proceed – Investigating When AI Agents Reach Out to ",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "10:56",
+          "end": "11:01",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "11:01",
+          "end": "11:15",
+          "cat": "research",
+          "src": "macos",
+          "title": "Flag or Proceed – Investigating When AI Agents Reach Out to ",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "13:40",
+          "end": "13:43",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "14:03",
+          "end": "14:05",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "14:05",
+          "end": "14:08",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(2) CMU AI Agents 2026: 15. Orchestration and Monitoring - Y",
+          "note": "youtube.com"
+        },
+        {
+          "start": "14:10",
+          "end": "14:24",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "14:27",
+          "end": "14:33",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "14:33",
+          "end": "14:40",
+          "cat": "admin",
+          "src": "macos",
+          "title": "slackmacgap",
+          "note": "com.tinyspeck.slackmacgap"
+        },
+        {
+          "start": "14:40",
+          "end": "14:44",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "14:44",
+          "end": "14:57",
+          "cat": "admin",
+          "src": "macos",
+          "title": "slackmacgap",
+          "note": "com.tinyspeck.slackmacgap"
+        },
+        {
+          "start": "15:04",
+          "end": "15:12",
+          "cat": "admin",
+          "src": "macos",
+          "title": "slackmacgap",
+          "note": "com.tinyspeck.slackmacgap"
+        },
+        {
+          "start": "15:19",
+          "end": "15:22",
+          "cat": "admin",
+          "src": "macos",
+          "title": "slackmacgap",
+          "note": "com.tinyspeck.slackmacgap"
+        },
+        {
+          "start": "15:23",
+          "end": "15:26",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "15:32",
+          "end": "15:37",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "15:37",
+          "end": "15:41",
+          "cat": "personal",
+          "src": "macos",
+          "title": "My Moshtix",
+          "note": "my.moshtix.com.au"
+        },
+        {
+          "start": "15:45",
+          "end": "15:48",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,633) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "16:08",
+          "end": "16:10",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Activity | OpenRouter",
+          "note": "openrouter.ai"
+        },
+        {
+          "start": "16:45",
+          "end": "16:49",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Excel",
+          "note": "com.microsoft.Excel"
+        },
+        {
+          "start": "16:49",
+          "end": "16:51",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Activity | OpenRouter",
+          "note": "openrouter.ai"
+        },
+        {
+          "start": "16:51",
+          "end": "16:54",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Excel",
+          "note": "com.microsoft.Excel"
         }
       ],
-      "logged": 27,
-      "real": 7,
-      "deep": 7,
-      "ratio": 0.2676690469584324,
+      "logged": 120,
+      "real": 63,
+      "deep": 63,
+      "ratio": 0.5251473104913484,
       "stats": {
-        "contextSwitches": 2,
-        "tabsOpened": 3,
-        "longestFocus": "7m",
-        "justOneMoreThing": 0
+        "contextSwitches": 16,
+        "tabsOpened": 0,
+        "longestFocus": "27m",
+        "justOneMoreThing": 3
       }
     },
     {
@@ -118369,18 +118714,43 @@
       "weekend": false,
       "dateShort": "Wed, Dec 16",
       "dateLong": "Wednesday, December 16",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "10:14",
+      "dayEnd": "10:23",
+      "events": [
+        {
+          "start": "10:14",
+          "end": "10:18",
+          "cat": "writing",
+          "src": "local",
+          "title": "2026-12-16-lyria-4-evolving-music-generation-into-co-product",
+          "note": "12 hits"
+        },
+        {
+          "start": "10:18",
+          "end": "10:21",
+          "cat": "admin",
+          "src": "chrome",
+          "title": "Google Translate",
+          "note": "translate.google.com"
+        },
+        {
+          "start": "10:21",
+          "end": "10:23",
+          "cat": "writing",
+          "src": "local",
+          "title": "2026-12-16-lyria-4-evolving-music-generation-into-co-product",
+          "note": "12 hits"
+        }
+      ],
+      "logged": 10,
+      "real": 6,
+      "deep": 6,
+      "ratio": 0.6178442509913595,
       "stats": {
-        "contextSwitches": 0,
-        "tabsOpened": 0,
-        "longestFocus": "0m",
-        "justOneMoreThing": 0
+        "contextSwitches": 2,
+        "tabsOpened": 3,
+        "longestFocus": "4m",
+        "justOneMoreThing": 1
       }
     },
     {
