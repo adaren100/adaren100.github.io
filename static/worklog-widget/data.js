@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-17T10:20:26+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-18T10:20:24+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -113919,306 +113919,306 @@
         "weekend": false
       },
       {
-        "key": "2026-12-16",
-        "dayNum": 16,
-        "dow": 3,
-        "weekend": false,
-        "dateShort": "Wed, Dec 16",
         "dateLong": "Wednesday, December 16",
-        "dayStart": "10:16",
+        "dateShort": "Wed, Dec 16",
         "dayEnd": "22:48",
+        "dayNum": 16,
+        "dayStart": "10:16",
+        "deep": 139,
+        "dow": 3,
         "events": [
           {
-            "start": "10:16",
+            "cat": "admin",
             "end": "10:20",
-            "cat": "admin",
+            "note": "com.tinyspeck.slackmacgap",
             "src": "macos",
-            "title": "slackmacgap",
-            "note": "com.tinyspeck.slackmacgap"
+            "start": "10:16",
+            "title": "slackmacgap"
           },
           {
-            "start": "10:48",
+            "cat": "admin",
             "end": "10:51",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,641) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "10:48",
+            "title": "Inbox (3,641) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "10:54",
+            "cat": "admin",
             "end": "11:00",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,641) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "10:54",
+            "title": "Inbox (3,641) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "11:01",
+            "cat": "coding",
             "end": "11:02",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "11:01",
+            "title": "codex"
           },
           {
-            "start": "11:04",
+            "cat": "coding",
             "end": "11:07",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "11:04",
+            "title": "codex"
           },
           {
-            "start": "11:13",
+            "cat": "coding",
             "end": "11:17",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "11:13",
+            "title": "codex"
           },
           {
-            "start": "11:20",
+            "cat": "admin",
             "end": "11:21",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,641) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "11:20",
+            "title": "Inbox (3,641) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "11:21",
+            "cat": "coding",
             "end": "11:28",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "11:21",
+            "title": "codex"
           },
           {
-            "start": "11:28",
+            "cat": "coding",
             "end": "11:30",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "11:28",
+            "title": "codex"
           },
           {
-            "start": "11:34",
+            "cat": "coding",
             "end": "11:38",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "11:34",
+            "title": "codex"
           },
           {
-            "start": "11:38",
+            "cat": "coding",
             "end": "11:40",
-            "cat": "coding",
+            "note": "avdravid.github.io",
             "src": "macos",
-            "title": "Scaling Laws for Rosetta Neurons: Universality, Superpositio",
-            "note": "avdravid.github.io"
+            "start": "11:38",
+            "title": "Scaling Laws for Rosetta Neurons: Universality, Superpositio"
           },
           {
-            "start": "11:44",
+            "cat": "coding",
             "end": "11:48",
-            "cat": "coding",
+            "note": "avdravid.github.io",
             "src": "macos",
-            "title": "Scaling Laws for Rosetta Neurons: Universality, Superpositio",
-            "note": "avdravid.github.io"
+            "start": "11:44",
+            "title": "Scaling Laws for Rosetta Neurons: Universality, Superpositio"
           },
           {
-            "start": "11:52",
+            "cat": "coding",
             "end": "11:56",
-            "cat": "coding",
+            "note": "avdravid.github.io",
             "src": "macos",
-            "title": "Scaling Laws for Rosetta Neurons: Universality, Superpositio",
-            "note": "avdravid.github.io"
+            "start": "11:52",
+            "title": "Scaling Laws for Rosetta Neurons: Universality, Superpositio"
           },
           {
-            "start": "11:56",
+            "cat": "admin",
             "end": "11:58",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "11:56",
+            "title": "Outlook"
           },
           {
-            "start": "11:58",
+            "cat": "coding",
             "end": "12:03",
-            "cat": "coding",
+            "note": "apps.powerapps.com",
             "src": "macos",
-            "title": "FSE Teaching Associate EOI - Power Apps",
-            "note": "apps.powerapps.com"
+            "start": "11:58",
+            "title": "FSE Teaching Associate EOI - Power Apps"
           },
           {
-            "start": "12:03",
+            "cat": "research",
             "end": "12:07",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "$\\tau^2$-Bench: Evaluating Conversational Agents in a Dual-C",
-            "note": "arxiv.org"
+            "start": "12:03",
+            "title": "$\\tau^2$-Bench: Evaluating Conversational Agents in a Dual-C"
           },
           {
-            "start": "12:08",
+            "cat": "research",
             "end": "12:12",
-            "cat": "research",
+            "note": "openai.com",
             "src": "macos",
-            "title": "Introducing SWE-bench Verified | OpenAI",
-            "note": "openai.com"
+            "start": "12:08",
+            "title": "Introducing SWE-bench Verified | OpenAI"
           },
           {
-            "start": "13:08",
+            "cat": "admin",
             "end": "13:11",
-            "cat": "admin",
+            "note": "com.tinyspeck.slackmacgap",
             "src": "macos",
-            "title": "slackmacgap",
-            "note": "com.tinyspeck.slackmacgap"
+            "start": "13:08",
+            "title": "slackmacgap"
           },
           {
-            "start": "13:11",
+            "cat": "research",
             "end": "13:47",
-            "cat": "research",
+            "note": "huggingface.co",
             "src": "macos",
-            "title": "princeton-nlp/SWE-bench_Verified · Datasets at Hugging Face",
-            "note": "huggingface.co"
+            "start": "13:11",
+            "title": "princeton-nlp/SWE-bench_Verified · Datasets at Hugging Face"
           },
           {
-            "start": "13:48",
+            "cat": "coding",
             "end": "13:49",
-            "cat": "coding",
+            "note": "openrouter.ai",
             "src": "macos",
-            "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute",
-            "note": "openrouter.ai"
+            "start": "13:48",
+            "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute"
           },
           {
-            "start": "13:50",
+            "cat": "personal",
             "end": "14:25",
-            "cat": "personal",
+            "note": "tripview.com.au",
             "src": "macos",
-            "title": "TripView",
-            "note": "tripview.com.au"
+            "start": "13:50",
+            "title": "TripView"
           },
           {
-            "start": "14:36",
+            "cat": "personal",
             "end": "14:43",
-            "cat": "personal",
+            "note": "tripview.com.au",
             "src": "macos",
-            "title": "TripView",
-            "note": "tripview.com.au"
+            "start": "14:36",
+            "title": "TripView"
           },
           {
-            "start": "14:48",
+            "cat": "personal",
             "end": "14:50",
-            "cat": "personal",
+            "note": "tripview.com.au",
             "src": "macos",
-            "title": "TripView",
-            "note": "tripview.com.au"
+            "start": "14:48",
+            "title": "TripView"
           },
           {
-            "start": "15:04",
+            "cat": "admin",
             "end": "15:15",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-            "note": "sport.mq.edu.au"
+            "start": "15:04",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
           },
           {
-            "start": "15:27",
+            "cat": "admin",
             "end": "15:31",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-            "note": "sport.mq.edu.au"
+            "start": "15:27",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
           },
           {
-            "start": "15:32",
+            "cat": "research",
             "end": "15:34",
-            "cat": "research",
+            "note": "huggingface.co",
             "src": "macos",
-            "title": "princeton-nlp/SWE-bench_Verified · Datasets at Hugging Face",
-            "note": "huggingface.co"
+            "start": "15:32",
+            "title": "princeton-nlp/SWE-bench_Verified · Datasets at Hugging Face"
           },
           {
-            "start": "15:38",
+            "cat": "research",
             "end": "15:39",
-            "cat": "research",
+            "note": "huggingface.co",
             "src": "macos",
-            "title": "princeton-nlp/SWE-bench_Verified · Datasets at Hugging Face",
-            "note": "huggingface.co"
+            "start": "15:38",
+            "title": "princeton-nlp/SWE-bench_Verified · Datasets at Hugging Face"
           },
           {
-            "start": "15:39",
+            "cat": "coding",
             "end": "15:42",
-            "cat": "coding",
+            "note": "openrouter.ai",
             "src": "macos",
-            "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute",
-            "note": "openrouter.ai"
+            "start": "15:39",
+            "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute"
           },
           {
-            "start": "15:47",
+            "cat": "coding",
             "end": "16:08",
-            "cat": "coding",
+            "note": "openrouter.ai",
             "src": "macos",
-            "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute",
-            "note": "openrouter.ai"
+            "start": "15:47",
+            "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute"
           },
           {
-            "start": "16:14",
+            "cat": "coding",
             "end": "16:22",
-            "cat": "coding",
+            "note": "openrouter.ai",
             "src": "macos",
-            "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute",
-            "note": "openrouter.ai"
+            "start": "16:14",
+            "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute"
           },
           {
-            "start": "16:22",
+            "cat": "coding",
             "end": "16:29",
-            "cat": "coding",
+            "note": "openrouter.ai",
             "src": "macos",
-            "title": "Activity | OpenRouter",
-            "note": "openrouter.ai"
+            "start": "16:22",
+            "title": "Activity | OpenRouter"
           },
           {
-            "start": "16:41",
+            "cat": "coding",
             "end": "16:53",
-            "cat": "coding",
+            "note": "openrouter.ai",
             "src": "macos",
-            "title": "Activity | OpenRouter",
-            "note": "openrouter.ai"
+            "start": "16:41",
+            "title": "Activity | OpenRouter"
           },
           {
-            "start": "16:57",
+            "cat": "admin",
             "end": "17:07",
-            "cat": "admin",
+            "note": "mq.okta.com",
             "src": "macos",
-            "title": "Macquarie University - Sign In",
-            "note": "mq.okta.com"
+            "start": "16:57",
+            "title": "Macquarie University - Sign In"
           },
           {
-            "start": "22:24",
-            "end": "22:26",
             "cat": "coding",
+            "end": "22:26",
+            "note": "openrouter.ai",
             "src": "macos",
-            "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute",
-            "note": "openrouter.ai"
+            "start": "22:24",
+            "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute"
           },
           {
-            "start": "22:46",
-            "end": "22:48",
             "cat": "admin",
+            "end": "22:48",
+            "note": "one.google.com",
             "src": "macos",
-            "title": "Google One Plans",
-            "note": "one.google.com"
+            "start": "22:46",
+            "title": "Google One Plans"
           }
         ],
+        "key": "2026-12-16",
         "logged": 230,
-        "real": 139,
-        "deep": 139,
         "ratio": 0.6029402672360259,
+        "real": 139,
         "stats": {
           "contextSwitches": 16,
-          "tabsOpened": 0,
+          "justOneMoreThing": 3,
           "longestFocus": "54m",
-          "justOneMoreThing": 3
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
         "key": "2026-12-17",
@@ -114228,7 +114228,7 @@
         "dateShort": "Thu, Dec 17",
         "dateLong": "Thursday, December 17",
         "dayStart": "10:15",
-        "dayEnd": "10:17",
+        "dayEnd": "20:33",
         "events": [
           {
             "start": "10:15",
@@ -114237,17 +114237,385 @@
             "src": "macos",
             "title": "codex",
             "note": "com.openai.codex"
+          },
+          {
+            "start": "10:17",
+            "end": "10:28",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "10:30",
+            "end": "10:33",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "10:43",
+            "end": "10:46",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "10:50",
+            "end": "11:00",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "11:00",
+            "end": "11:26",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "627 hits"
+          },
+          {
+            "start": "11:26",
+            "end": "11:28",
+            "cat": "admin",
+            "src": "macos",
+            "title": "slackmacgap",
+            "note": "com.tinyspeck.slackmacgap"
+          },
+          {
+            "start": "11:28",
+            "end": "11:31",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "335 hits"
+          },
+          {
+            "start": "11:31",
+            "end": "11:35",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "335 hits"
+          },
+          {
+            "start": "11:35",
+            "end": "11:40",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "335 hits"
+          },
+          {
+            "start": "11:40",
+            "end": "11:55",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "335 hits"
+          },
+          {
+            "start": "11:55",
+            "end": "11:56",
+            "cat": "personal",
+            "src": "macos",
+            "title": "FAQ - en-AU",
+            "note": "clubmed.com.au"
+          },
+          {
+            "start": "11:58",
+            "end": "11:59",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute",
+            "note": "openrouter.ai"
+          },
+          {
+            "start": "11:59",
+            "end": "12:04",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "12:04",
+            "end": "12:26",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "289 hits"
+          },
+          {
+            "start": "12:38",
+            "end": "12:41",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "9 hits"
+          },
+          {
+            "start": "12:45",
+            "end": "12:48",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "10 hits"
+          },
+          {
+            "start": "13:00",
+            "end": "13:03",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "7 hits"
+          },
+          {
+            "start": "13:08",
+            "end": "13:19",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "201 hits"
+          },
+          {
+            "start": "13:19",
+            "end": "13:41",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "201 hits"
+          },
+          {
+            "start": "13:41",
+            "end": "13:58",
+            "cat": "research",
+            "src": "macos",
+            "title": "Submission Fee FAQ | OpenReview",
+            "note": "openreview.net"
+          },
+          {
+            "start": "13:59",
+            "end": "14:01",
+            "cat": "research",
+            "src": "macos",
+            "title": "Principles of mixed-initiative user interfaces",
+            "note": "dl.acm.org"
+          },
+          {
+            "start": "14:01",
+            "end": "14:06",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "22 hits"
+          },
+          {
+            "start": "14:14",
+            "end": "14:17",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "10 hits"
+          },
+          {
+            "start": "14:28",
+            "end": "14:38",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "58 hits"
+          },
+          {
+            "start": "14:38",
+            "end": "14:43",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "58 hits"
+          },
+          {
+            "start": "14:44",
+            "end": "15:04",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "7 hits"
+          },
+          {
+            "start": "15:04",
+            "end": "15:10",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "69 hits"
+          },
+          {
+            "start": "15:10",
+            "end": "15:12",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(5) X 上的 Patricia Ning：“我和我的第一个博士生也是我最好的学生凌晨4点的对话（见附件）。AP第5年",
+            "note": "x.com"
+          },
+          {
+            "start": "15:27",
+            "end": "15:30",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "9 hits"
+          },
+          {
+            "start": "15:33",
+            "end": "15:37",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "9 hits"
+          },
+          {
+            "start": "16:04",
+            "end": "16:07",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "14 hits"
+          },
+          {
+            "start": "16:32",
+            "end": "16:37",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "18 hits"
+          },
+          {
+            "start": "17:04",
+            "end": "17:07",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "12 hits"
+          },
+          {
+            "start": "17:11",
+            "end": "17:14",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "10 hits"
+          },
+          {
+            "start": "17:18",
+            "end": "17:22",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "23 hits"
+          },
+          {
+            "start": "17:34",
+            "end": "17:37",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "10 hits"
+          },
+          {
+            "start": "17:40",
+            "end": "17:43",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "18 hits"
+          },
+          {
+            "start": "18:04",
+            "end": "18:07",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "9 hits"
+          },
+          {
+            "start": "18:23",
+            "end": "18:26",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "32 hits"
+          },
+          {
+            "start": "18:33",
+            "end": "18:37",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "13 hits"
+          },
+          {
+            "start": "18:42",
+            "end": "18:45",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "9 hits"
+          },
+          {
+            "start": "18:52",
+            "end": "18:57",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "32 hits"
+          },
+          {
+            "start": "19:04",
+            "end": "19:07",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "9 hits"
+          },
+          {
+            "start": "19:18",
+            "end": "19:22",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "28 hits"
+          },
+          {
+            "start": "19:34",
+            "end": "19:38",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "7 hits"
+          },
+          {
+            "start": "20:30",
+            "end": "20:33",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "1 hit"
           }
         ],
-        "logged": 2,
-        "real": 2,
-        "deep": 2,
-        "ratio": 1.0,
+        "logged": 289,
+        "real": 284,
+        "deep": 284,
+        "ratio": 0.9812491896720137,
         "stats": {
-          "contextSwitches": 0,
+          "contextSwitches": 8,
           "tabsOpened": 0,
-          "longestFocus": "2m",
-          "justOneMoreThing": 0
+          "longestFocus": "2h 19m",
+          "justOneMoreThing": 3
         }
       },
       {
@@ -114257,18 +114625,51 @@
         "weekend": false,
         "dateShort": "Fri, Dec 18",
         "dateLong": "Friday, December 18",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "10:01",
+        "dayEnd": "10:34",
+        "events": [
+          {
+            "start": "10:01",
+            "end": "10:08",
+            "cat": "writing",
+            "src": "local",
+            "title": "2026-12-18-global-post-election-report.md",
+            "note": "6 hits"
+          },
+          {
+            "start": "10:12",
+            "end": "10:16",
+            "cat": "admin",
+            "src": "chrome",
+            "title": "Inbox (3,659) - ada.ren.cn@gmail.com - Gmail",
+            "note": "accounts.google.com"
+          },
+          {
+            "start": "10:16",
+            "end": "10:20",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "49 hits"
+          },
+          {
+            "start": "10:20",
+            "end": "10:34",
+            "cat": "admin",
+            "src": "chrome",
+            "title": "Inbox (3,659) - ada.ren.cn@gmail.com - Gmail",
+            "note": "accounts.google.com"
+          }
+        ],
+        "logged": 28,
+        "real": 11,
+        "deep": 11,
+        "ratio": 0.38445418941191417,
         "stats": {
-          "contextSwitches": 0,
-          "tabsOpened": 0,
-          "longestFocus": "0m",
-          "justOneMoreThing": 0
+          "contextSwitches": 3,
+          "tabsOpened": 6,
+          "longestFocus": "7m",
+          "justOneMoreThing": 1
         }
       },
       {
@@ -118973,306 +119374,306 @@
       "weekend": false
     },
     {
-      "key": "2026-12-16",
-      "dayNum": 16,
-      "dow": 3,
-      "weekend": false,
-      "dateShort": "Wed, Dec 16",
       "dateLong": "Wednesday, December 16",
-      "dayStart": "10:16",
+      "dateShort": "Wed, Dec 16",
       "dayEnd": "22:48",
+      "dayNum": 16,
+      "dayStart": "10:16",
+      "deep": 139,
+      "dow": 3,
       "events": [
         {
-          "start": "10:16",
+          "cat": "admin",
           "end": "10:20",
-          "cat": "admin",
+          "note": "com.tinyspeck.slackmacgap",
           "src": "macos",
-          "title": "slackmacgap",
-          "note": "com.tinyspeck.slackmacgap"
+          "start": "10:16",
+          "title": "slackmacgap"
         },
         {
-          "start": "10:48",
+          "cat": "admin",
           "end": "10:51",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,641) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "10:48",
+          "title": "Inbox (3,641) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "10:54",
+          "cat": "admin",
           "end": "11:00",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,641) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "10:54",
+          "title": "Inbox (3,641) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "11:01",
+          "cat": "coding",
           "end": "11:02",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "11:01",
+          "title": "codex"
         },
         {
-          "start": "11:04",
+          "cat": "coding",
           "end": "11:07",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "11:04",
+          "title": "codex"
         },
         {
-          "start": "11:13",
+          "cat": "coding",
           "end": "11:17",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "11:13",
+          "title": "codex"
         },
         {
-          "start": "11:20",
+          "cat": "admin",
           "end": "11:21",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,641) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "11:20",
+          "title": "Inbox (3,641) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "11:21",
+          "cat": "coding",
           "end": "11:28",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "11:21",
+          "title": "codex"
         },
         {
-          "start": "11:28",
+          "cat": "coding",
           "end": "11:30",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "11:28",
+          "title": "codex"
         },
         {
-          "start": "11:34",
+          "cat": "coding",
           "end": "11:38",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "11:34",
+          "title": "codex"
         },
         {
-          "start": "11:38",
+          "cat": "coding",
           "end": "11:40",
-          "cat": "coding",
+          "note": "avdravid.github.io",
           "src": "macos",
-          "title": "Scaling Laws for Rosetta Neurons: Universality, Superpositio",
-          "note": "avdravid.github.io"
+          "start": "11:38",
+          "title": "Scaling Laws for Rosetta Neurons: Universality, Superpositio"
         },
         {
-          "start": "11:44",
+          "cat": "coding",
           "end": "11:48",
-          "cat": "coding",
+          "note": "avdravid.github.io",
           "src": "macos",
-          "title": "Scaling Laws for Rosetta Neurons: Universality, Superpositio",
-          "note": "avdravid.github.io"
+          "start": "11:44",
+          "title": "Scaling Laws for Rosetta Neurons: Universality, Superpositio"
         },
         {
-          "start": "11:52",
+          "cat": "coding",
           "end": "11:56",
-          "cat": "coding",
+          "note": "avdravid.github.io",
           "src": "macos",
-          "title": "Scaling Laws for Rosetta Neurons: Universality, Superpositio",
-          "note": "avdravid.github.io"
+          "start": "11:52",
+          "title": "Scaling Laws for Rosetta Neurons: Universality, Superpositio"
         },
         {
-          "start": "11:56",
+          "cat": "admin",
           "end": "11:58",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "11:56",
+          "title": "Outlook"
         },
         {
-          "start": "11:58",
+          "cat": "coding",
           "end": "12:03",
-          "cat": "coding",
+          "note": "apps.powerapps.com",
           "src": "macos",
-          "title": "FSE Teaching Associate EOI - Power Apps",
-          "note": "apps.powerapps.com"
+          "start": "11:58",
+          "title": "FSE Teaching Associate EOI - Power Apps"
         },
         {
-          "start": "12:03",
+          "cat": "research",
           "end": "12:07",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "$\\tau^2$-Bench: Evaluating Conversational Agents in a Dual-C",
-          "note": "arxiv.org"
+          "start": "12:03",
+          "title": "$\\tau^2$-Bench: Evaluating Conversational Agents in a Dual-C"
         },
         {
-          "start": "12:08",
+          "cat": "research",
           "end": "12:12",
-          "cat": "research",
+          "note": "openai.com",
           "src": "macos",
-          "title": "Introducing SWE-bench Verified | OpenAI",
-          "note": "openai.com"
+          "start": "12:08",
+          "title": "Introducing SWE-bench Verified | OpenAI"
         },
         {
-          "start": "13:08",
+          "cat": "admin",
           "end": "13:11",
-          "cat": "admin",
+          "note": "com.tinyspeck.slackmacgap",
           "src": "macos",
-          "title": "slackmacgap",
-          "note": "com.tinyspeck.slackmacgap"
+          "start": "13:08",
+          "title": "slackmacgap"
         },
         {
-          "start": "13:11",
+          "cat": "research",
           "end": "13:47",
-          "cat": "research",
+          "note": "huggingface.co",
           "src": "macos",
-          "title": "princeton-nlp/SWE-bench_Verified · Datasets at Hugging Face",
-          "note": "huggingface.co"
+          "start": "13:11",
+          "title": "princeton-nlp/SWE-bench_Verified · Datasets at Hugging Face"
         },
         {
-          "start": "13:48",
+          "cat": "coding",
           "end": "13:49",
-          "cat": "coding",
+          "note": "openrouter.ai",
           "src": "macos",
-          "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute",
-          "note": "openrouter.ai"
+          "start": "13:48",
+          "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute"
         },
         {
-          "start": "13:50",
+          "cat": "personal",
           "end": "14:25",
-          "cat": "personal",
+          "note": "tripview.com.au",
           "src": "macos",
-          "title": "TripView",
-          "note": "tripview.com.au"
+          "start": "13:50",
+          "title": "TripView"
         },
         {
-          "start": "14:36",
+          "cat": "personal",
           "end": "14:43",
-          "cat": "personal",
+          "note": "tripview.com.au",
           "src": "macos",
-          "title": "TripView",
-          "note": "tripview.com.au"
+          "start": "14:36",
+          "title": "TripView"
         },
         {
-          "start": "14:48",
+          "cat": "personal",
           "end": "14:50",
-          "cat": "personal",
+          "note": "tripview.com.au",
           "src": "macos",
-          "title": "TripView",
-          "note": "tripview.com.au"
+          "start": "14:48",
+          "title": "TripView"
         },
         {
-          "start": "15:04",
+          "cat": "admin",
           "end": "15:15",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-          "note": "sport.mq.edu.au"
+          "start": "15:04",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
         },
         {
-          "start": "15:27",
+          "cat": "admin",
           "end": "15:31",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-          "note": "sport.mq.edu.au"
+          "start": "15:27",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
         },
         {
-          "start": "15:32",
+          "cat": "research",
           "end": "15:34",
-          "cat": "research",
+          "note": "huggingface.co",
           "src": "macos",
-          "title": "princeton-nlp/SWE-bench_Verified · Datasets at Hugging Face",
-          "note": "huggingface.co"
+          "start": "15:32",
+          "title": "princeton-nlp/SWE-bench_Verified · Datasets at Hugging Face"
         },
         {
-          "start": "15:38",
+          "cat": "research",
           "end": "15:39",
-          "cat": "research",
+          "note": "huggingface.co",
           "src": "macos",
-          "title": "princeton-nlp/SWE-bench_Verified · Datasets at Hugging Face",
-          "note": "huggingface.co"
+          "start": "15:38",
+          "title": "princeton-nlp/SWE-bench_Verified · Datasets at Hugging Face"
         },
         {
-          "start": "15:39",
+          "cat": "coding",
           "end": "15:42",
-          "cat": "coding",
+          "note": "openrouter.ai",
           "src": "macos",
-          "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute",
-          "note": "openrouter.ai"
+          "start": "15:39",
+          "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute"
         },
         {
-          "start": "15:47",
+          "cat": "coding",
           "end": "16:08",
-          "cat": "coding",
+          "note": "openrouter.ai",
           "src": "macos",
-          "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute",
-          "note": "openrouter.ai"
+          "start": "15:47",
+          "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute"
         },
         {
-          "start": "16:14",
+          "cat": "coding",
           "end": "16:22",
-          "cat": "coding",
+          "note": "openrouter.ai",
           "src": "macos",
-          "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute",
-          "note": "openrouter.ai"
+          "start": "16:14",
+          "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute"
         },
         {
-          "start": "16:22",
+          "cat": "coding",
           "end": "16:29",
-          "cat": "coding",
+          "note": "openrouter.ai",
           "src": "macos",
-          "title": "Activity | OpenRouter",
-          "note": "openrouter.ai"
+          "start": "16:22",
+          "title": "Activity | OpenRouter"
         },
         {
-          "start": "16:41",
+          "cat": "coding",
           "end": "16:53",
-          "cat": "coding",
+          "note": "openrouter.ai",
           "src": "macos",
-          "title": "Activity | OpenRouter",
-          "note": "openrouter.ai"
+          "start": "16:41",
+          "title": "Activity | OpenRouter"
         },
         {
-          "start": "16:57",
+          "cat": "admin",
           "end": "17:07",
-          "cat": "admin",
+          "note": "mq.okta.com",
           "src": "macos",
-          "title": "Macquarie University - Sign In",
-          "note": "mq.okta.com"
+          "start": "16:57",
+          "title": "Macquarie University - Sign In"
         },
         {
-          "start": "22:24",
-          "end": "22:26",
           "cat": "coding",
+          "end": "22:26",
+          "note": "openrouter.ai",
           "src": "macos",
-          "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute",
-          "note": "openrouter.ai"
+          "start": "22:24",
+          "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute"
         },
         {
-          "start": "22:46",
-          "end": "22:48",
           "cat": "admin",
+          "end": "22:48",
+          "note": "one.google.com",
           "src": "macos",
-          "title": "Google One Plans",
-          "note": "one.google.com"
+          "start": "22:46",
+          "title": "Google One Plans"
         }
       ],
+      "key": "2026-12-16",
       "logged": 230,
-      "real": 139,
-      "deep": 139,
       "ratio": 0.6029402672360259,
+      "real": 139,
       "stats": {
         "contextSwitches": 16,
-        "tabsOpened": 0,
+        "justOneMoreThing": 3,
         "longestFocus": "54m",
-        "justOneMoreThing": 3
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
       "key": "2026-12-17",
@@ -119282,7 +119683,7 @@
       "dateShort": "Thu, Dec 17",
       "dateLong": "Thursday, December 17",
       "dayStart": "10:15",
-      "dayEnd": "10:17",
+      "dayEnd": "20:33",
       "events": [
         {
           "start": "10:15",
@@ -119291,17 +119692,385 @@
           "src": "macos",
           "title": "codex",
           "note": "com.openai.codex"
+        },
+        {
+          "start": "10:17",
+          "end": "10:28",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "10:30",
+          "end": "10:33",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "10:43",
+          "end": "10:46",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "10:50",
+          "end": "11:00",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "11:00",
+          "end": "11:26",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "627 hits"
+        },
+        {
+          "start": "11:26",
+          "end": "11:28",
+          "cat": "admin",
+          "src": "macos",
+          "title": "slackmacgap",
+          "note": "com.tinyspeck.slackmacgap"
+        },
+        {
+          "start": "11:28",
+          "end": "11:31",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "335 hits"
+        },
+        {
+          "start": "11:31",
+          "end": "11:35",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "335 hits"
+        },
+        {
+          "start": "11:35",
+          "end": "11:40",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "335 hits"
+        },
+        {
+          "start": "11:40",
+          "end": "11:55",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "335 hits"
+        },
+        {
+          "start": "11:55",
+          "end": "11:56",
+          "cat": "personal",
+          "src": "macos",
+          "title": "FAQ - en-AU",
+          "note": "clubmed.com.au"
+        },
+        {
+          "start": "11:58",
+          "end": "11:59",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute",
+          "note": "openrouter.ai"
+        },
+        {
+          "start": "11:59",
+          "end": "12:04",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "12:04",
+          "end": "12:26",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "289 hits"
+        },
+        {
+          "start": "12:38",
+          "end": "12:41",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "9 hits"
+        },
+        {
+          "start": "12:45",
+          "end": "12:48",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "10 hits"
+        },
+        {
+          "start": "13:00",
+          "end": "13:03",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "7 hits"
+        },
+        {
+          "start": "13:08",
+          "end": "13:19",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "201 hits"
+        },
+        {
+          "start": "13:19",
+          "end": "13:41",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "201 hits"
+        },
+        {
+          "start": "13:41",
+          "end": "13:58",
+          "cat": "research",
+          "src": "macos",
+          "title": "Submission Fee FAQ | OpenReview",
+          "note": "openreview.net"
+        },
+        {
+          "start": "13:59",
+          "end": "14:01",
+          "cat": "research",
+          "src": "macos",
+          "title": "Principles of mixed-initiative user interfaces",
+          "note": "dl.acm.org"
+        },
+        {
+          "start": "14:01",
+          "end": "14:06",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "22 hits"
+        },
+        {
+          "start": "14:14",
+          "end": "14:17",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "10 hits"
+        },
+        {
+          "start": "14:28",
+          "end": "14:38",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "58 hits"
+        },
+        {
+          "start": "14:38",
+          "end": "14:43",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "58 hits"
+        },
+        {
+          "start": "14:44",
+          "end": "15:04",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "7 hits"
+        },
+        {
+          "start": "15:04",
+          "end": "15:10",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "69 hits"
+        },
+        {
+          "start": "15:10",
+          "end": "15:12",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(5) X 上的 Patricia Ning：“我和我的第一个博士生也是我最好的学生凌晨4点的对话（见附件）。AP第5年",
+          "note": "x.com"
+        },
+        {
+          "start": "15:27",
+          "end": "15:30",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "9 hits"
+        },
+        {
+          "start": "15:33",
+          "end": "15:37",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "9 hits"
+        },
+        {
+          "start": "16:04",
+          "end": "16:07",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "14 hits"
+        },
+        {
+          "start": "16:32",
+          "end": "16:37",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "18 hits"
+        },
+        {
+          "start": "17:04",
+          "end": "17:07",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "12 hits"
+        },
+        {
+          "start": "17:11",
+          "end": "17:14",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "10 hits"
+        },
+        {
+          "start": "17:18",
+          "end": "17:22",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "23 hits"
+        },
+        {
+          "start": "17:34",
+          "end": "17:37",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "10 hits"
+        },
+        {
+          "start": "17:40",
+          "end": "17:43",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "18 hits"
+        },
+        {
+          "start": "18:04",
+          "end": "18:07",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "9 hits"
+        },
+        {
+          "start": "18:23",
+          "end": "18:26",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "32 hits"
+        },
+        {
+          "start": "18:33",
+          "end": "18:37",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "13 hits"
+        },
+        {
+          "start": "18:42",
+          "end": "18:45",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "9 hits"
+        },
+        {
+          "start": "18:52",
+          "end": "18:57",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "32 hits"
+        },
+        {
+          "start": "19:04",
+          "end": "19:07",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "9 hits"
+        },
+        {
+          "start": "19:18",
+          "end": "19:22",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "28 hits"
+        },
+        {
+          "start": "19:34",
+          "end": "19:38",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "7 hits"
+        },
+        {
+          "start": "20:30",
+          "end": "20:33",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "1 hit"
         }
       ],
-      "logged": 2,
-      "real": 2,
-      "deep": 2,
-      "ratio": 1.0,
+      "logged": 289,
+      "real": 284,
+      "deep": 284,
+      "ratio": 0.9812491896720137,
       "stats": {
-        "contextSwitches": 0,
+        "contextSwitches": 8,
         "tabsOpened": 0,
-        "longestFocus": "2m",
-        "justOneMoreThing": 0
+        "longestFocus": "2h 19m",
+        "justOneMoreThing": 3
       }
     },
     {
@@ -119311,18 +120080,51 @@
       "weekend": false,
       "dateShort": "Fri, Dec 18",
       "dateLong": "Friday, December 18",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "10:01",
+      "dayEnd": "10:34",
+      "events": [
+        {
+          "start": "10:01",
+          "end": "10:08",
+          "cat": "writing",
+          "src": "local",
+          "title": "2026-12-18-global-post-election-report.md",
+          "note": "6 hits"
+        },
+        {
+          "start": "10:12",
+          "end": "10:16",
+          "cat": "admin",
+          "src": "chrome",
+          "title": "Inbox (3,659) - ada.ren.cn@gmail.com - Gmail",
+          "note": "accounts.google.com"
+        },
+        {
+          "start": "10:16",
+          "end": "10:20",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "49 hits"
+        },
+        {
+          "start": "10:20",
+          "end": "10:34",
+          "cat": "admin",
+          "src": "chrome",
+          "title": "Inbox (3,659) - ada.ren.cn@gmail.com - Gmail",
+          "note": "accounts.google.com"
+        }
+      ],
+      "logged": 28,
+      "real": 11,
+      "deep": 11,
+      "ratio": 0.38445418941191417,
       "stats": {
-        "contextSwitches": 0,
-        "tabsOpened": 0,
-        "longestFocus": "0m",
-        "justOneMoreThing": 0
+        "contextSwitches": 3,
+        "tabsOpened": 6,
+        "longestFocus": "7m",
+        "justOneMoreThing": 1
       }
     },
     {
