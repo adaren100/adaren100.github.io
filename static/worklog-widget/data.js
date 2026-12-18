@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-18T10:20:24+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-19T10:20:50+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -114221,402 +114221,402 @@
         "weekend": false
       },
       {
-        "key": "2026-12-17",
-        "dayNum": 17,
-        "dow": 4,
-        "weekend": false,
-        "dateShort": "Thu, Dec 17",
         "dateLong": "Thursday, December 17",
-        "dayStart": "10:15",
+        "dateShort": "Thu, Dec 17",
         "dayEnd": "20:33",
+        "dayNum": 17,
+        "dayStart": "10:15",
+        "deep": 284,
+        "dow": 4,
         "events": [
           {
-            "start": "10:15",
+            "cat": "coding",
             "end": "10:17",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "10:15",
+            "title": "codex"
           },
           {
-            "start": "10:17",
+            "cat": "coding",
             "end": "10:28",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "10:17",
+            "title": "VSCode"
           },
           {
-            "start": "10:30",
+            "cat": "coding",
             "end": "10:33",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "10:30",
+            "title": "VSCode"
           },
           {
-            "start": "10:43",
+            "cat": "coding",
             "end": "10:46",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "10:43",
+            "title": "VSCode"
           },
           {
-            "start": "10:50",
+            "cat": "coding",
             "end": "11:00",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "10:50",
+            "title": "VSCode"
           },
           {
-            "start": "11:00",
+            "cat": "coding",
             "end": "11:26",
-            "cat": "coding",
+            "note": "627 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "627 hits"
+            "start": "11:00",
+            "title": "Claude session · report"
           },
           {
-            "start": "11:26",
-            "end": "11:28",
             "cat": "admin",
+            "end": "11:28",
+            "note": "com.tinyspeck.slackmacgap",
             "src": "macos",
-            "title": "slackmacgap",
-            "note": "com.tinyspeck.slackmacgap"
+            "start": "11:26",
+            "title": "slackmacgap"
           },
           {
-            "start": "11:28",
+            "cat": "coding",
             "end": "11:31",
-            "cat": "coding",
+            "note": "335 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "335 hits"
+            "start": "11:28",
+            "title": "Claude session · report"
           },
           {
-            "start": "11:31",
+            "cat": "coding",
             "end": "11:35",
-            "cat": "coding",
+            "note": "335 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "335 hits"
+            "start": "11:31",
+            "title": "Claude session · report"
           },
           {
-            "start": "11:35",
+            "cat": "coding",
             "end": "11:40",
-            "cat": "coding",
+            "note": "335 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "335 hits"
+            "start": "11:35",
+            "title": "Claude session · report"
           },
           {
-            "start": "11:40",
+            "cat": "coding",
             "end": "11:55",
-            "cat": "coding",
+            "note": "335 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "335 hits"
+            "start": "11:40",
+            "title": "Claude session · report"
           },
           {
-            "start": "11:55",
+            "cat": "personal",
             "end": "11:56",
-            "cat": "personal",
+            "note": "clubmed.com.au",
             "src": "macos",
-            "title": "FAQ - en-AU",
-            "note": "clubmed.com.au"
+            "start": "11:55",
+            "title": "FAQ - en-AU"
           },
           {
-            "start": "11:58",
+            "cat": "coding",
             "end": "11:59",
-            "cat": "coding",
+            "note": "openrouter.ai",
             "src": "macos",
-            "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute",
-            "note": "openrouter.ai"
+            "start": "11:58",
+            "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute"
           },
           {
-            "start": "11:59",
+            "cat": "coding",
             "end": "12:04",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "11:59",
+            "title": "VSCode"
           },
           {
-            "start": "12:04",
+            "cat": "coding",
             "end": "12:26",
-            "cat": "coding",
+            "note": "289 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "289 hits"
+            "start": "12:04",
+            "title": "Claude session · report"
           },
           {
-            "start": "12:38",
+            "cat": "coding",
             "end": "12:41",
-            "cat": "coding",
+            "note": "9 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "9 hits"
+            "start": "12:38",
+            "title": "Claude session · report"
           },
           {
-            "start": "12:45",
+            "cat": "coding",
             "end": "12:48",
-            "cat": "coding",
+            "note": "10 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "10 hits"
+            "start": "12:45",
+            "title": "Claude session · report"
           },
           {
-            "start": "13:00",
+            "cat": "coding",
             "end": "13:03",
-            "cat": "coding",
+            "note": "7 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "7 hits"
+            "start": "13:00",
+            "title": "Claude session · report"
           },
           {
-            "start": "13:08",
+            "cat": "coding",
             "end": "13:19",
-            "cat": "coding",
+            "note": "201 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "201 hits"
+            "start": "13:08",
+            "title": "Claude session · report"
           },
           {
-            "start": "13:19",
+            "cat": "coding",
             "end": "13:41",
-            "cat": "coding",
+            "note": "201 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "201 hits"
+            "start": "13:19",
+            "title": "Claude session · report"
           },
           {
-            "start": "13:41",
+            "cat": "research",
             "end": "13:58",
-            "cat": "research",
+            "note": "openreview.net",
             "src": "macos",
-            "title": "Submission Fee FAQ | OpenReview",
-            "note": "openreview.net"
+            "start": "13:41",
+            "title": "Submission Fee FAQ | OpenReview"
           },
           {
-            "start": "13:59",
+            "cat": "research",
             "end": "14:01",
-            "cat": "research",
+            "note": "dl.acm.org",
             "src": "macos",
-            "title": "Principles of mixed-initiative user interfaces",
-            "note": "dl.acm.org"
+            "start": "13:59",
+            "title": "Principles of mixed-initiative user interfaces"
           },
           {
-            "start": "14:01",
+            "cat": "coding",
             "end": "14:06",
-            "cat": "coding",
+            "note": "22 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "22 hits"
+            "start": "14:01",
+            "title": "Claude session · report"
           },
           {
-            "start": "14:14",
+            "cat": "coding",
             "end": "14:17",
-            "cat": "coding",
+            "note": "10 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "10 hits"
+            "start": "14:14",
+            "title": "Claude session · report"
           },
           {
-            "start": "14:28",
+            "cat": "coding",
             "end": "14:38",
-            "cat": "coding",
+            "note": "58 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "58 hits"
+            "start": "14:28",
+            "title": "Claude session · report"
           },
           {
-            "start": "14:38",
+            "cat": "coding",
             "end": "14:43",
-            "cat": "coding",
+            "note": "58 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "58 hits"
+            "start": "14:38",
+            "title": "Claude session · report"
           },
           {
-            "start": "14:44",
+            "cat": "coding",
             "end": "15:04",
-            "cat": "coding",
+            "note": "7 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "7 hits"
+            "start": "14:44",
+            "title": "Claude session · report"
           },
           {
-            "start": "15:04",
+            "cat": "coding",
             "end": "15:10",
-            "cat": "coding",
+            "note": "69 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "69 hits"
+            "start": "15:04",
+            "title": "Claude session · report"
           },
           {
-            "start": "15:10",
-            "end": "15:12",
             "cat": "personal",
+            "end": "15:12",
+            "note": "x.com",
             "src": "macos",
-            "title": "(5) X 上的 Patricia Ning：“我和我的第一个博士生也是我最好的学生凌晨4点的对话（见附件）。AP第5年",
-            "note": "x.com"
+            "start": "15:10",
+            "title": "(5) X 上的 Patricia Ning：“我和我的第一个博士生也是我最好的学生凌晨4点的对话（见附件）。AP第5年"
           },
           {
-            "start": "15:27",
+            "cat": "coding",
             "end": "15:30",
-            "cat": "coding",
+            "note": "9 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "9 hits"
+            "start": "15:27",
+            "title": "Claude session · report"
           },
           {
-            "start": "15:33",
+            "cat": "coding",
             "end": "15:37",
-            "cat": "coding",
+            "note": "9 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "9 hits"
+            "start": "15:33",
+            "title": "Claude session · report"
           },
           {
-            "start": "16:04",
+            "cat": "coding",
             "end": "16:07",
-            "cat": "coding",
+            "note": "14 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "14 hits"
+            "start": "16:04",
+            "title": "Claude session · report"
           },
           {
-            "start": "16:32",
+            "cat": "coding",
             "end": "16:37",
-            "cat": "coding",
+            "note": "18 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "18 hits"
+            "start": "16:32",
+            "title": "Claude session · report"
           },
           {
-            "start": "17:04",
+            "cat": "coding",
             "end": "17:07",
-            "cat": "coding",
+            "note": "12 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "12 hits"
+            "start": "17:04",
+            "title": "Claude session · report"
           },
           {
-            "start": "17:11",
+            "cat": "coding",
             "end": "17:14",
-            "cat": "coding",
+            "note": "10 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "10 hits"
+            "start": "17:11",
+            "title": "Claude session · report"
           },
           {
-            "start": "17:18",
+            "cat": "coding",
             "end": "17:22",
-            "cat": "coding",
+            "note": "23 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "23 hits"
+            "start": "17:18",
+            "title": "Claude session · report"
           },
           {
-            "start": "17:34",
+            "cat": "coding",
             "end": "17:37",
-            "cat": "coding",
+            "note": "10 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "10 hits"
+            "start": "17:34",
+            "title": "Claude session · report"
           },
           {
-            "start": "17:40",
+            "cat": "coding",
             "end": "17:43",
-            "cat": "coding",
+            "note": "18 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "18 hits"
+            "start": "17:40",
+            "title": "Claude session · report"
           },
           {
-            "start": "18:04",
+            "cat": "coding",
             "end": "18:07",
-            "cat": "coding",
+            "note": "9 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "9 hits"
+            "start": "18:04",
+            "title": "Claude session · report"
           },
           {
-            "start": "18:23",
+            "cat": "coding",
             "end": "18:26",
-            "cat": "coding",
+            "note": "32 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "32 hits"
+            "start": "18:23",
+            "title": "Claude session · report"
           },
           {
-            "start": "18:33",
+            "cat": "coding",
             "end": "18:37",
-            "cat": "coding",
+            "note": "13 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "13 hits"
+            "start": "18:33",
+            "title": "Claude session · report"
           },
           {
-            "start": "18:42",
+            "cat": "coding",
             "end": "18:45",
-            "cat": "coding",
+            "note": "9 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "9 hits"
+            "start": "18:42",
+            "title": "Claude session · report"
           },
           {
-            "start": "18:52",
+            "cat": "coding",
             "end": "18:57",
-            "cat": "coding",
+            "note": "32 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "32 hits"
+            "start": "18:52",
+            "title": "Claude session · report"
           },
           {
-            "start": "19:04",
+            "cat": "coding",
             "end": "19:07",
-            "cat": "coding",
+            "note": "9 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "9 hits"
+            "start": "19:04",
+            "title": "Claude session · report"
           },
           {
-            "start": "19:18",
+            "cat": "coding",
             "end": "19:22",
-            "cat": "coding",
+            "note": "28 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "28 hits"
+            "start": "19:18",
+            "title": "Claude session · report"
           },
           {
-            "start": "19:34",
+            "cat": "coding",
             "end": "19:38",
-            "cat": "coding",
+            "note": "7 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "7 hits"
+            "start": "19:34",
+            "title": "Claude session · report"
           },
           {
-            "start": "20:30",
-            "end": "20:33",
             "cat": "coding",
+            "end": "20:33",
+            "note": "1 hit",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "1 hit"
+            "start": "20:30",
+            "title": "Claude session · report"
           }
         ],
+        "key": "2026-12-17",
         "logged": 289,
-        "real": 284,
-        "deep": 284,
         "ratio": 0.9812491896720137,
+        "real": 284,
         "stats": {
           "contextSwitches": 8,
-          "tabsOpened": 0,
+          "justOneMoreThing": 3,
           "longestFocus": "2h 19m",
-          "justOneMoreThing": 3
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
         "key": "2026-12-18",
@@ -114625,27 +114625,19 @@
         "weekend": false,
         "dateShort": "Fri, Dec 18",
         "dateLong": "Friday, December 18",
-        "dayStart": "10:01",
-        "dayEnd": "10:34",
+        "dayStart": "10:16",
+        "dayEnd": "19:28",
         "events": [
           {
-            "start": "10:01",
-            "end": "10:08",
-            "cat": "writing",
-            "src": "local",
-            "title": "2026-12-18-global-post-election-report.md",
-            "note": "6 hits"
-          },
-          {
-            "start": "10:12",
-            "end": "10:16",
-            "cat": "admin",
-            "src": "chrome",
-            "title": "Inbox (3,659) - ada.ren.cn@gmail.com - Gmail",
-            "note": "accounts.google.com"
-          },
-          {
             "start": "10:16",
+            "end": "10:17",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "49 hits"
+          },
+          {
+            "start": "10:17",
             "end": "10:20",
             "cat": "coding",
             "src": "claude",
@@ -114653,23 +114645,327 @@
             "note": "49 hits"
           },
           {
-            "start": "10:20",
-            "end": "10:34",
+            "start": "10:21",
+            "end": "10:23",
             "cat": "admin",
-            "src": "chrome",
-            "title": "Inbox (3,659) - ada.ren.cn@gmail.com - Gmail",
-            "note": "accounts.google.com"
+            "src": "macos",
+            "title": "Feed | LinkedIn",
+            "note": "linkedin.com"
+          },
+          {
+            "start": "10:25",
+            "end": "10:27",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Outlook",
+            "note": "com.microsoft.Outlook"
+          },
+          {
+            "start": "10:31",
+            "end": "10:36",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,670) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "10:36",
+            "end": "10:38",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+            "note": "sport.mq.edu.au"
+          },
+          {
+            "start": "10:40",
+            "end": "10:44",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "41 hits"
+          },
+          {
+            "start": "10:45",
+            "end": "10:48",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,670) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "10:49",
+            "end": "10:51",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Feed | LinkedIn",
+            "note": "linkedin.com"
+          },
+          {
+            "start": "10:51",
+            "end": "10:52",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Notifications | LinkedIn",
+            "note": "linkedin.com"
+          },
+          {
+            "start": "10:53",
+            "end": "10:55",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,670) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "11:04",
+            "end": "11:05",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Feed | LinkedIn",
+            "note": "linkedin.com"
+          },
+          {
+            "start": "11:07",
+            "end": "11:09",
+            "cat": "admin",
+            "src": "macos",
+            "title": "slackmacgap",
+            "note": "com.tinyspeck.slackmacgap"
+          },
+          {
+            "start": "11:09",
+            "end": "11:23",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Post | LinkedIn",
+            "note": "linkedin.com"
+          },
+          {
+            "start": "11:57",
+            "end": "11:58",
+            "cat": "coding",
+            "src": "macos",
+            "title": "incoai/splash: A local inference engine for Apple silicon, b",
+            "note": "github.com"
+          },
+          {
+            "start": "12:00",
+            "end": "12:10",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "13:30",
+            "end": "13:34",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "13:40",
+            "end": "13:43",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "13:45",
+            "end": "13:47",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "13:48",
+            "end": "13:50",
+            "cat": "writing",
+            "src": "macos",
+            "title": "My Drive - Google Drive",
+            "note": "drive.google.com"
+          },
+          {
+            "start": "13:50",
+            "end": "13:52",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "13:52",
+            "end": "13:53",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "13:53",
+            "end": "13:55",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "13:55",
+            "end": "13:56",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "13:56",
+            "end": "13:57",
+            "cat": "research",
+            "src": "macos",
+            "title": "2407.07403v2.pdf",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "14:06",
+            "end": "14:09",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "14:11",
+            "end": "14:14",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "14:15",
+            "end": "14:19",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "14:20",
+            "end": "14:31",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "238 hits"
+          },
+          {
+            "start": "14:31",
+            "end": "14:36",
+            "cat": "writing",
+            "src": "macos",
+            "title": "My Drive - Google Drive",
+            "note": "drive.google.com"
+          },
+          {
+            "start": "14:38",
+            "end": "14:41",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "14:41",
+            "end": "14:45",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "55 hits"
+          },
+          {
+            "start": "14:49",
+            "end": "14:50",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "14:50",
+            "end": "14:51",
+            "cat": "writing",
+            "src": "macos",
+            "title": "My Drive - Google Drive",
+            "note": "drive.google.com"
+          },
+          {
+            "start": "14:51",
+            "end": "14:52",
+            "cat": "personal",
+            "src": "macos",
+            "title": "CMU AI Agents 2026: 17. AI Agents for Human Work - YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "14:56",
+            "end": "14:58",
+            "cat": "personal",
+            "src": "macos",
+            "title": "CMU AI Agents 2026: 17. AI Agents for Human Work - YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "14:58",
+            "end": "15:11",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Zora Wang",
+            "note": "zorazrw.github.io"
+          },
+          {
+            "start": "15:12",
+            "end": "15:28",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Zora Wang",
+            "note": "zorazrw.github.io"
+          },
+          {
+            "start": "15:41",
+            "end": "15:43",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "15:48",
+            "end": "15:49",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Ask Gemini - Google Drive",
+            "note": "drive.google.com"
+          },
+          {
+            "start": "19:26",
+            "end": "19:28",
+            "cat": "research",
+            "src": "macos",
+            "title": "Ada's Notes",
+            "note": "adaren100.github.io"
           }
         ],
-        "logged": 28,
-        "real": 11,
-        "deep": 11,
-        "ratio": 0.38445418941191417,
+        "logged": 144,
+        "real": 105,
+        "deep": 105,
+        "ratio": 0.7293394226113804,
         "stats": {
-          "contextSwitches": 3,
-          "tabsOpened": 6,
-          "longestFocus": "7m",
-          "justOneMoreThing": 1
+          "contextSwitches": 15,
+          "tabsOpened": 0,
+          "longestFocus": "1h 3m",
+          "justOneMoreThing": 0
         }
       },
       {
@@ -119676,402 +119972,402 @@
       "weekend": false
     },
     {
-      "key": "2026-12-17",
-      "dayNum": 17,
-      "dow": 4,
-      "weekend": false,
-      "dateShort": "Thu, Dec 17",
       "dateLong": "Thursday, December 17",
-      "dayStart": "10:15",
+      "dateShort": "Thu, Dec 17",
       "dayEnd": "20:33",
+      "dayNum": 17,
+      "dayStart": "10:15",
+      "deep": 284,
+      "dow": 4,
       "events": [
         {
-          "start": "10:15",
+          "cat": "coding",
           "end": "10:17",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "10:15",
+          "title": "codex"
         },
         {
-          "start": "10:17",
+          "cat": "coding",
           "end": "10:28",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "10:17",
+          "title": "VSCode"
         },
         {
-          "start": "10:30",
+          "cat": "coding",
           "end": "10:33",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "10:30",
+          "title": "VSCode"
         },
         {
-          "start": "10:43",
+          "cat": "coding",
           "end": "10:46",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "10:43",
+          "title": "VSCode"
         },
         {
-          "start": "10:50",
+          "cat": "coding",
           "end": "11:00",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "10:50",
+          "title": "VSCode"
         },
         {
-          "start": "11:00",
+          "cat": "coding",
           "end": "11:26",
-          "cat": "coding",
+          "note": "627 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "627 hits"
+          "start": "11:00",
+          "title": "Claude session · report"
         },
         {
-          "start": "11:26",
-          "end": "11:28",
           "cat": "admin",
+          "end": "11:28",
+          "note": "com.tinyspeck.slackmacgap",
           "src": "macos",
-          "title": "slackmacgap",
-          "note": "com.tinyspeck.slackmacgap"
+          "start": "11:26",
+          "title": "slackmacgap"
         },
         {
-          "start": "11:28",
+          "cat": "coding",
           "end": "11:31",
-          "cat": "coding",
+          "note": "335 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "335 hits"
+          "start": "11:28",
+          "title": "Claude session · report"
         },
         {
-          "start": "11:31",
+          "cat": "coding",
           "end": "11:35",
-          "cat": "coding",
+          "note": "335 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "335 hits"
+          "start": "11:31",
+          "title": "Claude session · report"
         },
         {
-          "start": "11:35",
+          "cat": "coding",
           "end": "11:40",
-          "cat": "coding",
+          "note": "335 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "335 hits"
+          "start": "11:35",
+          "title": "Claude session · report"
         },
         {
-          "start": "11:40",
+          "cat": "coding",
           "end": "11:55",
-          "cat": "coding",
+          "note": "335 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "335 hits"
+          "start": "11:40",
+          "title": "Claude session · report"
         },
         {
-          "start": "11:55",
+          "cat": "personal",
           "end": "11:56",
-          "cat": "personal",
+          "note": "clubmed.com.au",
           "src": "macos",
-          "title": "FAQ - en-AU",
-          "note": "clubmed.com.au"
+          "start": "11:55",
+          "title": "FAQ - en-AU"
         },
         {
-          "start": "11:58",
+          "cat": "coding",
           "end": "11:59",
-          "cat": "coding",
+          "note": "openrouter.ai",
           "src": "macos",
-          "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute",
-          "note": "openrouter.ai"
+          "start": "11:58",
+          "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRoute"
         },
         {
-          "start": "11:59",
+          "cat": "coding",
           "end": "12:04",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "11:59",
+          "title": "VSCode"
         },
         {
-          "start": "12:04",
+          "cat": "coding",
           "end": "12:26",
-          "cat": "coding",
+          "note": "289 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "289 hits"
+          "start": "12:04",
+          "title": "Claude session · report"
         },
         {
-          "start": "12:38",
+          "cat": "coding",
           "end": "12:41",
-          "cat": "coding",
+          "note": "9 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "9 hits"
+          "start": "12:38",
+          "title": "Claude session · report"
         },
         {
-          "start": "12:45",
+          "cat": "coding",
           "end": "12:48",
-          "cat": "coding",
+          "note": "10 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "10 hits"
+          "start": "12:45",
+          "title": "Claude session · report"
         },
         {
-          "start": "13:00",
+          "cat": "coding",
           "end": "13:03",
-          "cat": "coding",
+          "note": "7 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "7 hits"
+          "start": "13:00",
+          "title": "Claude session · report"
         },
         {
-          "start": "13:08",
+          "cat": "coding",
           "end": "13:19",
-          "cat": "coding",
+          "note": "201 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "201 hits"
+          "start": "13:08",
+          "title": "Claude session · report"
         },
         {
-          "start": "13:19",
+          "cat": "coding",
           "end": "13:41",
-          "cat": "coding",
+          "note": "201 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "201 hits"
+          "start": "13:19",
+          "title": "Claude session · report"
         },
         {
-          "start": "13:41",
+          "cat": "research",
           "end": "13:58",
-          "cat": "research",
+          "note": "openreview.net",
           "src": "macos",
-          "title": "Submission Fee FAQ | OpenReview",
-          "note": "openreview.net"
+          "start": "13:41",
+          "title": "Submission Fee FAQ | OpenReview"
         },
         {
-          "start": "13:59",
+          "cat": "research",
           "end": "14:01",
-          "cat": "research",
+          "note": "dl.acm.org",
           "src": "macos",
-          "title": "Principles of mixed-initiative user interfaces",
-          "note": "dl.acm.org"
+          "start": "13:59",
+          "title": "Principles of mixed-initiative user interfaces"
         },
         {
-          "start": "14:01",
+          "cat": "coding",
           "end": "14:06",
-          "cat": "coding",
+          "note": "22 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "22 hits"
+          "start": "14:01",
+          "title": "Claude session · report"
         },
         {
-          "start": "14:14",
+          "cat": "coding",
           "end": "14:17",
-          "cat": "coding",
+          "note": "10 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "10 hits"
+          "start": "14:14",
+          "title": "Claude session · report"
         },
         {
-          "start": "14:28",
+          "cat": "coding",
           "end": "14:38",
-          "cat": "coding",
+          "note": "58 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "58 hits"
+          "start": "14:28",
+          "title": "Claude session · report"
         },
         {
-          "start": "14:38",
+          "cat": "coding",
           "end": "14:43",
-          "cat": "coding",
+          "note": "58 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "58 hits"
+          "start": "14:38",
+          "title": "Claude session · report"
         },
         {
-          "start": "14:44",
+          "cat": "coding",
           "end": "15:04",
-          "cat": "coding",
+          "note": "7 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "7 hits"
+          "start": "14:44",
+          "title": "Claude session · report"
         },
         {
-          "start": "15:04",
+          "cat": "coding",
           "end": "15:10",
-          "cat": "coding",
+          "note": "69 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "69 hits"
+          "start": "15:04",
+          "title": "Claude session · report"
         },
         {
-          "start": "15:10",
-          "end": "15:12",
           "cat": "personal",
+          "end": "15:12",
+          "note": "x.com",
           "src": "macos",
-          "title": "(5) X 上的 Patricia Ning：“我和我的第一个博士生也是我最好的学生凌晨4点的对话（见附件）。AP第5年",
-          "note": "x.com"
+          "start": "15:10",
+          "title": "(5) X 上的 Patricia Ning：“我和我的第一个博士生也是我最好的学生凌晨4点的对话（见附件）。AP第5年"
         },
         {
-          "start": "15:27",
+          "cat": "coding",
           "end": "15:30",
-          "cat": "coding",
+          "note": "9 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "9 hits"
+          "start": "15:27",
+          "title": "Claude session · report"
         },
         {
-          "start": "15:33",
+          "cat": "coding",
           "end": "15:37",
-          "cat": "coding",
+          "note": "9 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "9 hits"
+          "start": "15:33",
+          "title": "Claude session · report"
         },
         {
-          "start": "16:04",
+          "cat": "coding",
           "end": "16:07",
-          "cat": "coding",
+          "note": "14 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "14 hits"
+          "start": "16:04",
+          "title": "Claude session · report"
         },
         {
-          "start": "16:32",
+          "cat": "coding",
           "end": "16:37",
-          "cat": "coding",
+          "note": "18 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "18 hits"
+          "start": "16:32",
+          "title": "Claude session · report"
         },
         {
-          "start": "17:04",
+          "cat": "coding",
           "end": "17:07",
-          "cat": "coding",
+          "note": "12 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "12 hits"
+          "start": "17:04",
+          "title": "Claude session · report"
         },
         {
-          "start": "17:11",
+          "cat": "coding",
           "end": "17:14",
-          "cat": "coding",
+          "note": "10 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "10 hits"
+          "start": "17:11",
+          "title": "Claude session · report"
         },
         {
-          "start": "17:18",
+          "cat": "coding",
           "end": "17:22",
-          "cat": "coding",
+          "note": "23 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "23 hits"
+          "start": "17:18",
+          "title": "Claude session · report"
         },
         {
-          "start": "17:34",
+          "cat": "coding",
           "end": "17:37",
-          "cat": "coding",
+          "note": "10 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "10 hits"
+          "start": "17:34",
+          "title": "Claude session · report"
         },
         {
-          "start": "17:40",
+          "cat": "coding",
           "end": "17:43",
-          "cat": "coding",
+          "note": "18 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "18 hits"
+          "start": "17:40",
+          "title": "Claude session · report"
         },
         {
-          "start": "18:04",
+          "cat": "coding",
           "end": "18:07",
-          "cat": "coding",
+          "note": "9 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "9 hits"
+          "start": "18:04",
+          "title": "Claude session · report"
         },
         {
-          "start": "18:23",
+          "cat": "coding",
           "end": "18:26",
-          "cat": "coding",
+          "note": "32 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "32 hits"
+          "start": "18:23",
+          "title": "Claude session · report"
         },
         {
-          "start": "18:33",
+          "cat": "coding",
           "end": "18:37",
-          "cat": "coding",
+          "note": "13 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "13 hits"
+          "start": "18:33",
+          "title": "Claude session · report"
         },
         {
-          "start": "18:42",
+          "cat": "coding",
           "end": "18:45",
-          "cat": "coding",
+          "note": "9 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "9 hits"
+          "start": "18:42",
+          "title": "Claude session · report"
         },
         {
-          "start": "18:52",
+          "cat": "coding",
           "end": "18:57",
-          "cat": "coding",
+          "note": "32 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "32 hits"
+          "start": "18:52",
+          "title": "Claude session · report"
         },
         {
-          "start": "19:04",
+          "cat": "coding",
           "end": "19:07",
-          "cat": "coding",
+          "note": "9 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "9 hits"
+          "start": "19:04",
+          "title": "Claude session · report"
         },
         {
-          "start": "19:18",
+          "cat": "coding",
           "end": "19:22",
-          "cat": "coding",
+          "note": "28 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "28 hits"
+          "start": "19:18",
+          "title": "Claude session · report"
         },
         {
-          "start": "19:34",
+          "cat": "coding",
           "end": "19:38",
-          "cat": "coding",
+          "note": "7 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "7 hits"
+          "start": "19:34",
+          "title": "Claude session · report"
         },
         {
-          "start": "20:30",
-          "end": "20:33",
           "cat": "coding",
+          "end": "20:33",
+          "note": "1 hit",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "1 hit"
+          "start": "20:30",
+          "title": "Claude session · report"
         }
       ],
+      "key": "2026-12-17",
       "logged": 289,
-      "real": 284,
-      "deep": 284,
       "ratio": 0.9812491896720137,
+      "real": 284,
       "stats": {
         "contextSwitches": 8,
-        "tabsOpened": 0,
+        "justOneMoreThing": 3,
         "longestFocus": "2h 19m",
-        "justOneMoreThing": 3
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
       "key": "2026-12-18",
@@ -120080,27 +120376,19 @@
       "weekend": false,
       "dateShort": "Fri, Dec 18",
       "dateLong": "Friday, December 18",
-      "dayStart": "10:01",
-      "dayEnd": "10:34",
+      "dayStart": "10:16",
+      "dayEnd": "19:28",
       "events": [
         {
-          "start": "10:01",
-          "end": "10:08",
-          "cat": "writing",
-          "src": "local",
-          "title": "2026-12-18-global-post-election-report.md",
-          "note": "6 hits"
-        },
-        {
-          "start": "10:12",
-          "end": "10:16",
-          "cat": "admin",
-          "src": "chrome",
-          "title": "Inbox (3,659) - ada.ren.cn@gmail.com - Gmail",
-          "note": "accounts.google.com"
-        },
-        {
           "start": "10:16",
+          "end": "10:17",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "49 hits"
+        },
+        {
+          "start": "10:17",
           "end": "10:20",
           "cat": "coding",
           "src": "claude",
@@ -120108,23 +120396,327 @@
           "note": "49 hits"
         },
         {
-          "start": "10:20",
-          "end": "10:34",
+          "start": "10:21",
+          "end": "10:23",
           "cat": "admin",
-          "src": "chrome",
-          "title": "Inbox (3,659) - ada.ren.cn@gmail.com - Gmail",
-          "note": "accounts.google.com"
+          "src": "macos",
+          "title": "Feed | LinkedIn",
+          "note": "linkedin.com"
+        },
+        {
+          "start": "10:25",
+          "end": "10:27",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Outlook",
+          "note": "com.microsoft.Outlook"
+        },
+        {
+          "start": "10:31",
+          "end": "10:36",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,670) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "10:36",
+          "end": "10:38",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+          "note": "sport.mq.edu.au"
+        },
+        {
+          "start": "10:40",
+          "end": "10:44",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "41 hits"
+        },
+        {
+          "start": "10:45",
+          "end": "10:48",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,670) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "10:49",
+          "end": "10:51",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Feed | LinkedIn",
+          "note": "linkedin.com"
+        },
+        {
+          "start": "10:51",
+          "end": "10:52",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Notifications | LinkedIn",
+          "note": "linkedin.com"
+        },
+        {
+          "start": "10:53",
+          "end": "10:55",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,670) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "11:04",
+          "end": "11:05",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Feed | LinkedIn",
+          "note": "linkedin.com"
+        },
+        {
+          "start": "11:07",
+          "end": "11:09",
+          "cat": "admin",
+          "src": "macos",
+          "title": "slackmacgap",
+          "note": "com.tinyspeck.slackmacgap"
+        },
+        {
+          "start": "11:09",
+          "end": "11:23",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Post | LinkedIn",
+          "note": "linkedin.com"
+        },
+        {
+          "start": "11:57",
+          "end": "11:58",
+          "cat": "coding",
+          "src": "macos",
+          "title": "incoai/splash: A local inference engine for Apple silicon, b",
+          "note": "github.com"
+        },
+        {
+          "start": "12:00",
+          "end": "12:10",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "13:30",
+          "end": "13:34",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "13:40",
+          "end": "13:43",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "13:45",
+          "end": "13:47",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "13:48",
+          "end": "13:50",
+          "cat": "writing",
+          "src": "macos",
+          "title": "My Drive - Google Drive",
+          "note": "drive.google.com"
+        },
+        {
+          "start": "13:50",
+          "end": "13:52",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "13:52",
+          "end": "13:53",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "13:53",
+          "end": "13:55",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "13:55",
+          "end": "13:56",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "13:56",
+          "end": "13:57",
+          "cat": "research",
+          "src": "macos",
+          "title": "2407.07403v2.pdf",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "14:06",
+          "end": "14:09",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "14:11",
+          "end": "14:14",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "14:15",
+          "end": "14:19",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "14:20",
+          "end": "14:31",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "238 hits"
+        },
+        {
+          "start": "14:31",
+          "end": "14:36",
+          "cat": "writing",
+          "src": "macos",
+          "title": "My Drive - Google Drive",
+          "note": "drive.google.com"
+        },
+        {
+          "start": "14:38",
+          "end": "14:41",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "14:41",
+          "end": "14:45",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "55 hits"
+        },
+        {
+          "start": "14:49",
+          "end": "14:50",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "14:50",
+          "end": "14:51",
+          "cat": "writing",
+          "src": "macos",
+          "title": "My Drive - Google Drive",
+          "note": "drive.google.com"
+        },
+        {
+          "start": "14:51",
+          "end": "14:52",
+          "cat": "personal",
+          "src": "macos",
+          "title": "CMU AI Agents 2026: 17. AI Agents for Human Work - YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "14:56",
+          "end": "14:58",
+          "cat": "personal",
+          "src": "macos",
+          "title": "CMU AI Agents 2026: 17. AI Agents for Human Work - YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "14:58",
+          "end": "15:11",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Zora Wang",
+          "note": "zorazrw.github.io"
+        },
+        {
+          "start": "15:12",
+          "end": "15:28",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Zora Wang",
+          "note": "zorazrw.github.io"
+        },
+        {
+          "start": "15:41",
+          "end": "15:43",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "15:48",
+          "end": "15:49",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Ask Gemini - Google Drive",
+          "note": "drive.google.com"
+        },
+        {
+          "start": "19:26",
+          "end": "19:28",
+          "cat": "research",
+          "src": "macos",
+          "title": "Ada's Notes",
+          "note": "adaren100.github.io"
         }
       ],
-      "logged": 28,
-      "real": 11,
-      "deep": 11,
-      "ratio": 0.38445418941191417,
+      "logged": 144,
+      "real": 105,
+      "deep": 105,
+      "ratio": 0.7293394226113804,
       "stats": {
-        "contextSwitches": 3,
-        "tabsOpened": 6,
-        "longestFocus": "7m",
-        "justOneMoreThing": 1
+        "contextSwitches": 15,
+        "tabsOpened": 0,
+        "longestFocus": "1h 3m",
+        "justOneMoreThing": 0
       }
     },
     {
