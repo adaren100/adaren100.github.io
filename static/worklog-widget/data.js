@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-19T10:20:50+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-20T10:20:38+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -114665,7 +114665,7 @@
             "end": "10:36",
             "cat": "admin",
             "src": "macos",
-            "title": "Inbox (3,670) - ada.ren.cn@gmail.com - Gmail",
+            "title": "Inbox (3,671) - ada.ren.cn@gmail.com - Gmail",
             "note": "mail.google.com"
           },
           {
@@ -114689,7 +114689,7 @@
             "end": "10:48",
             "cat": "admin",
             "src": "macos",
-            "title": "Inbox (3,670) - ada.ren.cn@gmail.com - Gmail",
+            "title": "Inbox (3,671) - ada.ren.cn@gmail.com - Gmail",
             "note": "mail.google.com"
           },
           {
@@ -114713,7 +114713,7 @@
             "end": "10:55",
             "cat": "admin",
             "src": "macos",
-            "title": "Inbox (3,670) - ada.ren.cn@gmail.com - Gmail",
+            "title": "Inbox (3,671) - ada.ren.cn@gmail.com - Gmail",
             "note": "mail.google.com"
           },
           {
@@ -114905,7 +114905,7 @@
             "end": "14:52",
             "cat": "personal",
             "src": "macos",
-            "title": "CMU AI Agents 2026: 17. AI Agents for Human Work - YouTube",
+            "title": "（1）CMU AI代理2026:17。人工智能代理-YouTube",
             "note": "youtube.com"
           },
           {
@@ -114913,7 +114913,7 @@
             "end": "14:58",
             "cat": "personal",
             "src": "macos",
-            "title": "CMU AI Agents 2026: 17. AI Agents for Human Work - YouTube",
+            "title": "（1）CMU AI代理2026:17。人工智能代理-YouTube",
             "note": "youtube.com"
           },
           {
@@ -114975,17 +114975,34 @@
         "weekend": true,
         "dateShort": "Sat, Dec 19",
         "dateLong": "Saturday, December 19",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "10:20",
+        "dayEnd": "11:15",
+        "events": [
+          {
+            "start": "10:20",
+            "end": "10:25",
+            "cat": "coding",
+            "src": "local",
+            "title": "data.js",
+            "note": "2 hits"
+          },
+          {
+            "start": "11:08",
+            "end": "11:15",
+            "cat": "writing",
+            "src": "local",
+            "title": "2026-12-18-human-oversight-of-ai-research.md",
+            "note": "6 hits"
+          }
+        ],
+        "logged": 12,
+        "real": 12,
+        "deep": 12,
+        "ratio": 1.0,
         "stats": {
-          "contextSwitches": 0,
+          "contextSwitches": 1,
           "tabsOpened": 0,
-          "longestFocus": "0m",
+          "longestFocus": "12m",
           "justOneMoreThing": 0
         }
       },
@@ -114996,17 +115013,42 @@
         "weekend": true,
         "dateShort": "Sun, Dec 20",
         "dateLong": "Sunday, December 20",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "10:00",
+        "dayEnd": "10:20",
+        "events": [
+          {
+            "start": "10:00",
+            "end": "10:07",
+            "cat": "writing",
+            "src": "local",
+            "title": "2026-12-18-abundance-wealth-counselors.md",
+            "note": "2 hits"
+          },
+          {
+            "start": "10:07",
+            "end": "10:17",
+            "cat": "personal",
+            "src": "chrome",
+            "title": "（1）CMU AI代理2026:17。人工智能代理-YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "10:17",
+            "end": "10:20",
+            "cat": "coding",
+            "src": "chrome",
+            "title": "Chat — Muse",
+            "note": "muse.ai"
+          }
+        ],
+        "logged": 19,
+        "real": 9,
+        "deep": 9,
+        "ratio": 0.48293443487859156,
         "stats": {
-          "contextSwitches": 0,
-          "tabsOpened": 0,
-          "longestFocus": "0m",
+          "contextSwitches": 2,
+          "tabsOpened": 6,
+          "longestFocus": "6m",
           "justOneMoreThing": 0
         }
       },
@@ -120416,7 +120458,7 @@
           "end": "10:36",
           "cat": "admin",
           "src": "macos",
-          "title": "Inbox (3,670) - ada.ren.cn@gmail.com - Gmail",
+          "title": "Inbox (3,671) - ada.ren.cn@gmail.com - Gmail",
           "note": "mail.google.com"
         },
         {
@@ -120440,7 +120482,7 @@
           "end": "10:48",
           "cat": "admin",
           "src": "macos",
-          "title": "Inbox (3,670) - ada.ren.cn@gmail.com - Gmail",
+          "title": "Inbox (3,671) - ada.ren.cn@gmail.com - Gmail",
           "note": "mail.google.com"
         },
         {
@@ -120464,7 +120506,7 @@
           "end": "10:55",
           "cat": "admin",
           "src": "macos",
-          "title": "Inbox (3,670) - ada.ren.cn@gmail.com - Gmail",
+          "title": "Inbox (3,671) - ada.ren.cn@gmail.com - Gmail",
           "note": "mail.google.com"
         },
         {
@@ -120656,7 +120698,7 @@
           "end": "14:52",
           "cat": "personal",
           "src": "macos",
-          "title": "CMU AI Agents 2026: 17. AI Agents for Human Work - YouTube",
+          "title": "（1）CMU AI代理2026:17。人工智能代理-YouTube",
           "note": "youtube.com"
         },
         {
@@ -120664,7 +120706,7 @@
           "end": "14:58",
           "cat": "personal",
           "src": "macos",
-          "title": "CMU AI Agents 2026: 17. AI Agents for Human Work - YouTube",
+          "title": "（1）CMU AI代理2026:17。人工智能代理-YouTube",
           "note": "youtube.com"
         },
         {
@@ -120726,17 +120768,34 @@
       "weekend": true,
       "dateShort": "Sat, Dec 19",
       "dateLong": "Saturday, December 19",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "10:20",
+      "dayEnd": "11:15",
+      "events": [
+        {
+          "start": "10:20",
+          "end": "10:25",
+          "cat": "coding",
+          "src": "local",
+          "title": "data.js",
+          "note": "2 hits"
+        },
+        {
+          "start": "11:08",
+          "end": "11:15",
+          "cat": "writing",
+          "src": "local",
+          "title": "2026-12-18-human-oversight-of-ai-research.md",
+          "note": "6 hits"
+        }
+      ],
+      "logged": 12,
+      "real": 12,
+      "deep": 12,
+      "ratio": 1.0,
       "stats": {
-        "contextSwitches": 0,
+        "contextSwitches": 1,
         "tabsOpened": 0,
-        "longestFocus": "0m",
+        "longestFocus": "12m",
         "justOneMoreThing": 0
       }
     },
@@ -120747,17 +120806,42 @@
       "weekend": true,
       "dateShort": "Sun, Dec 20",
       "dateLong": "Sunday, December 20",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "10:00",
+      "dayEnd": "10:20",
+      "events": [
+        {
+          "start": "10:00",
+          "end": "10:07",
+          "cat": "writing",
+          "src": "local",
+          "title": "2026-12-18-abundance-wealth-counselors.md",
+          "note": "2 hits"
+        },
+        {
+          "start": "10:07",
+          "end": "10:17",
+          "cat": "personal",
+          "src": "chrome",
+          "title": "（1）CMU AI代理2026:17。人工智能代理-YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "10:17",
+          "end": "10:20",
+          "cat": "coding",
+          "src": "chrome",
+          "title": "Chat — Muse",
+          "note": "muse.ai"
+        }
+      ],
+      "logged": 19,
+      "real": 9,
+      "deep": 9,
+      "ratio": 0.48293443487859156,
       "stats": {
-        "contextSwitches": 0,
-        "tabsOpened": 0,
-        "longestFocus": "0m",
+        "contextSwitches": 2,
+        "tabsOpened": 6,
+        "longestFocus": "6m",
         "justOneMoreThing": 0
       }
     },
