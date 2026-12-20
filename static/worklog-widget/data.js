@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-20T10:20:38+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-21T10:20:33+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -114619,392 +114619,392 @@
         "weekend": false
       },
       {
-        "key": "2026-12-18",
-        "dayNum": 18,
-        "dow": 5,
-        "weekend": false,
-        "dateShort": "Fri, Dec 18",
         "dateLong": "Friday, December 18",
-        "dayStart": "10:16",
+        "dateShort": "Fri, Dec 18",
         "dayEnd": "19:28",
+        "dayNum": 18,
+        "dayStart": "10:16",
+        "deep": 105,
+        "dow": 5,
         "events": [
           {
-            "start": "10:16",
+            "cat": "coding",
             "end": "10:17",
-            "cat": "coding",
+            "note": "49 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "49 hits"
+            "start": "10:16",
+            "title": "Claude session · report"
           },
           {
-            "start": "10:17",
+            "cat": "coding",
             "end": "10:20",
-            "cat": "coding",
+            "note": "49 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "49 hits"
+            "start": "10:17",
+            "title": "Claude session · report"
           },
           {
-            "start": "10:21",
+            "cat": "admin",
             "end": "10:23",
-            "cat": "admin",
+            "note": "linkedin.com",
             "src": "macos",
-            "title": "Feed | LinkedIn",
-            "note": "linkedin.com"
+            "start": "10:21",
+            "title": "Feed | LinkedIn"
           },
           {
-            "start": "10:25",
+            "cat": "admin",
             "end": "10:27",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "10:25",
+            "title": "Outlook"
           },
           {
-            "start": "10:31",
+            "cat": "admin",
             "end": "10:36",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,671) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "10:31",
+            "title": "Inbox (3,671) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "10:36",
+            "cat": "admin",
             "end": "10:38",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-            "note": "sport.mq.edu.au"
+            "start": "10:36",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
           },
           {
-            "start": "10:40",
+            "cat": "coding",
             "end": "10:44",
-            "cat": "coding",
+            "note": "41 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "41 hits"
+            "start": "10:40",
+            "title": "Claude session · report"
           },
           {
-            "start": "10:45",
+            "cat": "admin",
             "end": "10:48",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,671) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "10:45",
+            "title": "Inbox (3,671) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "10:49",
+            "cat": "admin",
             "end": "10:51",
-            "cat": "admin",
+            "note": "linkedin.com",
             "src": "macos",
-            "title": "Feed | LinkedIn",
-            "note": "linkedin.com"
+            "start": "10:49",
+            "title": "Feed | LinkedIn"
           },
           {
-            "start": "10:51",
+            "cat": "admin",
             "end": "10:52",
-            "cat": "admin",
+            "note": "linkedin.com",
             "src": "macos",
-            "title": "Notifications | LinkedIn",
-            "note": "linkedin.com"
+            "start": "10:51",
+            "title": "Notifications | LinkedIn"
           },
           {
-            "start": "10:53",
+            "cat": "admin",
             "end": "10:55",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,671) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "10:53",
+            "title": "Inbox (3,671) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "11:04",
+            "cat": "admin",
             "end": "11:05",
-            "cat": "admin",
+            "note": "linkedin.com",
             "src": "macos",
-            "title": "Feed | LinkedIn",
-            "note": "linkedin.com"
+            "start": "11:04",
+            "title": "Feed | LinkedIn"
           },
           {
-            "start": "11:07",
+            "cat": "admin",
             "end": "11:09",
-            "cat": "admin",
+            "note": "com.tinyspeck.slackmacgap",
             "src": "macos",
-            "title": "slackmacgap",
-            "note": "com.tinyspeck.slackmacgap"
+            "start": "11:07",
+            "title": "slackmacgap"
           },
           {
-            "start": "11:09",
+            "cat": "admin",
             "end": "11:23",
-            "cat": "admin",
+            "note": "linkedin.com",
             "src": "macos",
-            "title": "Post | LinkedIn",
-            "note": "linkedin.com"
+            "start": "11:09",
+            "title": "Post | LinkedIn"
           },
           {
-            "start": "11:57",
+            "cat": "coding",
             "end": "11:58",
-            "cat": "coding",
+            "note": "github.com",
             "src": "macos",
-            "title": "incoai/splash: A local inference engine for Apple silicon, b",
-            "note": "github.com"
+            "start": "11:57",
+            "title": "incoai/splash: A local inference engine for Apple silicon, b"
           },
           {
-            "start": "12:00",
+            "cat": "coding",
             "end": "12:10",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "12:00",
+            "title": "codex"
           },
           {
-            "start": "13:30",
+            "cat": "coding",
             "end": "13:34",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "13:30",
+            "title": "VSCode"
           },
           {
-            "start": "13:40",
+            "cat": "coding",
             "end": "13:43",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "13:40",
+            "title": "VSCode"
           },
           {
-            "start": "13:45",
+            "cat": "coding",
             "end": "13:47",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "13:45",
+            "title": "VSCode"
           },
           {
-            "start": "13:48",
+            "cat": "writing",
             "end": "13:50",
-            "cat": "writing",
+            "note": "drive.google.com",
             "src": "macos",
-            "title": "My Drive - Google Drive",
-            "note": "drive.google.com"
+            "start": "13:48",
+            "title": "My Drive - Google Drive"
           },
           {
-            "start": "13:50",
+            "cat": "coding",
             "end": "13:52",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "13:50",
+            "title": "codex"
           },
           {
-            "start": "13:52",
+            "cat": "coding",
             "end": "13:53",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "13:52",
+            "title": "codex"
           },
           {
-            "start": "13:53",
+            "cat": "coding",
             "end": "13:55",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "13:53",
+            "title": "codex"
           },
           {
-            "start": "13:55",
+            "cat": "coding",
             "end": "13:56",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "13:55",
+            "title": "codex"
           },
           {
-            "start": "13:56",
+            "cat": "research",
             "end": "13:57",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "2407.07403v2.pdf",
-            "note": "arxiv.org"
+            "start": "13:56",
+            "title": "2407.07403v2.pdf"
           },
           {
-            "start": "14:06",
+            "cat": "coding",
             "end": "14:09",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "14:06",
+            "title": "codex"
           },
           {
-            "start": "14:11",
+            "cat": "coding",
             "end": "14:14",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "14:11",
+            "title": "VSCode"
           },
           {
-            "start": "14:15",
+            "cat": "coding",
             "end": "14:19",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "14:15",
+            "title": "codex"
           },
           {
-            "start": "14:20",
+            "cat": "coding",
             "end": "14:31",
-            "cat": "coding",
+            "note": "238 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "238 hits"
+            "start": "14:20",
+            "title": "Claude session · report"
           },
           {
-            "start": "14:31",
+            "cat": "writing",
             "end": "14:36",
-            "cat": "writing",
+            "note": "drive.google.com",
             "src": "macos",
-            "title": "My Drive - Google Drive",
-            "note": "drive.google.com"
+            "start": "14:31",
+            "title": "My Drive - Google Drive"
           },
           {
-            "start": "14:38",
+            "cat": "coding",
             "end": "14:41",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "14:38",
+            "title": "VSCode"
           },
           {
-            "start": "14:41",
+            "cat": "coding",
             "end": "14:45",
-            "cat": "coding",
+            "note": "55 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "55 hits"
+            "start": "14:41",
+            "title": "Claude session · report"
           },
           {
-            "start": "14:49",
+            "cat": "coding",
             "end": "14:50",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "14:49",
+            "title": "VSCode"
           },
           {
-            "start": "14:50",
+            "cat": "writing",
             "end": "14:51",
-            "cat": "writing",
+            "note": "drive.google.com",
             "src": "macos",
-            "title": "My Drive - Google Drive",
-            "note": "drive.google.com"
+            "start": "14:50",
+            "title": "My Drive - Google Drive"
           },
           {
-            "start": "14:51",
+            "cat": "personal",
             "end": "14:52",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "（1）CMU AI代理2026:17。人工智能代理-YouTube",
-            "note": "youtube.com"
+            "start": "14:51",
+            "title": "（1）CMU AI代理2026:17。人工智能代理-YouTube"
           },
           {
-            "start": "14:56",
+            "cat": "personal",
             "end": "14:58",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "（1）CMU AI代理2026:17。人工智能代理-YouTube",
-            "note": "youtube.com"
+            "start": "14:56",
+            "title": "（1）CMU AI代理2026:17。人工智能代理-YouTube"
           },
           {
-            "start": "14:58",
+            "cat": "coding",
             "end": "15:11",
-            "cat": "coding",
+            "note": "zorazrw.github.io",
             "src": "macos",
-            "title": "Zora Wang",
-            "note": "zorazrw.github.io"
+            "start": "14:58",
+            "title": "Zora Wang"
           },
           {
-            "start": "15:12",
+            "cat": "coding",
             "end": "15:28",
-            "cat": "coding",
+            "note": "zorazrw.github.io",
             "src": "macos",
-            "title": "Zora Wang",
-            "note": "zorazrw.github.io"
+            "start": "15:12",
+            "title": "Zora Wang"
           },
           {
-            "start": "15:41",
+            "cat": "coding",
             "end": "15:43",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "15:41",
+            "title": "codex"
           },
           {
-            "start": "15:48",
-            "end": "15:49",
             "cat": "writing",
+            "end": "15:49",
+            "note": "drive.google.com",
             "src": "macos",
-            "title": "Ask Gemini - Google Drive",
-            "note": "drive.google.com"
+            "start": "15:48",
+            "title": "Ask Gemini - Google Drive"
           },
           {
-            "start": "19:26",
-            "end": "19:28",
             "cat": "research",
+            "end": "19:28",
+            "note": "adaren100.github.io",
             "src": "macos",
-            "title": "Ada's Notes",
-            "note": "adaren100.github.io"
+            "start": "19:26",
+            "title": "Ada's Notes"
           }
         ],
+        "key": "2026-12-18",
         "logged": 144,
-        "real": 105,
-        "deep": 105,
         "ratio": 0.7293394226113804,
+        "real": 105,
         "stats": {
           "contextSwitches": 15,
-          "tabsOpened": 0,
+          "justOneMoreThing": 0,
           "longestFocus": "1h 3m",
-          "justOneMoreThing": 0
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
-        "key": "2026-12-19",
-        "dayNum": 19,
-        "dow": 6,
-        "weekend": true,
-        "dateShort": "Sat, Dec 19",
         "dateLong": "Saturday, December 19",
-        "dayStart": "10:20",
+        "dateShort": "Sat, Dec 19",
         "dayEnd": "11:15",
+        "dayNum": 19,
+        "dayStart": "10:20",
+        "deep": 12,
+        "dow": 6,
         "events": [
           {
-            "start": "10:20",
-            "end": "10:25",
             "cat": "coding",
+            "end": "10:25",
+            "note": "2 hits",
             "src": "local",
-            "title": "data.js",
-            "note": "2 hits"
+            "start": "10:20",
+            "title": "data.js"
           },
           {
-            "start": "11:08",
-            "end": "11:15",
             "cat": "writing",
+            "end": "11:15",
+            "note": "6 hits",
             "src": "local",
-            "title": "2026-12-18-human-oversight-of-ai-research.md",
-            "note": "6 hits"
+            "start": "11:08",
+            "title": "2026-12-18-human-oversight-of-ai-research.md"
           }
         ],
+        "key": "2026-12-19",
         "logged": 12,
-        "real": 12,
-        "deep": 12,
         "ratio": 1.0,
+        "real": 12,
         "stats": {
           "contextSwitches": 1,
-          "tabsOpened": 0,
+          "justOneMoreThing": 0,
           "longestFocus": "12m",
-          "justOneMoreThing": 0
-        }
+          "tabsOpened": 0
+        },
+        "weekend": true
       },
       {
         "key": "2026-12-20",
@@ -115013,43 +115013,235 @@
         "weekend": true,
         "dateShort": "Sun, Dec 20",
         "dateLong": "Sunday, December 20",
-        "dayStart": "10:00",
-        "dayEnd": "10:20",
+        "dayStart": "10:07",
+        "dayEnd": "22:54",
         "events": [
-          {
-            "start": "10:00",
-            "end": "10:07",
-            "cat": "writing",
-            "src": "local",
-            "title": "2026-12-18-abundance-wealth-counselors.md",
-            "note": "2 hits"
-          },
           {
             "start": "10:07",
             "end": "10:17",
             "cat": "personal",
-            "src": "chrome",
-            "title": "（1）CMU AI代理2026:17。人工智能代理-YouTube",
+            "src": "macos",
+            "title": "(1) CMU AI Agents 2026: 17. AI Agents for Human Work - YouTu",
             "note": "youtube.com"
           },
           {
             "start": "10:17",
-            "end": "10:20",
+            "end": "10:37",
             "cat": "coding",
-            "src": "chrome",
+            "src": "macos",
             "title": "Chat — Muse",
             "note": "muse.ai"
+          },
+          {
+            "start": "10:43",
+            "end": "10:45",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Chat — Muse",
+            "note": "muse.ai"
+          },
+          {
+            "start": "10:45",
+            "end": "11:17",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(1) CMU AI Agents 2026: 17. AI Agents for Human Work - YouTu",
+            "note": "youtube.com"
+          },
+          {
+            "start": "12:16",
+            "end": "12:21",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(1) CMU AI Agents 2026: 17. AI Agents for Human Work - YouTu",
+            "note": "youtube.com"
+          },
+          {
+            "start": "12:21",
+            "end": "12:42",
+            "cat": "research",
+            "src": "macos",
+            "title": "Efficient Test-Time Adaptation through Human-Agent Interacti",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "12:49",
+            "end": "12:53",
+            "cat": "research",
+            "src": "macos",
+            "title": "Efficient Test-Time Adaptation through Human-Agent Interacti",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "12:55",
+            "end": "13:08",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Models: 'qwen' | OpenRouter",
+            "note": "openrouter.ai"
+          },
+          {
+            "start": "13:11",
+            "end": "13:13",
+            "cat": "coding",
+            "src": "macos",
+            "title": "StonyBrookNLP/appworld: 🌍 AppWorld: A Controllable World of ",
+            "note": "github.com"
+          },
+          {
+            "start": "13:16",
+            "end": "13:18",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Outlook",
+            "note": "com.microsoft.Outlook"
+          },
+          {
+            "start": "13:30",
+            "end": "13:45",
+            "cat": "coding",
+            "src": "macos",
+            "title": "StonyBrookNLP/appworld: 🌍 AppWorld: A Controllable World of ",
+            "note": "github.com"
+          },
+          {
+            "start": "13:45",
+            "end": "13:48",
+            "cat": "coding",
+            "src": "macos",
+            "title": "harbor-framework/harbor: Framework for evaluating and improv",
+            "note": "github.com"
+          },
+          {
+            "start": "13:58",
+            "end": "14:01",
+            "cat": "coding",
+            "src": "macos",
+            "title": "harbor-framework/harbor: Framework for evaluating and improv",
+            "note": "github.com"
+          },
+          {
+            "start": "14:01",
+            "end": "14:17",
+            "cat": "research",
+            "src": "macos",
+            "title": "2410.19743v1.pdf",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "14:17",
+            "end": "14:20",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Outlook",
+            "note": "com.microsoft.Outlook"
+          },
+          {
+            "start": "14:20",
+            "end": "15:38",
+            "cat": "research",
+            "src": "macos",
+            "title": "2410.19743v1.pdf",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "15:38",
+            "end": "16:13",
+            "cat": "personal",
+            "src": "macos",
+            "title": "Claude Options",
+            "note": "chrome-extension://fcoeoabgfenejglbffodg"
+          },
+          {
+            "start": "16:15",
+            "end": "16:51",
+            "cat": "personal",
+            "src": "macos",
+            "title": "Claude Options",
+            "note": "chrome-extension://fcoeoabgfenejglbffodg"
+          },
+          {
+            "start": "16:59",
+            "end": "17:01",
+            "cat": "personal",
+            "src": "macos",
+            "title": "Claude Options",
+            "note": "chrome-extension://fcoeoabgfenejglbffodg"
+          },
+          {
+            "start": "19:24",
+            "end": "19:28",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,682) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "19:47",
+            "end": "20:34",
+            "cat": "research",
+            "src": "macos",
+            "title": "Looped Qwen3.8-27B: Retrofitting Recurrent Depth onto a Froz",
+            "note": "blog.tiltastech.com"
+          },
+          {
+            "start": "21:03",
+            "end": "21:12",
+            "cat": "research",
+            "src": "macos",
+            "title": "Looped Qwen3.8-27B: Retrofitting Recurrent Depth onto a Froz",
+            "note": "blog.tiltastech.com"
+          },
+          {
+            "start": "21:12",
+            "end": "21:19",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Prepare for your stay with the My Club Med app! - ada.ren.cn",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "21:20",
+            "end": "21:30",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,682) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "21:33",
+            "end": "21:38",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,682) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "21:47",
+            "end": "21:57",
+            "cat": "research",
+            "src": "macos",
+            "title": "Staying in the loop: Measuring human oversight of agent-medi",
+            "note": "openai.com"
+          },
+          {
+            "start": "22:13",
+            "end": "22:54",
+            "cat": "research",
+            "src": "macos",
+            "title": "Staying in the loop: Measuring human oversight of agent-medi",
+            "note": "openai.com"
           }
         ],
-        "logged": 19,
-        "real": 9,
-        "deep": 9,
-        "ratio": 0.48293443487859156,
+        "logged": 434,
+        "real": 283,
+        "deep": 283,
+        "ratio": 0.6529046350742664,
         "stats": {
-          "contextSwitches": 2,
-          "tabsOpened": 6,
-          "longestFocus": "6m",
-          "justOneMoreThing": 0
+          "contextSwitches": 14,
+          "tabsOpened": 0,
+          "longestFocus": "1h 18m",
+          "justOneMoreThing": 2
         }
       },
       {
@@ -115059,17 +115251,34 @@
         "weekend": false,
         "dateShort": "Mon, Dec 21",
         "dateLong": "Monday, December 21",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "08:33",
+        "dayEnd": "10:22",
+        "events": [
+          {
+            "start": "08:33",
+            "end": "08:38",
+            "cat": "writing",
+            "src": "local",
+            "title": "tab_main_results.tex",
+            "note": "1 hit"
+          },
+          {
+            "start": "10:16",
+            "end": "10:22",
+            "cat": "coding",
+            "src": "local",
+            "title": "dabstep_qwen37flash_1748_oracle.html",
+            "note": "1 hit"
+          }
+        ],
+        "logged": 11,
+        "real": 11,
+        "deep": 11,
+        "ratio": 1.0,
         "stats": {
-          "contextSwitches": 0,
+          "contextSwitches": 1,
           "tabsOpened": 0,
-          "longestFocus": "0m",
+          "longestFocus": "11m",
           "justOneMoreThing": 0
         }
       },
@@ -120412,392 +120621,392 @@
       "weekend": false
     },
     {
-      "key": "2026-12-18",
-      "dayNum": 18,
-      "dow": 5,
-      "weekend": false,
-      "dateShort": "Fri, Dec 18",
       "dateLong": "Friday, December 18",
-      "dayStart": "10:16",
+      "dateShort": "Fri, Dec 18",
       "dayEnd": "19:28",
+      "dayNum": 18,
+      "dayStart": "10:16",
+      "deep": 105,
+      "dow": 5,
       "events": [
         {
-          "start": "10:16",
+          "cat": "coding",
           "end": "10:17",
-          "cat": "coding",
+          "note": "49 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "49 hits"
+          "start": "10:16",
+          "title": "Claude session · report"
         },
         {
-          "start": "10:17",
+          "cat": "coding",
           "end": "10:20",
-          "cat": "coding",
+          "note": "49 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "49 hits"
+          "start": "10:17",
+          "title": "Claude session · report"
         },
         {
-          "start": "10:21",
+          "cat": "admin",
           "end": "10:23",
-          "cat": "admin",
+          "note": "linkedin.com",
           "src": "macos",
-          "title": "Feed | LinkedIn",
-          "note": "linkedin.com"
+          "start": "10:21",
+          "title": "Feed | LinkedIn"
         },
         {
-          "start": "10:25",
+          "cat": "admin",
           "end": "10:27",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "10:25",
+          "title": "Outlook"
         },
         {
-          "start": "10:31",
+          "cat": "admin",
           "end": "10:36",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,671) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "10:31",
+          "title": "Inbox (3,671) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "10:36",
+          "cat": "admin",
           "end": "10:38",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-          "note": "sport.mq.edu.au"
+          "start": "10:36",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
         },
         {
-          "start": "10:40",
+          "cat": "coding",
           "end": "10:44",
-          "cat": "coding",
+          "note": "41 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "41 hits"
+          "start": "10:40",
+          "title": "Claude session · report"
         },
         {
-          "start": "10:45",
+          "cat": "admin",
           "end": "10:48",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,671) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "10:45",
+          "title": "Inbox (3,671) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "10:49",
+          "cat": "admin",
           "end": "10:51",
-          "cat": "admin",
+          "note": "linkedin.com",
           "src": "macos",
-          "title": "Feed | LinkedIn",
-          "note": "linkedin.com"
+          "start": "10:49",
+          "title": "Feed | LinkedIn"
         },
         {
-          "start": "10:51",
+          "cat": "admin",
           "end": "10:52",
-          "cat": "admin",
+          "note": "linkedin.com",
           "src": "macos",
-          "title": "Notifications | LinkedIn",
-          "note": "linkedin.com"
+          "start": "10:51",
+          "title": "Notifications | LinkedIn"
         },
         {
-          "start": "10:53",
+          "cat": "admin",
           "end": "10:55",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,671) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "10:53",
+          "title": "Inbox (3,671) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "11:04",
+          "cat": "admin",
           "end": "11:05",
-          "cat": "admin",
+          "note": "linkedin.com",
           "src": "macos",
-          "title": "Feed | LinkedIn",
-          "note": "linkedin.com"
+          "start": "11:04",
+          "title": "Feed | LinkedIn"
         },
         {
-          "start": "11:07",
+          "cat": "admin",
           "end": "11:09",
-          "cat": "admin",
+          "note": "com.tinyspeck.slackmacgap",
           "src": "macos",
-          "title": "slackmacgap",
-          "note": "com.tinyspeck.slackmacgap"
+          "start": "11:07",
+          "title": "slackmacgap"
         },
         {
-          "start": "11:09",
+          "cat": "admin",
           "end": "11:23",
-          "cat": "admin",
+          "note": "linkedin.com",
           "src": "macos",
-          "title": "Post | LinkedIn",
-          "note": "linkedin.com"
+          "start": "11:09",
+          "title": "Post | LinkedIn"
         },
         {
-          "start": "11:57",
+          "cat": "coding",
           "end": "11:58",
-          "cat": "coding",
+          "note": "github.com",
           "src": "macos",
-          "title": "incoai/splash: A local inference engine for Apple silicon, b",
-          "note": "github.com"
+          "start": "11:57",
+          "title": "incoai/splash: A local inference engine for Apple silicon, b"
         },
         {
-          "start": "12:00",
+          "cat": "coding",
           "end": "12:10",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "12:00",
+          "title": "codex"
         },
         {
-          "start": "13:30",
+          "cat": "coding",
           "end": "13:34",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "13:30",
+          "title": "VSCode"
         },
         {
-          "start": "13:40",
+          "cat": "coding",
           "end": "13:43",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "13:40",
+          "title": "VSCode"
         },
         {
-          "start": "13:45",
+          "cat": "coding",
           "end": "13:47",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "13:45",
+          "title": "VSCode"
         },
         {
-          "start": "13:48",
+          "cat": "writing",
           "end": "13:50",
-          "cat": "writing",
+          "note": "drive.google.com",
           "src": "macos",
-          "title": "My Drive - Google Drive",
-          "note": "drive.google.com"
+          "start": "13:48",
+          "title": "My Drive - Google Drive"
         },
         {
-          "start": "13:50",
+          "cat": "coding",
           "end": "13:52",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "13:50",
+          "title": "codex"
         },
         {
-          "start": "13:52",
+          "cat": "coding",
           "end": "13:53",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "13:52",
+          "title": "codex"
         },
         {
-          "start": "13:53",
+          "cat": "coding",
           "end": "13:55",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "13:53",
+          "title": "codex"
         },
         {
-          "start": "13:55",
+          "cat": "coding",
           "end": "13:56",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "13:55",
+          "title": "codex"
         },
         {
-          "start": "13:56",
+          "cat": "research",
           "end": "13:57",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "2407.07403v2.pdf",
-          "note": "arxiv.org"
+          "start": "13:56",
+          "title": "2407.07403v2.pdf"
         },
         {
-          "start": "14:06",
+          "cat": "coding",
           "end": "14:09",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "14:06",
+          "title": "codex"
         },
         {
-          "start": "14:11",
+          "cat": "coding",
           "end": "14:14",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "14:11",
+          "title": "VSCode"
         },
         {
-          "start": "14:15",
+          "cat": "coding",
           "end": "14:19",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "14:15",
+          "title": "codex"
         },
         {
-          "start": "14:20",
+          "cat": "coding",
           "end": "14:31",
-          "cat": "coding",
+          "note": "238 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "238 hits"
+          "start": "14:20",
+          "title": "Claude session · report"
         },
         {
-          "start": "14:31",
+          "cat": "writing",
           "end": "14:36",
-          "cat": "writing",
+          "note": "drive.google.com",
           "src": "macos",
-          "title": "My Drive - Google Drive",
-          "note": "drive.google.com"
+          "start": "14:31",
+          "title": "My Drive - Google Drive"
         },
         {
-          "start": "14:38",
+          "cat": "coding",
           "end": "14:41",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "14:38",
+          "title": "VSCode"
         },
         {
-          "start": "14:41",
+          "cat": "coding",
           "end": "14:45",
-          "cat": "coding",
+          "note": "55 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "55 hits"
+          "start": "14:41",
+          "title": "Claude session · report"
         },
         {
-          "start": "14:49",
+          "cat": "coding",
           "end": "14:50",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "14:49",
+          "title": "VSCode"
         },
         {
-          "start": "14:50",
+          "cat": "writing",
           "end": "14:51",
-          "cat": "writing",
+          "note": "drive.google.com",
           "src": "macos",
-          "title": "My Drive - Google Drive",
-          "note": "drive.google.com"
+          "start": "14:50",
+          "title": "My Drive - Google Drive"
         },
         {
-          "start": "14:51",
+          "cat": "personal",
           "end": "14:52",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "（1）CMU AI代理2026:17。人工智能代理-YouTube",
-          "note": "youtube.com"
+          "start": "14:51",
+          "title": "（1）CMU AI代理2026:17。人工智能代理-YouTube"
         },
         {
-          "start": "14:56",
+          "cat": "personal",
           "end": "14:58",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "（1）CMU AI代理2026:17。人工智能代理-YouTube",
-          "note": "youtube.com"
+          "start": "14:56",
+          "title": "（1）CMU AI代理2026:17。人工智能代理-YouTube"
         },
         {
-          "start": "14:58",
+          "cat": "coding",
           "end": "15:11",
-          "cat": "coding",
+          "note": "zorazrw.github.io",
           "src": "macos",
-          "title": "Zora Wang",
-          "note": "zorazrw.github.io"
+          "start": "14:58",
+          "title": "Zora Wang"
         },
         {
-          "start": "15:12",
+          "cat": "coding",
           "end": "15:28",
-          "cat": "coding",
+          "note": "zorazrw.github.io",
           "src": "macos",
-          "title": "Zora Wang",
-          "note": "zorazrw.github.io"
+          "start": "15:12",
+          "title": "Zora Wang"
         },
         {
-          "start": "15:41",
+          "cat": "coding",
           "end": "15:43",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "15:41",
+          "title": "codex"
         },
         {
-          "start": "15:48",
-          "end": "15:49",
           "cat": "writing",
+          "end": "15:49",
+          "note": "drive.google.com",
           "src": "macos",
-          "title": "Ask Gemini - Google Drive",
-          "note": "drive.google.com"
+          "start": "15:48",
+          "title": "Ask Gemini - Google Drive"
         },
         {
-          "start": "19:26",
-          "end": "19:28",
           "cat": "research",
+          "end": "19:28",
+          "note": "adaren100.github.io",
           "src": "macos",
-          "title": "Ada's Notes",
-          "note": "adaren100.github.io"
+          "start": "19:26",
+          "title": "Ada's Notes"
         }
       ],
+      "key": "2026-12-18",
       "logged": 144,
-      "real": 105,
-      "deep": 105,
       "ratio": 0.7293394226113804,
+      "real": 105,
       "stats": {
         "contextSwitches": 15,
-        "tabsOpened": 0,
+        "justOneMoreThing": 0,
         "longestFocus": "1h 3m",
-        "justOneMoreThing": 0
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
-      "key": "2026-12-19",
-      "dayNum": 19,
-      "dow": 6,
-      "weekend": true,
-      "dateShort": "Sat, Dec 19",
       "dateLong": "Saturday, December 19",
-      "dayStart": "10:20",
+      "dateShort": "Sat, Dec 19",
       "dayEnd": "11:15",
+      "dayNum": 19,
+      "dayStart": "10:20",
+      "deep": 12,
+      "dow": 6,
       "events": [
         {
-          "start": "10:20",
-          "end": "10:25",
           "cat": "coding",
+          "end": "10:25",
+          "note": "2 hits",
           "src": "local",
-          "title": "data.js",
-          "note": "2 hits"
+          "start": "10:20",
+          "title": "data.js"
         },
         {
-          "start": "11:08",
-          "end": "11:15",
           "cat": "writing",
+          "end": "11:15",
+          "note": "6 hits",
           "src": "local",
-          "title": "2026-12-18-human-oversight-of-ai-research.md",
-          "note": "6 hits"
+          "start": "11:08",
+          "title": "2026-12-18-human-oversight-of-ai-research.md"
         }
       ],
+      "key": "2026-12-19",
       "logged": 12,
-      "real": 12,
-      "deep": 12,
       "ratio": 1.0,
+      "real": 12,
       "stats": {
         "contextSwitches": 1,
-        "tabsOpened": 0,
+        "justOneMoreThing": 0,
         "longestFocus": "12m",
-        "justOneMoreThing": 0
-      }
+        "tabsOpened": 0
+      },
+      "weekend": true
     },
     {
       "key": "2026-12-20",
@@ -120806,43 +121015,235 @@
       "weekend": true,
       "dateShort": "Sun, Dec 20",
       "dateLong": "Sunday, December 20",
-      "dayStart": "10:00",
-      "dayEnd": "10:20",
+      "dayStart": "10:07",
+      "dayEnd": "22:54",
       "events": [
-        {
-          "start": "10:00",
-          "end": "10:07",
-          "cat": "writing",
-          "src": "local",
-          "title": "2026-12-18-abundance-wealth-counselors.md",
-          "note": "2 hits"
-        },
         {
           "start": "10:07",
           "end": "10:17",
           "cat": "personal",
-          "src": "chrome",
-          "title": "（1）CMU AI代理2026:17。人工智能代理-YouTube",
+          "src": "macos",
+          "title": "(1) CMU AI Agents 2026: 17. AI Agents for Human Work - YouTu",
           "note": "youtube.com"
         },
         {
           "start": "10:17",
-          "end": "10:20",
+          "end": "10:37",
           "cat": "coding",
-          "src": "chrome",
+          "src": "macos",
           "title": "Chat — Muse",
           "note": "muse.ai"
+        },
+        {
+          "start": "10:43",
+          "end": "10:45",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Chat — Muse",
+          "note": "muse.ai"
+        },
+        {
+          "start": "10:45",
+          "end": "11:17",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(1) CMU AI Agents 2026: 17. AI Agents for Human Work - YouTu",
+          "note": "youtube.com"
+        },
+        {
+          "start": "12:16",
+          "end": "12:21",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(1) CMU AI Agents 2026: 17. AI Agents for Human Work - YouTu",
+          "note": "youtube.com"
+        },
+        {
+          "start": "12:21",
+          "end": "12:42",
+          "cat": "research",
+          "src": "macos",
+          "title": "Efficient Test-Time Adaptation through Human-Agent Interacti",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "12:49",
+          "end": "12:53",
+          "cat": "research",
+          "src": "macos",
+          "title": "Efficient Test-Time Adaptation through Human-Agent Interacti",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "12:55",
+          "end": "13:08",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Models: 'qwen' | OpenRouter",
+          "note": "openrouter.ai"
+        },
+        {
+          "start": "13:11",
+          "end": "13:13",
+          "cat": "coding",
+          "src": "macos",
+          "title": "StonyBrookNLP/appworld: 🌍 AppWorld: A Controllable World of ",
+          "note": "github.com"
+        },
+        {
+          "start": "13:16",
+          "end": "13:18",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Outlook",
+          "note": "com.microsoft.Outlook"
+        },
+        {
+          "start": "13:30",
+          "end": "13:45",
+          "cat": "coding",
+          "src": "macos",
+          "title": "StonyBrookNLP/appworld: 🌍 AppWorld: A Controllable World of ",
+          "note": "github.com"
+        },
+        {
+          "start": "13:45",
+          "end": "13:48",
+          "cat": "coding",
+          "src": "macos",
+          "title": "harbor-framework/harbor: Framework for evaluating and improv",
+          "note": "github.com"
+        },
+        {
+          "start": "13:58",
+          "end": "14:01",
+          "cat": "coding",
+          "src": "macos",
+          "title": "harbor-framework/harbor: Framework for evaluating and improv",
+          "note": "github.com"
+        },
+        {
+          "start": "14:01",
+          "end": "14:17",
+          "cat": "research",
+          "src": "macos",
+          "title": "2410.19743v1.pdf",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "14:17",
+          "end": "14:20",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Outlook",
+          "note": "com.microsoft.Outlook"
+        },
+        {
+          "start": "14:20",
+          "end": "15:38",
+          "cat": "research",
+          "src": "macos",
+          "title": "2410.19743v1.pdf",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "15:38",
+          "end": "16:13",
+          "cat": "personal",
+          "src": "macos",
+          "title": "Claude Options",
+          "note": "chrome-extension://fcoeoabgfenejglbffodg"
+        },
+        {
+          "start": "16:15",
+          "end": "16:51",
+          "cat": "personal",
+          "src": "macos",
+          "title": "Claude Options",
+          "note": "chrome-extension://fcoeoabgfenejglbffodg"
+        },
+        {
+          "start": "16:59",
+          "end": "17:01",
+          "cat": "personal",
+          "src": "macos",
+          "title": "Claude Options",
+          "note": "chrome-extension://fcoeoabgfenejglbffodg"
+        },
+        {
+          "start": "19:24",
+          "end": "19:28",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,682) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "19:47",
+          "end": "20:34",
+          "cat": "research",
+          "src": "macos",
+          "title": "Looped Qwen3.8-27B: Retrofitting Recurrent Depth onto a Froz",
+          "note": "blog.tiltastech.com"
+        },
+        {
+          "start": "21:03",
+          "end": "21:12",
+          "cat": "research",
+          "src": "macos",
+          "title": "Looped Qwen3.8-27B: Retrofitting Recurrent Depth onto a Froz",
+          "note": "blog.tiltastech.com"
+        },
+        {
+          "start": "21:12",
+          "end": "21:19",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Prepare for your stay with the My Club Med app! - ada.ren.cn",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "21:20",
+          "end": "21:30",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,682) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "21:33",
+          "end": "21:38",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,682) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "21:47",
+          "end": "21:57",
+          "cat": "research",
+          "src": "macos",
+          "title": "Staying in the loop: Measuring human oversight of agent-medi",
+          "note": "openai.com"
+        },
+        {
+          "start": "22:13",
+          "end": "22:54",
+          "cat": "research",
+          "src": "macos",
+          "title": "Staying in the loop: Measuring human oversight of agent-medi",
+          "note": "openai.com"
         }
       ],
-      "logged": 19,
-      "real": 9,
-      "deep": 9,
-      "ratio": 0.48293443487859156,
+      "logged": 434,
+      "real": 283,
+      "deep": 283,
+      "ratio": 0.6529046350742664,
       "stats": {
-        "contextSwitches": 2,
-        "tabsOpened": 6,
-        "longestFocus": "6m",
-        "justOneMoreThing": 0
+        "contextSwitches": 14,
+        "tabsOpened": 0,
+        "longestFocus": "1h 18m",
+        "justOneMoreThing": 2
       }
     },
     {
@@ -120852,17 +121253,34 @@
       "weekend": false,
       "dateShort": "Mon, Dec 21",
       "dateLong": "Monday, December 21",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "08:33",
+      "dayEnd": "10:22",
+      "events": [
+        {
+          "start": "08:33",
+          "end": "08:38",
+          "cat": "writing",
+          "src": "local",
+          "title": "tab_main_results.tex",
+          "note": "1 hit"
+        },
+        {
+          "start": "10:16",
+          "end": "10:22",
+          "cat": "coding",
+          "src": "local",
+          "title": "dabstep_qwen37flash_1748_oracle.html",
+          "note": "1 hit"
+        }
+      ],
+      "logged": 11,
+      "real": 11,
+      "deep": 11,
+      "ratio": 1.0,
       "stats": {
-        "contextSwitches": 0,
+        "contextSwitches": 1,
         "tabsOpened": 0,
-        "longestFocus": "0m",
+        "longestFocus": "11m",
         "justOneMoreThing": 0
       }
     },
