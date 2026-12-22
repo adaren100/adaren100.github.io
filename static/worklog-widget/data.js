@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-22T10:20:40+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-23T10:20:44+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -115245,378 +115245,378 @@
         "weekend": true
       },
       {
-        "key": "2026-12-21",
-        "dayNum": 21,
-        "dow": 1,
-        "weekend": false,
-        "dateShort": "Mon, Dec 21",
         "dateLong": "Monday, December 21",
-        "dayStart": "10:19",
+        "dateShort": "Mon, Dec 21",
         "dayEnd": "19:13",
+        "dayNum": 21,
+        "dayStart": "10:19",
+        "deep": 286,
+        "dow": 1,
         "events": [
           {
-            "start": "10:19",
+            "cat": "coding",
             "end": "10:23",
-            "cat": "coding",
+            "note": "file:///Users/ada/Documents/MQ/repo/agen",
             "src": "macos",
-            "title": "dabstep-1748 — qwen3.7-flash (oracle)",
-            "note": "file:///Users/ada/Documents/MQ/repo/agen"
+            "start": "10:19",
+            "title": "dabstep-1748 — qwen3.7-flash (oracle)"
           },
           {
-            "start": "10:34",
+            "cat": "admin",
             "end": "10:36",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,688) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "10:34",
+            "title": "Inbox (3,688) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "10:40",
+            "cat": "admin",
             "end": "10:42",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,688) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "10:40",
+            "title": "Inbox (3,688) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "10:44",
+            "cat": "coding",
             "end": "10:46",
-            "cat": "coding",
+            "note": "muse.ai",
             "src": "macos",
-            "title": "Chat — Muse",
-            "note": "muse.ai"
+            "start": "10:44",
+            "title": "Chat — Muse"
           },
           {
-            "start": "10:47",
+            "cat": "admin",
             "end": "10:51",
-            "cat": "admin",
+            "note": "translate.google.com",
             "src": "macos",
-            "title": "Google Translate",
-            "note": "translate.google.com"
+            "start": "10:47",
+            "title": "Google Translate"
           },
           {
-            "start": "10:51",
+            "cat": "research",
             "end": "11:03",
-            "cat": "research",
+            "note": "openai.com",
             "src": "macos",
-            "title": "Preserving human understanding in the age of superintelligen",
-            "note": "openai.com"
+            "start": "10:51",
+            "title": "Preserving human understanding in the age of superintelligen"
           },
           {
-            "start": "11:03",
+            "cat": "research",
             "end": "11:09",
-            "cat": "research",
+            "note": "openai.com",
             "src": "macos",
-            "title": "Staying in the loop: Measuring human oversight of agent-medi",
-            "note": "openai.com"
+            "start": "11:03",
+            "title": "Staying in the loop: Measuring human oversight of agent-medi"
           },
           {
-            "start": "12:15",
+            "cat": "admin",
             "end": "12:16",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "12:15",
+            "title": "Outlook"
           },
           {
-            "start": "12:16",
+            "cat": "research",
             "end": "12:17",
-            "cat": "research",
+            "note": "openai.com",
             "src": "macos",
-            "title": "Staying in the loop: Measuring human oversight of agent-medi",
-            "note": "openai.com"
+            "start": "12:16",
+            "title": "Staying in the loop: Measuring human oversight of agent-medi"
           },
           {
-            "start": "12:23",
+            "cat": "coding",
             "end": "12:32",
-            "cat": "coding",
+            "note": "openrouter.ai",
             "src": "macos",
-            "title": "Credits | OpenRouter",
-            "note": "openrouter.ai"
+            "start": "12:23",
+            "title": "Credits | OpenRouter"
           },
           {
-            "start": "12:32",
+            "cat": "admin",
             "end": "12:36",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "2026 ALO Wrapped - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "12:32",
+            "title": "2026 ALO Wrapped - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "13:24",
+            "cat": "admin",
             "end": "13:25",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "2026 ALO Wrapped - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "13:24",
+            "title": "2026 ALO Wrapped - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "13:31",
+            "cat": "admin",
             "end": "13:44",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "2026 ALO Wrapped - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "13:31",
+            "title": "2026 ALO Wrapped - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "13:44",
+            "cat": "coding",
             "end": "13:46",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "13:44",
+            "title": "VSCode"
           },
           {
-            "start": "13:48",
+            "cat": "admin",
             "end": "13:55",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "2026 ALO Wrapped - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "13:48",
+            "title": "2026 ALO Wrapped - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "13:55",
+            "cat": "research",
             "end": "13:57",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long",
-            "note": "arxiv.org"
+            "start": "13:55",
+            "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long"
           },
           {
-            "start": "13:57",
+            "cat": "coding",
             "end": "13:59",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "13:57",
+            "title": "codex"
           },
           {
-            "start": "13:59",
+            "cat": "admin",
             "end": "14:07",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-            "note": "sport.mq.edu.au"
+            "start": "13:59",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
           },
           {
-            "start": "14:07",
+            "cat": "coding",
             "end": "14:08",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "14:07",
+            "title": "VSCode"
           },
           {
-            "start": "14:10",
+            "cat": "admin",
             "end": "14:15",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-            "note": "sport.mq.edu.au"
+            "start": "14:10",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
           },
           {
-            "start": "14:15",
+            "cat": "coding",
             "end": "14:26",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "14:15",
+            "title": "VSCode"
           },
           {
-            "start": "14:27",
+            "cat": "coding",
             "end": "14:39",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "14:27",
+            "title": "VSCode"
           },
           {
-            "start": "14:39",
+            "cat": "coding",
             "end": "14:55",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "14:39",
+            "title": "VSCode"
           },
           {
-            "start": "14:55",
+            "cat": "admin",
             "end": "14:57",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-            "note": "sport.mq.edu.au"
+            "start": "14:55",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
           },
           {
-            "start": "14:59",
+            "cat": "coding",
             "end": "15:23",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "14:59",
+            "title": "VSCode"
           },
           {
-            "start": "15:23",
+            "cat": "research",
             "end": "16:03",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "HiL-Bench (Human-in-Loop Benchmark)Do Agents Know When to As",
-            "note": "arxiv.org"
+            "start": "15:23",
+            "title": "HiL-Bench (Human-in-Loop Benchmark)Do Agents Know When to As"
           },
           {
-            "start": "16:03",
+            "cat": "admin",
             "end": "16:12",
-            "cat": "admin",
+            "note": "google.com",
             "src": "macos",
-            "title": "chinese new year 2027 - Google Search",
-            "note": "google.com"
+            "start": "16:03",
+            "title": "chinese new year 2027 - Google Search"
           },
           {
-            "start": "16:15",
+            "cat": "admin",
             "end": "16:18",
-            "cat": "admin",
+            "note": "google.com",
             "src": "macos",
-            "title": "chinese new year 2027 - Google Search",
-            "note": "google.com"
+            "start": "16:15",
+            "title": "chinese new year 2027 - Google Search"
           },
           {
-            "start": "16:19",
+            "cat": "coding",
             "end": "16:40",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "16:19",
+            "title": "VSCode"
           },
           {
-            "start": "16:40",
+            "cat": "research",
             "end": "16:45",
-            "cat": "research",
+            "note": "icml.cc",
             "src": "macos",
-            "title": "Trustworthy AI for Good Workshop",
-            "note": "icml.cc"
+            "start": "16:40",
+            "title": "Trustworthy AI for Good Workshop"
           },
           {
-            "start": "16:45",
+            "cat": "admin",
             "end": "16:46",
-            "cat": "admin",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "16:45",
+            "title": "Outlook"
           },
           {
-            "start": "16:46",
+            "cat": "research",
             "end": "17:06",
-            "cat": "research",
+            "note": "icml.cc",
             "src": "macos",
-            "title": "Trustworthy AI for Good Workshop",
-            "note": "icml.cc"
+            "start": "16:46",
+            "title": "Trustworthy AI for Good Workshop"
           },
           {
-            "start": "17:07",
+            "cat": "research",
             "end": "17:08",
-            "cat": "research",
+            "note": "openai.com",
             "src": "macos",
-            "title": "Staying in the loop: Measuring human oversight of agent-medi",
-            "note": "openai.com"
+            "start": "17:07",
+            "title": "Staying in the loop: Measuring human oversight of agent-medi"
           },
           {
-            "start": "17:08",
+            "cat": "coding",
             "end": "17:17",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "17:08",
+            "title": "VSCode"
           },
           {
-            "start": "17:17",
+            "cat": "coding",
             "end": "17:22",
-            "cat": "coding",
+            "note": "67 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "67 hits"
+            "start": "17:17",
+            "title": "Claude session · report"
           },
           {
-            "start": "17:22",
-            "end": "17:31",
             "cat": "research",
+            "end": "17:31",
+            "note": "openai.com",
             "src": "macos",
-            "title": "People must remain in control of the future | OpenAI",
-            "note": "openai.com"
+            "start": "17:22",
+            "title": "People must remain in control of the future | OpenAI"
           },
           {
-            "start": "17:31",
-            "end": "17:34",
             "cat": "admin",
+            "end": "17:34",
+            "note": "google.com",
             "src": "macos",
-            "title": "Ijcai 2027 acceptance rate - Google Search",
-            "note": "google.com"
+            "start": "17:31",
+            "title": "Ijcai 2027 acceptance rate - Google Search"
           },
           {
-            "start": "17:34",
+            "cat": "coding",
             "end": "18:14",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "17:34",
+            "title": "VSCode"
           },
           {
-            "start": "18:17",
+            "cat": "coding",
             "end": "18:20",
-            "cat": "coding",
+            "note": "7 hits",
             "src": "claude",
-            "title": "Claude session · ada",
-            "note": "7 hits"
+            "start": "18:17",
+            "title": "Claude session · ada"
           },
           {
-            "start": "18:24",
+            "cat": "coding",
             "end": "18:27",
-            "cat": "coding",
+            "note": "6 hits",
             "src": "claude",
-            "title": "Claude session · ada",
-            "note": "6 hits"
+            "start": "18:24",
+            "title": "Claude session · ada"
           },
           {
-            "start": "18:32",
+            "cat": "coding",
             "end": "18:44",
-            "cat": "coding",
+            "note": "21 hits",
             "src": "claude",
-            "title": "Claude session · ada",
-            "note": "21 hits"
+            "start": "18:32",
+            "title": "Claude session · ada"
           },
           {
-            "start": "18:50",
+            "cat": "coding",
             "end": "18:53",
-            "cat": "coding",
+            "note": "6 hits",
             "src": "claude",
-            "title": "Claude session · ada",
-            "note": "6 hits"
+            "start": "18:50",
+            "title": "Claude session · ada"
           },
           {
-            "start": "19:01",
+            "cat": "coding",
             "end": "19:04",
-            "cat": "coding",
+            "note": "6 hits",
             "src": "claude",
-            "title": "Claude session · ada",
-            "note": "6 hits"
+            "start": "19:01",
+            "title": "Claude session · ada"
           },
           {
-            "start": "19:06",
-            "end": "19:13",
             "cat": "coding",
+            "end": "19:13",
+            "note": "29 hits",
             "src": "claude",
-            "title": "Claude session · ada",
-            "note": "29 hits"
+            "start": "19:06",
+            "title": "Claude session · ada"
           }
         ],
+        "key": "2026-12-21",
         "logged": 349,
-        "real": 286,
-        "deep": 286,
         "ratio": 0.8190098445088878,
+        "real": 286,
         "stats": {
           "contextSwitches": 28,
-          "tabsOpened": 0,
+          "justOneMoreThing": 8,
           "longestFocus": "1h 11m",
-          "justOneMoreThing": 8
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
         "key": "2026-12-22",
@@ -115625,17 +115625,9 @@
         "weekend": false,
         "dateShort": "Tue, Dec 22",
         "dateLong": "Tuesday, December 22",
-        "dayStart": "09:15",
-        "dayEnd": "09:39",
+        "dayStart": "09:17",
+        "dayEnd": "18:11",
         "events": [
-          {
-            "start": "09:15",
-            "end": "09:17",
-            "cat": "research",
-            "src": "macos",
-            "title": "AGI HUNT · AI News Daily 2026-12-20 — Today's AI Highlights",
-            "note": "agihunt.info"
-          },
           {
             "start": "09:17",
             "end": "09:22",
@@ -115645,7 +115637,23 @@
             "note": "overleaf.com"
           },
           {
-            "start": "09:29",
+            "start": "09:23",
+            "end": "09:26",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Your Club Med booking confirmation. Booking reference number",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "09:28",
+            "end": "09:29",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "09:30",
             "end": "09:33",
             "cat": "coding",
             "src": "claude",
@@ -115659,17 +115667,441 @@
             "src": "claude",
             "title": "Claude session · ada",
             "note": "42 hits"
+          },
+          {
+            "start": "09:39",
+            "end": "09:42",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Your Club Med booking confirmation. Booking reference number",
+            "note": "drive.google.com"
+          },
+          {
+            "start": "10:03",
+            "end": "10:05",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Solutions | Trenitalia",
+            "note": "lefrecce.it"
+          },
+          {
+            "start": "10:07",
+            "end": "10:09",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Club Med Pragelato-Sestriere - Italian Alps to Turin, Metrop",
+            "note": "google.com"
+          },
+          {
+            "start": "10:27",
+            "end": "10:28",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Solutions | Trenitalia",
+            "note": "lefrecce.it"
+          },
+          {
+            "start": "10:30",
+            "end": "10:34",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Club Med Pragelato-Sestriere - Italian Alps to Archaeologica",
+            "note": "google.com"
+          },
+          {
+            "start": "10:35",
+            "end": "10:38",
+            "cat": "personal",
+            "src": "macos",
+            "title": "OpenAI says an experimental AI model unexpectedly trained a ",
+            "note": "theverge.com"
+          },
+          {
+            "start": "10:43",
+            "end": "10:45",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+            "note": "sport.mq.edu.au"
+          },
+          {
+            "start": "10:45",
+            "end": "10:47",
+            "cat": "research",
+            "src": "macos",
+            "title": "Unexpected goal drift during use of an internal model outsid",
+            "note": "openai.com"
+          },
+          {
+            "start": "10:50",
+            "end": "10:54",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · ada",
+            "note": "42 hits"
+          },
+          {
+            "start": "10:55",
+            "end": "11:07",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "11:26",
+            "end": "11:30",
+            "cat": "writing",
+            "src": "macos",
+            "title": "accomodation and transportation - Google Drive",
+            "note": "drive.google.com"
+          },
+          {
+            "start": "11:30",
+            "end": "11:31",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Club Med Pragelato-Sestriere - Italian Alps to Torino Airpor",
+            "note": "google.com"
+          },
+          {
+            "start": "11:53",
+            "end": "11:57",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Club Med Pragelato-Sestriere - Italian Alps to Torino Airpor",
+            "note": "google.com"
+          },
+          {
+            "start": "11:57",
+            "end": "11:59",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "12:08",
+            "end": "12:11",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Club Med Pragelato-Sestriere - Italian Alps to Torino Airpor",
+            "note": "google.com"
+          },
+          {
+            "start": "13:20",
+            "end": "13:22",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "13:27",
+            "end": "13:39",
+            "cat": "personal",
+            "src": "macos",
+            "title": "[D] Tsinghua ICLR paper withdrawn due to numerous AI generat",
+            "note": "reddit.com"
+          },
+          {
+            "start": "13:42",
+            "end": "13:44",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "13:47",
+            "end": "13:54",
+            "cat": "research",
+            "src": "macos",
+            "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "13:55",
+            "end": "14:06",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "14:06",
+            "end": "14:20",
+            "cat": "research",
+            "src": "macos",
+            "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "14:20",
+            "end": "14:21",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "14:21",
+            "end": "14:26",
+            "cat": "research",
+            "src": "macos",
+            "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "14:26",
+            "end": "14:27",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "14:27",
+            "end": "14:33",
+            "cat": "research",
+            "src": "macos",
+            "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "14:33",
+            "end": "14:35",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "14:35",
+            "end": "14:48",
+            "cat": "research",
+            "src": "macos",
+            "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "14:51",
+            "end": "15:00",
+            "cat": "research",
+            "src": "macos",
+            "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "15:00",
+            "end": "15:03",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "15:31",
+            "end": "15:35",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "15:38",
+            "end": "15:44",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "16:04",
+            "end": "16:05",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "16:07",
+            "end": "16:08",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Anthropic’s alignment evaluations | Anthropic Alignment Blog",
+            "note": "alignment.anthropic.com"
+          },
+          {
+            "start": "16:08",
+            "end": "16:12",
+            "cat": "admin",
+            "src": "macos",
+            "title": "slackmacgap",
+            "note": "com.tinyspeck.slackmacgap"
+          },
+          {
+            "start": "16:12",
+            "end": "16:16",
+            "cat": "writing",
+            "src": "macos",
+            "title": "obsidian",
+            "note": "md.obsidian"
+          },
+          {
+            "start": "16:16",
+            "end": "16:21",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Anthropic’s alignment evaluations | Anthropic Alignment Blog",
+            "note": "alignment.anthropic.com"
+          },
+          {
+            "start": "16:21",
+            "end": "16:25",
+            "cat": "writing",
+            "src": "macos",
+            "title": "obsidian",
+            "note": "md.obsidian"
+          },
+          {
+            "start": "16:26",
+            "end": "16:32",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Alignment faking in large language models \\ Anthropic",
+            "note": "anthropic.com"
+          },
+          {
+            "start": "16:32",
+            "end": "16:34",
+            "cat": "writing",
+            "src": "macos",
+            "title": "obsidian",
+            "note": "md.obsidian"
+          },
+          {
+            "start": "16:34",
+            "end": "16:40",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Pretraining data can play a large role in misalignment | Ant",
+            "note": "alignment.anthropic.com"
+          },
+          {
+            "start": "16:40",
+            "end": "16:44",
+            "cat": "writing",
+            "src": "macos",
+            "title": "obsidian",
+            "note": "md.obsidian"
+          },
+          {
+            "start": "16:44",
+            "end": "16:51",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Teaching Claude why \\ Anthropic",
+            "note": "anthropic.com"
+          },
+          {
+            "start": "16:51",
+            "end": "17:03",
+            "cat": "writing",
+            "src": "macos",
+            "title": "obsidian",
+            "note": "md.obsidian"
+          },
+          {
+            "start": "17:03",
+            "end": "17:13",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Teaching Claude why \\ Anthropic",
+            "note": "anthropic.com"
+          },
+          {
+            "start": "17:13",
+            "end": "17:26",
+            "cat": "writing",
+            "src": "macos",
+            "title": "obsidian",
+            "note": "md.obsidian"
+          },
+          {
+            "start": "17:26",
+            "end": "17:28",
+            "cat": "writing",
+            "src": "macos",
+            "title": "obsidian",
+            "note": "md.obsidian"
+          },
+          {
+            "start": "17:28",
+            "end": "17:29",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "17:30",
+            "end": "17:35",
+            "cat": "writing",
+            "src": "macos",
+            "title": "obsidian",
+            "note": "md.obsidian"
+          },
+          {
+            "start": "17:35",
+            "end": "17:38",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Teaching Claude why \\ Anthropic",
+            "note": "anthropic.com"
+          },
+          {
+            "start": "17:38",
+            "end": "17:44",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+            "note": "sport.mq.edu.au"
+          },
+          {
+            "start": "17:44",
+            "end": "17:47",
+            "cat": "writing",
+            "src": "macos",
+            "title": "obsidian",
+            "note": "md.obsidian"
+          },
+          {
+            "start": "17:47",
+            "end": "18:01",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+            "note": "sport.mq.edu.au"
+          },
+          {
+            "start": "18:01",
+            "end": "18:11",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Transcripts and AI misalignment - Claude",
+            "note": "claude.ai"
           }
         ],
-        "logged": 15,
-        "real": 15,
-        "deep": 15,
-        "ratio": 1.0,
+        "logged": 284,
+        "real": 224,
+        "deep": 224,
+        "ratio": 0.7903830495754518,
         "stats": {
-          "contextSwitches": 2,
+          "contextSwitches": 47,
           "tabsOpened": 0,
-          "longestFocus": "15m",
-          "justOneMoreThing": 0
+          "longestFocus": "1h 26m",
+          "justOneMoreThing": 4
         }
       },
       {
@@ -115679,16 +116111,33 @@
         "weekend": false,
         "dateShort": "Wed, Dec 23",
         "dateLong": "Wednesday, December 23",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
+        "dayStart": "10:08",
+        "dayEnd": "10:34",
+        "events": [
+          {
+            "start": "10:08",
+            "end": "10:33",
+            "cat": "admin",
+            "src": "chrome",
+            "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "10:33",
+            "end": "10:34",
+            "cat": "personal",
+            "src": "chrome",
+            "title": "Booking.com: Search results: Oulx-Cesana-Clavi%C3%A8re-Sestr",
+            "note": "booking.com"
+          }
+        ],
+        "logged": 26,
         "real": 0,
         "deep": 0,
-        "ratio": 0,
+        "ratio": 0.0,
         "stats": {
-          "contextSwitches": 0,
-          "tabsOpened": 0,
+          "contextSwitches": 1,
+          "tabsOpened": 6,
           "longestFocus": "0m",
           "justOneMoreThing": 0
         }
@@ -121616,378 +122065,378 @@
       "weekend": true
     },
     {
-      "key": "2026-12-21",
-      "dayNum": 21,
-      "dow": 1,
-      "weekend": false,
-      "dateShort": "Mon, Dec 21",
       "dateLong": "Monday, December 21",
-      "dayStart": "10:19",
+      "dateShort": "Mon, Dec 21",
       "dayEnd": "19:13",
+      "dayNum": 21,
+      "dayStart": "10:19",
+      "deep": 286,
+      "dow": 1,
       "events": [
         {
-          "start": "10:19",
+          "cat": "coding",
           "end": "10:23",
-          "cat": "coding",
+          "note": "file:///Users/ada/Documents/MQ/repo/agen",
           "src": "macos",
-          "title": "dabstep-1748 — qwen3.7-flash (oracle)",
-          "note": "file:///Users/ada/Documents/MQ/repo/agen"
+          "start": "10:19",
+          "title": "dabstep-1748 — qwen3.7-flash (oracle)"
         },
         {
-          "start": "10:34",
+          "cat": "admin",
           "end": "10:36",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,688) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "10:34",
+          "title": "Inbox (3,688) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "10:40",
+          "cat": "admin",
           "end": "10:42",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,688) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "10:40",
+          "title": "Inbox (3,688) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "10:44",
+          "cat": "coding",
           "end": "10:46",
-          "cat": "coding",
+          "note": "muse.ai",
           "src": "macos",
-          "title": "Chat — Muse",
-          "note": "muse.ai"
+          "start": "10:44",
+          "title": "Chat — Muse"
         },
         {
-          "start": "10:47",
+          "cat": "admin",
           "end": "10:51",
-          "cat": "admin",
+          "note": "translate.google.com",
           "src": "macos",
-          "title": "Google Translate",
-          "note": "translate.google.com"
+          "start": "10:47",
+          "title": "Google Translate"
         },
         {
-          "start": "10:51",
+          "cat": "research",
           "end": "11:03",
-          "cat": "research",
+          "note": "openai.com",
           "src": "macos",
-          "title": "Preserving human understanding in the age of superintelligen",
-          "note": "openai.com"
+          "start": "10:51",
+          "title": "Preserving human understanding in the age of superintelligen"
         },
         {
-          "start": "11:03",
+          "cat": "research",
           "end": "11:09",
-          "cat": "research",
+          "note": "openai.com",
           "src": "macos",
-          "title": "Staying in the loop: Measuring human oversight of agent-medi",
-          "note": "openai.com"
+          "start": "11:03",
+          "title": "Staying in the loop: Measuring human oversight of agent-medi"
         },
         {
-          "start": "12:15",
+          "cat": "admin",
           "end": "12:16",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "12:15",
+          "title": "Outlook"
         },
         {
-          "start": "12:16",
+          "cat": "research",
           "end": "12:17",
-          "cat": "research",
+          "note": "openai.com",
           "src": "macos",
-          "title": "Staying in the loop: Measuring human oversight of agent-medi",
-          "note": "openai.com"
+          "start": "12:16",
+          "title": "Staying in the loop: Measuring human oversight of agent-medi"
         },
         {
-          "start": "12:23",
+          "cat": "coding",
           "end": "12:32",
-          "cat": "coding",
+          "note": "openrouter.ai",
           "src": "macos",
-          "title": "Credits | OpenRouter",
-          "note": "openrouter.ai"
+          "start": "12:23",
+          "title": "Credits | OpenRouter"
         },
         {
-          "start": "12:32",
+          "cat": "admin",
           "end": "12:36",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "2026 ALO Wrapped - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "12:32",
+          "title": "2026 ALO Wrapped - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "13:24",
+          "cat": "admin",
           "end": "13:25",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "2026 ALO Wrapped - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "13:24",
+          "title": "2026 ALO Wrapped - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "13:31",
+          "cat": "admin",
           "end": "13:44",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "2026 ALO Wrapped - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "13:31",
+          "title": "2026 ALO Wrapped - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "13:44",
+          "cat": "coding",
           "end": "13:46",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "13:44",
+          "title": "VSCode"
         },
         {
-          "start": "13:48",
+          "cat": "admin",
           "end": "13:55",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "2026 ALO Wrapped - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "13:48",
+          "title": "2026 ALO Wrapped - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "13:55",
+          "cat": "research",
           "end": "13:57",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long",
-          "note": "arxiv.org"
+          "start": "13:55",
+          "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long"
         },
         {
-          "start": "13:57",
+          "cat": "coding",
           "end": "13:59",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "13:57",
+          "title": "codex"
         },
         {
-          "start": "13:59",
+          "cat": "admin",
           "end": "14:07",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-          "note": "sport.mq.edu.au"
+          "start": "13:59",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
         },
         {
-          "start": "14:07",
+          "cat": "coding",
           "end": "14:08",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "14:07",
+          "title": "VSCode"
         },
         {
-          "start": "14:10",
+          "cat": "admin",
           "end": "14:15",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-          "note": "sport.mq.edu.au"
+          "start": "14:10",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
         },
         {
-          "start": "14:15",
+          "cat": "coding",
           "end": "14:26",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "14:15",
+          "title": "VSCode"
         },
         {
-          "start": "14:27",
+          "cat": "coding",
           "end": "14:39",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "14:27",
+          "title": "VSCode"
         },
         {
-          "start": "14:39",
+          "cat": "coding",
           "end": "14:55",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "14:39",
+          "title": "VSCode"
         },
         {
-          "start": "14:55",
+          "cat": "admin",
           "end": "14:57",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-          "note": "sport.mq.edu.au"
+          "start": "14:55",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
         },
         {
-          "start": "14:59",
+          "cat": "coding",
           "end": "15:23",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "14:59",
+          "title": "VSCode"
         },
         {
-          "start": "15:23",
+          "cat": "research",
           "end": "16:03",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "HiL-Bench (Human-in-Loop Benchmark)Do Agents Know When to As",
-          "note": "arxiv.org"
+          "start": "15:23",
+          "title": "HiL-Bench (Human-in-Loop Benchmark)Do Agents Know When to As"
         },
         {
-          "start": "16:03",
+          "cat": "admin",
           "end": "16:12",
-          "cat": "admin",
+          "note": "google.com",
           "src": "macos",
-          "title": "chinese new year 2027 - Google Search",
-          "note": "google.com"
+          "start": "16:03",
+          "title": "chinese new year 2027 - Google Search"
         },
         {
-          "start": "16:15",
+          "cat": "admin",
           "end": "16:18",
-          "cat": "admin",
+          "note": "google.com",
           "src": "macos",
-          "title": "chinese new year 2027 - Google Search",
-          "note": "google.com"
+          "start": "16:15",
+          "title": "chinese new year 2027 - Google Search"
         },
         {
-          "start": "16:19",
+          "cat": "coding",
           "end": "16:40",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "16:19",
+          "title": "VSCode"
         },
         {
-          "start": "16:40",
+          "cat": "research",
           "end": "16:45",
-          "cat": "research",
+          "note": "icml.cc",
           "src": "macos",
-          "title": "Trustworthy AI for Good Workshop",
-          "note": "icml.cc"
+          "start": "16:40",
+          "title": "Trustworthy AI for Good Workshop"
         },
         {
-          "start": "16:45",
+          "cat": "admin",
           "end": "16:46",
-          "cat": "admin",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "16:45",
+          "title": "Outlook"
         },
         {
-          "start": "16:46",
+          "cat": "research",
           "end": "17:06",
-          "cat": "research",
+          "note": "icml.cc",
           "src": "macos",
-          "title": "Trustworthy AI for Good Workshop",
-          "note": "icml.cc"
+          "start": "16:46",
+          "title": "Trustworthy AI for Good Workshop"
         },
         {
-          "start": "17:07",
+          "cat": "research",
           "end": "17:08",
-          "cat": "research",
+          "note": "openai.com",
           "src": "macos",
-          "title": "Staying in the loop: Measuring human oversight of agent-medi",
-          "note": "openai.com"
+          "start": "17:07",
+          "title": "Staying in the loop: Measuring human oversight of agent-medi"
         },
         {
-          "start": "17:08",
+          "cat": "coding",
           "end": "17:17",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "17:08",
+          "title": "VSCode"
         },
         {
-          "start": "17:17",
+          "cat": "coding",
           "end": "17:22",
-          "cat": "coding",
+          "note": "67 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "67 hits"
+          "start": "17:17",
+          "title": "Claude session · report"
         },
         {
-          "start": "17:22",
-          "end": "17:31",
           "cat": "research",
+          "end": "17:31",
+          "note": "openai.com",
           "src": "macos",
-          "title": "People must remain in control of the future | OpenAI",
-          "note": "openai.com"
+          "start": "17:22",
+          "title": "People must remain in control of the future | OpenAI"
         },
         {
-          "start": "17:31",
-          "end": "17:34",
           "cat": "admin",
+          "end": "17:34",
+          "note": "google.com",
           "src": "macos",
-          "title": "Ijcai 2027 acceptance rate - Google Search",
-          "note": "google.com"
+          "start": "17:31",
+          "title": "Ijcai 2027 acceptance rate - Google Search"
         },
         {
-          "start": "17:34",
+          "cat": "coding",
           "end": "18:14",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "17:34",
+          "title": "VSCode"
         },
         {
-          "start": "18:17",
+          "cat": "coding",
           "end": "18:20",
-          "cat": "coding",
+          "note": "7 hits",
           "src": "claude",
-          "title": "Claude session · ada",
-          "note": "7 hits"
+          "start": "18:17",
+          "title": "Claude session · ada"
         },
         {
-          "start": "18:24",
+          "cat": "coding",
           "end": "18:27",
-          "cat": "coding",
+          "note": "6 hits",
           "src": "claude",
-          "title": "Claude session · ada",
-          "note": "6 hits"
+          "start": "18:24",
+          "title": "Claude session · ada"
         },
         {
-          "start": "18:32",
+          "cat": "coding",
           "end": "18:44",
-          "cat": "coding",
+          "note": "21 hits",
           "src": "claude",
-          "title": "Claude session · ada",
-          "note": "21 hits"
+          "start": "18:32",
+          "title": "Claude session · ada"
         },
         {
-          "start": "18:50",
+          "cat": "coding",
           "end": "18:53",
-          "cat": "coding",
+          "note": "6 hits",
           "src": "claude",
-          "title": "Claude session · ada",
-          "note": "6 hits"
+          "start": "18:50",
+          "title": "Claude session · ada"
         },
         {
-          "start": "19:01",
+          "cat": "coding",
           "end": "19:04",
-          "cat": "coding",
+          "note": "6 hits",
           "src": "claude",
-          "title": "Claude session · ada",
-          "note": "6 hits"
+          "start": "19:01",
+          "title": "Claude session · ada"
         },
         {
-          "start": "19:06",
-          "end": "19:13",
           "cat": "coding",
+          "end": "19:13",
+          "note": "29 hits",
           "src": "claude",
-          "title": "Claude session · ada",
-          "note": "29 hits"
+          "start": "19:06",
+          "title": "Claude session · ada"
         }
       ],
+      "key": "2026-12-21",
       "logged": 349,
-      "real": 286,
-      "deep": 286,
       "ratio": 0.8190098445088878,
+      "real": 286,
       "stats": {
         "contextSwitches": 28,
-        "tabsOpened": 0,
+        "justOneMoreThing": 8,
         "longestFocus": "1h 11m",
-        "justOneMoreThing": 8
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
       "key": "2026-12-22",
@@ -121996,17 +122445,9 @@
       "weekend": false,
       "dateShort": "Tue, Dec 22",
       "dateLong": "Tuesday, December 22",
-      "dayStart": "09:15",
-      "dayEnd": "09:39",
+      "dayStart": "09:17",
+      "dayEnd": "18:11",
       "events": [
-        {
-          "start": "09:15",
-          "end": "09:17",
-          "cat": "research",
-          "src": "macos",
-          "title": "AGI HUNT · AI News Daily 2026-12-20 — Today's AI Highlights",
-          "note": "agihunt.info"
-        },
         {
           "start": "09:17",
           "end": "09:22",
@@ -122016,7 +122457,23 @@
           "note": "overleaf.com"
         },
         {
-          "start": "09:29",
+          "start": "09:23",
+          "end": "09:26",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Your Club Med booking confirmation. Booking reference number",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "09:28",
+          "end": "09:29",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "09:30",
           "end": "09:33",
           "cat": "coding",
           "src": "claude",
@@ -122030,17 +122487,441 @@
           "src": "claude",
           "title": "Claude session · ada",
           "note": "42 hits"
+        },
+        {
+          "start": "09:39",
+          "end": "09:42",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Your Club Med booking confirmation. Booking reference number",
+          "note": "drive.google.com"
+        },
+        {
+          "start": "10:03",
+          "end": "10:05",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Solutions | Trenitalia",
+          "note": "lefrecce.it"
+        },
+        {
+          "start": "10:07",
+          "end": "10:09",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Club Med Pragelato-Sestriere - Italian Alps to Turin, Metrop",
+          "note": "google.com"
+        },
+        {
+          "start": "10:27",
+          "end": "10:28",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Solutions | Trenitalia",
+          "note": "lefrecce.it"
+        },
+        {
+          "start": "10:30",
+          "end": "10:34",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Club Med Pragelato-Sestriere - Italian Alps to Archaeologica",
+          "note": "google.com"
+        },
+        {
+          "start": "10:35",
+          "end": "10:38",
+          "cat": "personal",
+          "src": "macos",
+          "title": "OpenAI says an experimental AI model unexpectedly trained a ",
+          "note": "theverge.com"
+        },
+        {
+          "start": "10:43",
+          "end": "10:45",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+          "note": "sport.mq.edu.au"
+        },
+        {
+          "start": "10:45",
+          "end": "10:47",
+          "cat": "research",
+          "src": "macos",
+          "title": "Unexpected goal drift during use of an internal model outsid",
+          "note": "openai.com"
+        },
+        {
+          "start": "10:50",
+          "end": "10:54",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · ada",
+          "note": "42 hits"
+        },
+        {
+          "start": "10:55",
+          "end": "11:07",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "11:26",
+          "end": "11:30",
+          "cat": "writing",
+          "src": "macos",
+          "title": "accomodation and transportation - Google Drive",
+          "note": "drive.google.com"
+        },
+        {
+          "start": "11:30",
+          "end": "11:31",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Club Med Pragelato-Sestriere - Italian Alps to Torino Airpor",
+          "note": "google.com"
+        },
+        {
+          "start": "11:53",
+          "end": "11:57",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Club Med Pragelato-Sestriere - Italian Alps to Torino Airpor",
+          "note": "google.com"
+        },
+        {
+          "start": "11:57",
+          "end": "11:59",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "12:08",
+          "end": "12:11",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Club Med Pragelato-Sestriere - Italian Alps to Torino Airpor",
+          "note": "google.com"
+        },
+        {
+          "start": "13:20",
+          "end": "13:22",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "13:27",
+          "end": "13:39",
+          "cat": "personal",
+          "src": "macos",
+          "title": "[D] Tsinghua ICLR paper withdrawn due to numerous AI generat",
+          "note": "reddit.com"
+        },
+        {
+          "start": "13:42",
+          "end": "13:44",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "13:47",
+          "end": "13:54",
+          "cat": "research",
+          "src": "macos",
+          "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "13:55",
+          "end": "14:06",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "14:06",
+          "end": "14:20",
+          "cat": "research",
+          "src": "macos",
+          "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "14:20",
+          "end": "14:21",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "14:21",
+          "end": "14:26",
+          "cat": "research",
+          "src": "macos",
+          "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "14:26",
+          "end": "14:27",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "14:27",
+          "end": "14:33",
+          "cat": "research",
+          "src": "macos",
+          "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "14:33",
+          "end": "14:35",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "14:35",
+          "end": "14:48",
+          "cat": "research",
+          "src": "macos",
+          "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "14:51",
+          "end": "15:00",
+          "cat": "research",
+          "src": "macos",
+          "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "15:00",
+          "end": "15:03",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "15:31",
+          "end": "15:35",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "15:38",
+          "end": "15:44",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "16:04",
+          "end": "16:05",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "16:07",
+          "end": "16:08",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Anthropic’s alignment evaluations | Anthropic Alignment Blog",
+          "note": "alignment.anthropic.com"
+        },
+        {
+          "start": "16:08",
+          "end": "16:12",
+          "cat": "admin",
+          "src": "macos",
+          "title": "slackmacgap",
+          "note": "com.tinyspeck.slackmacgap"
+        },
+        {
+          "start": "16:12",
+          "end": "16:16",
+          "cat": "writing",
+          "src": "macos",
+          "title": "obsidian",
+          "note": "md.obsidian"
+        },
+        {
+          "start": "16:16",
+          "end": "16:21",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Anthropic’s alignment evaluations | Anthropic Alignment Blog",
+          "note": "alignment.anthropic.com"
+        },
+        {
+          "start": "16:21",
+          "end": "16:25",
+          "cat": "writing",
+          "src": "macos",
+          "title": "obsidian",
+          "note": "md.obsidian"
+        },
+        {
+          "start": "16:26",
+          "end": "16:32",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Alignment faking in large language models \\ Anthropic",
+          "note": "anthropic.com"
+        },
+        {
+          "start": "16:32",
+          "end": "16:34",
+          "cat": "writing",
+          "src": "macos",
+          "title": "obsidian",
+          "note": "md.obsidian"
+        },
+        {
+          "start": "16:34",
+          "end": "16:40",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Pretraining data can play a large role in misalignment | Ant",
+          "note": "alignment.anthropic.com"
+        },
+        {
+          "start": "16:40",
+          "end": "16:44",
+          "cat": "writing",
+          "src": "macos",
+          "title": "obsidian",
+          "note": "md.obsidian"
+        },
+        {
+          "start": "16:44",
+          "end": "16:51",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Teaching Claude why \\ Anthropic",
+          "note": "anthropic.com"
+        },
+        {
+          "start": "16:51",
+          "end": "17:03",
+          "cat": "writing",
+          "src": "macos",
+          "title": "obsidian",
+          "note": "md.obsidian"
+        },
+        {
+          "start": "17:03",
+          "end": "17:13",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Teaching Claude why \\ Anthropic",
+          "note": "anthropic.com"
+        },
+        {
+          "start": "17:13",
+          "end": "17:26",
+          "cat": "writing",
+          "src": "macos",
+          "title": "obsidian",
+          "note": "md.obsidian"
+        },
+        {
+          "start": "17:26",
+          "end": "17:28",
+          "cat": "writing",
+          "src": "macos",
+          "title": "obsidian",
+          "note": "md.obsidian"
+        },
+        {
+          "start": "17:28",
+          "end": "17:29",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "17:30",
+          "end": "17:35",
+          "cat": "writing",
+          "src": "macos",
+          "title": "obsidian",
+          "note": "md.obsidian"
+        },
+        {
+          "start": "17:35",
+          "end": "17:38",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Teaching Claude why \\ Anthropic",
+          "note": "anthropic.com"
+        },
+        {
+          "start": "17:38",
+          "end": "17:44",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+          "note": "sport.mq.edu.au"
+        },
+        {
+          "start": "17:44",
+          "end": "17:47",
+          "cat": "writing",
+          "src": "macos",
+          "title": "obsidian",
+          "note": "md.obsidian"
+        },
+        {
+          "start": "17:47",
+          "end": "18:01",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+          "note": "sport.mq.edu.au"
+        },
+        {
+          "start": "18:01",
+          "end": "18:11",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Transcripts and AI misalignment - Claude",
+          "note": "claude.ai"
         }
       ],
-      "logged": 15,
-      "real": 15,
-      "deep": 15,
-      "ratio": 1.0,
+      "logged": 284,
+      "real": 224,
+      "deep": 224,
+      "ratio": 0.7903830495754518,
       "stats": {
-        "contextSwitches": 2,
+        "contextSwitches": 47,
         "tabsOpened": 0,
-        "longestFocus": "15m",
-        "justOneMoreThing": 0
+        "longestFocus": "1h 26m",
+        "justOneMoreThing": 4
       }
     },
     {
@@ -122050,16 +122931,33 @@
       "weekend": false,
       "dateShort": "Wed, Dec 23",
       "dateLong": "Wednesday, December 23",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
+      "dayStart": "10:08",
+      "dayEnd": "10:34",
+      "events": [
+        {
+          "start": "10:08",
+          "end": "10:33",
+          "cat": "admin",
+          "src": "chrome",
+          "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "10:33",
+          "end": "10:34",
+          "cat": "personal",
+          "src": "chrome",
+          "title": "Booking.com: Search results: Oulx-Cesana-Clavi%C3%A8re-Sestr",
+          "note": "booking.com"
+        }
+      ],
+      "logged": 26,
       "real": 0,
       "deep": 0,
-      "ratio": 0,
+      "ratio": 0.0,
       "stats": {
-        "contextSwitches": 0,
-        "tabsOpened": 0,
+        "contextSwitches": 1,
+        "tabsOpened": 6,
         "longestFocus": "0m",
         "justOneMoreThing": 0
       }
