@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-23T10:20:44+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-24T10:39:31+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -115619,490 +115619,490 @@
         "weekend": false
       },
       {
-        "key": "2026-12-22",
-        "dayNum": 22,
-        "dow": 2,
-        "weekend": false,
-        "dateShort": "Tue, Dec 22",
         "dateLong": "Tuesday, December 22",
-        "dayStart": "09:17",
+        "dateShort": "Tue, Dec 22",
         "dayEnd": "18:11",
+        "dayNum": 22,
+        "dayStart": "09:17",
+        "deep": 224,
+        "dow": 2,
         "events": [
           {
-            "start": "09:17",
+            "cat": "writing",
             "end": "09:22",
-            "cat": "writing",
+            "note": "overleaf.com",
             "src": "macos",
-            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
-            "note": "overleaf.com"
+            "start": "09:17",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
           },
           {
-            "start": "09:23",
+            "cat": "admin",
             "end": "09:26",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Your Club Med booking confirmation. Booking reference number",
-            "note": "mail.google.com"
+            "start": "09:23",
+            "title": "Your Club Med booking confirmation. Booking reference number"
           },
           {
-            "start": "09:28",
+            "cat": "coding",
             "end": "09:29",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "09:28",
+            "title": "VSCode"
           },
           {
-            "start": "09:30",
+            "cat": "coding",
             "end": "09:33",
-            "cat": "coding",
+            "note": "30 hits",
             "src": "claude",
-            "title": "Claude session · ada",
-            "note": "30 hits"
+            "start": "09:30",
+            "title": "Claude session · ada"
           },
           {
-            "start": "09:35",
+            "cat": "coding",
             "end": "09:39",
-            "cat": "coding",
+            "note": "42 hits",
             "src": "claude",
-            "title": "Claude session · ada",
-            "note": "42 hits"
+            "start": "09:35",
+            "title": "Claude session · ada"
           },
           {
-            "start": "09:39",
+            "cat": "writing",
             "end": "09:42",
-            "cat": "writing",
+            "note": "drive.google.com",
             "src": "macos",
-            "title": "Your Club Med booking confirmation. Booking reference number",
-            "note": "drive.google.com"
+            "start": "09:39",
+            "title": "Your Club Med booking confirmation. Booking reference number"
           },
           {
-            "start": "10:03",
+            "cat": "admin",
             "end": "10:05",
-            "cat": "admin",
+            "note": "lefrecce.it",
             "src": "macos",
-            "title": "Solutions | Trenitalia",
-            "note": "lefrecce.it"
+            "start": "10:03",
+            "title": "Solutions | Trenitalia"
           },
           {
-            "start": "10:07",
+            "cat": "admin",
             "end": "10:09",
-            "cat": "admin",
+            "note": "google.com",
             "src": "macos",
-            "title": "Club Med Pragelato-Sestriere - Italian Alps to Turin, Metrop",
-            "note": "google.com"
+            "start": "10:07",
+            "title": "Club Med Pragelato-Sestriere - Italian Alps to Turin, Metrop"
           },
           {
-            "start": "10:27",
+            "cat": "admin",
             "end": "10:28",
-            "cat": "admin",
+            "note": "lefrecce.it",
             "src": "macos",
-            "title": "Solutions | Trenitalia",
-            "note": "lefrecce.it"
+            "start": "10:27",
+            "title": "Solutions | Trenitalia"
           },
           {
-            "start": "10:30",
+            "cat": "admin",
             "end": "10:34",
-            "cat": "admin",
+            "note": "google.com",
             "src": "macos",
-            "title": "Club Med Pragelato-Sestriere - Italian Alps to Archaeologica",
-            "note": "google.com"
+            "start": "10:30",
+            "title": "Club Med Pragelato-Sestriere - Italian Alps to Archaeologica"
           },
           {
-            "start": "10:35",
+            "cat": "personal",
             "end": "10:38",
-            "cat": "personal",
+            "note": "theverge.com",
             "src": "macos",
-            "title": "OpenAI says an experimental AI model unexpectedly trained a ",
-            "note": "theverge.com"
+            "start": "10:35",
+            "title": "OpenAI says an experimental AI model unexpectedly trained a "
           },
           {
-            "start": "10:43",
+            "cat": "admin",
             "end": "10:45",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-            "note": "sport.mq.edu.au"
+            "start": "10:43",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
           },
           {
-            "start": "10:45",
+            "cat": "research",
             "end": "10:47",
-            "cat": "research",
+            "note": "openai.com",
             "src": "macos",
-            "title": "Unexpected goal drift during use of an internal model outsid",
-            "note": "openai.com"
+            "start": "10:45",
+            "title": "Unexpected goal drift during use of an internal model outsid"
           },
           {
-            "start": "10:50",
+            "cat": "coding",
             "end": "10:54",
-            "cat": "coding",
+            "note": "42 hits",
             "src": "claude",
-            "title": "Claude session · ada",
-            "note": "42 hits"
+            "start": "10:50",
+            "title": "Claude session · ada"
           },
           {
-            "start": "10:55",
+            "cat": "coding",
             "end": "11:07",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "10:55",
+            "title": "VSCode"
           },
           {
-            "start": "11:26",
+            "cat": "writing",
             "end": "11:30",
-            "cat": "writing",
+            "note": "drive.google.com",
             "src": "macos",
-            "title": "accomodation and transportation - Google Drive",
-            "note": "drive.google.com"
+            "start": "11:26",
+            "title": "accomodation and transportation - Google Drive"
           },
           {
-            "start": "11:30",
+            "cat": "admin",
             "end": "11:31",
-            "cat": "admin",
+            "note": "google.com",
             "src": "macos",
-            "title": "Club Med Pragelato-Sestriere - Italian Alps to Torino Airpor",
-            "note": "google.com"
+            "start": "11:30",
+            "title": "Club Med Pragelato-Sestriere - Italian Alps to Torino Airpor"
           },
           {
-            "start": "11:53",
+            "cat": "admin",
             "end": "11:57",
-            "cat": "admin",
+            "note": "google.com",
             "src": "macos",
-            "title": "Club Med Pragelato-Sestriere - Italian Alps to Torino Airpor",
-            "note": "google.com"
+            "start": "11:53",
+            "title": "Club Med Pragelato-Sestriere - Italian Alps to Torino Airpor"
           },
           {
-            "start": "11:57",
+            "cat": "coding",
             "end": "11:59",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "11:57",
+            "title": "VSCode"
           },
           {
-            "start": "12:08",
+            "cat": "admin",
             "end": "12:11",
-            "cat": "admin",
+            "note": "google.com",
             "src": "macos",
-            "title": "Club Med Pragelato-Sestriere - Italian Alps to Torino Airpor",
-            "note": "google.com"
+            "start": "12:08",
+            "title": "Club Med Pragelato-Sestriere - Italian Alps to Torino Airpor"
           },
           {
-            "start": "13:20",
+            "cat": "coding",
             "end": "13:22",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "13:20",
+            "title": "VSCode"
           },
           {
-            "start": "13:27",
-            "end": "13:39",
             "cat": "personal",
+            "end": "13:39",
+            "note": "reddit.com",
             "src": "macos",
-            "title": "[D] Tsinghua ICLR paper withdrawn due to numerous AI generat",
-            "note": "reddit.com"
+            "start": "13:27",
+            "title": "[D] Tsinghua ICLR paper withdrawn due to numerous AI generat"
           },
           {
-            "start": "13:42",
+            "cat": "coding",
             "end": "13:44",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "13:42",
+            "title": "VSCode"
           },
           {
-            "start": "13:47",
+            "cat": "research",
             "end": "13:54",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
-            "note": "arxiv.org"
+            "start": "13:47",
+            "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf"
           },
           {
-            "start": "13:55",
+            "cat": "coding",
             "end": "14:06",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "13:55",
+            "title": "VSCode"
           },
           {
-            "start": "14:06",
+            "cat": "research",
             "end": "14:20",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
-            "note": "arxiv.org"
+            "start": "14:06",
+            "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf"
           },
           {
-            "start": "14:20",
+            "cat": "coding",
             "end": "14:21",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "14:20",
+            "title": "VSCode"
           },
           {
-            "start": "14:21",
+            "cat": "research",
             "end": "14:26",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
-            "note": "arxiv.org"
+            "start": "14:21",
+            "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf"
           },
           {
-            "start": "14:26",
+            "cat": "coding",
             "end": "14:27",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "14:26",
+            "title": "VSCode"
           },
           {
-            "start": "14:27",
+            "cat": "research",
             "end": "14:33",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
-            "note": "arxiv.org"
+            "start": "14:27",
+            "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf"
           },
           {
-            "start": "14:33",
+            "cat": "coding",
             "end": "14:35",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "14:33",
+            "title": "VSCode"
           },
           {
-            "start": "14:35",
+            "cat": "research",
             "end": "14:48",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
-            "note": "arxiv.org"
+            "start": "14:35",
+            "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf"
           },
           {
-            "start": "14:51",
+            "cat": "research",
             "end": "15:00",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
-            "note": "arxiv.org"
+            "start": "14:51",
+            "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf"
           },
           {
-            "start": "15:00",
+            "cat": "writing",
             "end": "15:03",
-            "cat": "writing",
+            "note": "overleaf.com",
             "src": "macos",
-            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
-            "note": "overleaf.com"
+            "start": "15:00",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
           },
           {
-            "start": "15:31",
+            "cat": "coding",
             "end": "15:35",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "15:31",
+            "title": "VSCode"
           },
           {
-            "start": "15:38",
+            "cat": "writing",
             "end": "15:44",
-            "cat": "writing",
+            "note": "overleaf.com",
             "src": "macos",
-            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
-            "note": "overleaf.com"
+            "start": "15:38",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
           },
           {
-            "start": "16:04",
+            "cat": "writing",
             "end": "16:05",
-            "cat": "writing",
+            "note": "overleaf.com",
             "src": "macos",
-            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
-            "note": "overleaf.com"
+            "start": "16:04",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
           },
           {
-            "start": "16:07",
+            "cat": "coding",
             "end": "16:08",
-            "cat": "coding",
+            "note": "alignment.anthropic.com",
             "src": "macos",
-            "title": "Anthropic’s alignment evaluations | Anthropic Alignment Blog",
-            "note": "alignment.anthropic.com"
+            "start": "16:07",
+            "title": "Anthropic’s alignment evaluations | Anthropic Alignment Blog"
           },
           {
-            "start": "16:08",
+            "cat": "admin",
             "end": "16:12",
-            "cat": "admin",
+            "note": "com.tinyspeck.slackmacgap",
             "src": "macos",
-            "title": "slackmacgap",
-            "note": "com.tinyspeck.slackmacgap"
+            "start": "16:08",
+            "title": "slackmacgap"
           },
           {
-            "start": "16:12",
+            "cat": "writing",
             "end": "16:16",
-            "cat": "writing",
+            "note": "md.obsidian",
             "src": "macos",
-            "title": "obsidian",
-            "note": "md.obsidian"
+            "start": "16:12",
+            "title": "obsidian"
           },
           {
-            "start": "16:16",
+            "cat": "coding",
             "end": "16:21",
-            "cat": "coding",
+            "note": "alignment.anthropic.com",
             "src": "macos",
-            "title": "Anthropic’s alignment evaluations | Anthropic Alignment Blog",
-            "note": "alignment.anthropic.com"
+            "start": "16:16",
+            "title": "Anthropic’s alignment evaluations | Anthropic Alignment Blog"
           },
           {
-            "start": "16:21",
+            "cat": "writing",
             "end": "16:25",
-            "cat": "writing",
+            "note": "md.obsidian",
             "src": "macos",
-            "title": "obsidian",
-            "note": "md.obsidian"
+            "start": "16:21",
+            "title": "obsidian"
           },
           {
-            "start": "16:26",
+            "cat": "coding",
             "end": "16:32",
-            "cat": "coding",
+            "note": "anthropic.com",
             "src": "macos",
-            "title": "Alignment faking in large language models \\ Anthropic",
-            "note": "anthropic.com"
+            "start": "16:26",
+            "title": "Alignment faking in large language models \\ Anthropic"
           },
           {
-            "start": "16:32",
+            "cat": "writing",
             "end": "16:34",
-            "cat": "writing",
+            "note": "md.obsidian",
             "src": "macos",
-            "title": "obsidian",
-            "note": "md.obsidian"
+            "start": "16:32",
+            "title": "obsidian"
           },
           {
-            "start": "16:34",
+            "cat": "coding",
             "end": "16:40",
-            "cat": "coding",
+            "note": "alignment.anthropic.com",
             "src": "macos",
-            "title": "Pretraining data can play a large role in misalignment | Ant",
-            "note": "alignment.anthropic.com"
+            "start": "16:34",
+            "title": "Pretraining data can play a large role in misalignment | Ant"
           },
           {
-            "start": "16:40",
+            "cat": "writing",
             "end": "16:44",
-            "cat": "writing",
+            "note": "md.obsidian",
             "src": "macos",
-            "title": "obsidian",
-            "note": "md.obsidian"
+            "start": "16:40",
+            "title": "obsidian"
           },
           {
-            "start": "16:44",
+            "cat": "coding",
             "end": "16:51",
-            "cat": "coding",
+            "note": "anthropic.com",
             "src": "macos",
-            "title": "Teaching Claude why \\ Anthropic",
-            "note": "anthropic.com"
+            "start": "16:44",
+            "title": "Teaching Claude why \\ Anthropic"
           },
           {
-            "start": "16:51",
+            "cat": "writing",
             "end": "17:03",
-            "cat": "writing",
+            "note": "md.obsidian",
             "src": "macos",
-            "title": "obsidian",
-            "note": "md.obsidian"
+            "start": "16:51",
+            "title": "obsidian"
           },
           {
-            "start": "17:03",
+            "cat": "coding",
             "end": "17:13",
-            "cat": "coding",
+            "note": "anthropic.com",
             "src": "macos",
-            "title": "Teaching Claude why \\ Anthropic",
-            "note": "anthropic.com"
+            "start": "17:03",
+            "title": "Teaching Claude why \\ Anthropic"
           },
           {
-            "start": "17:13",
+            "cat": "writing",
             "end": "17:26",
-            "cat": "writing",
+            "note": "md.obsidian",
             "src": "macos",
-            "title": "obsidian",
-            "note": "md.obsidian"
+            "start": "17:13",
+            "title": "obsidian"
           },
           {
-            "start": "17:26",
+            "cat": "writing",
             "end": "17:28",
-            "cat": "writing",
+            "note": "md.obsidian",
             "src": "macos",
-            "title": "obsidian",
-            "note": "md.obsidian"
+            "start": "17:26",
+            "title": "obsidian"
           },
           {
-            "start": "17:28",
+            "cat": "coding",
             "end": "17:29",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "17:28",
+            "title": "codex"
           },
           {
-            "start": "17:30",
+            "cat": "writing",
             "end": "17:35",
-            "cat": "writing",
+            "note": "md.obsidian",
             "src": "macos",
-            "title": "obsidian",
-            "note": "md.obsidian"
+            "start": "17:30",
+            "title": "obsidian"
           },
           {
-            "start": "17:35",
+            "cat": "coding",
             "end": "17:38",
-            "cat": "coding",
+            "note": "anthropic.com",
             "src": "macos",
-            "title": "Teaching Claude why \\ Anthropic",
-            "note": "anthropic.com"
+            "start": "17:35",
+            "title": "Teaching Claude why \\ Anthropic"
           },
           {
-            "start": "17:38",
+            "cat": "admin",
             "end": "17:44",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-            "note": "sport.mq.edu.au"
+            "start": "17:38",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
           },
           {
-            "start": "17:44",
-            "end": "17:47",
             "cat": "writing",
+            "end": "17:47",
+            "note": "md.obsidian",
             "src": "macos",
-            "title": "obsidian",
-            "note": "md.obsidian"
+            "start": "17:44",
+            "title": "obsidian"
           },
           {
-            "start": "17:47",
-            "end": "18:01",
             "cat": "admin",
+            "end": "18:01",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-            "note": "sport.mq.edu.au"
+            "start": "17:47",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
           },
           {
-            "start": "18:01",
-            "end": "18:11",
             "cat": "coding",
+            "end": "18:11",
+            "note": "claude.ai",
             "src": "macos",
-            "title": "Transcripts and AI misalignment - Claude",
-            "note": "claude.ai"
+            "start": "18:01",
+            "title": "Transcripts and AI misalignment - Claude"
           }
         ],
+        "key": "2026-12-22",
         "logged": 284,
-        "real": 224,
-        "deep": 224,
         "ratio": 0.7903830495754518,
+        "real": 224,
         "stats": {
           "contextSwitches": 47,
-          "tabsOpened": 0,
+          "justOneMoreThing": 4,
           "longestFocus": "1h 26m",
-          "justOneMoreThing": 4
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
         "key": "2026-12-23",
@@ -116112,34 +116112,298 @@
         "dateShort": "Wed, Dec 23",
         "dateLong": "Wednesday, December 23",
         "dayStart": "10:08",
-        "dayEnd": "10:34",
+        "dayEnd": "17:45",
         "events": [
           {
             "start": "10:08",
-            "end": "10:33",
+            "end": "10:11",
             "cat": "admin",
-            "src": "chrome",
+            "src": "macos",
             "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
             "note": "mail.google.com"
           },
           {
-            "start": "10:33",
-            "end": "10:34",
+            "start": "10:14",
+            "end": "10:15",
             "cat": "personal",
-            "src": "chrome",
+            "src": "macos",
             "title": "Booking.com: Search results: Oulx-Cesana-Clavi%C3%A8re-Sestr",
             "note": "booking.com"
+          },
+          {
+            "start": "10:18",
+            "end": "10:19",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "10:20",
+            "end": "10:23",
+            "cat": "writing",
+            "src": "macos",
+            "title": "obsidian",
+            "note": "md.obsidian"
+          },
+          {
+            "start": "10:23",
+            "end": "10:26",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "10:26",
+            "end": "10:29",
+            "cat": "writing",
+            "src": "macos",
+            "title": "obsidian",
+            "note": "md.obsidian"
+          },
+          {
+            "start": "10:29",
+            "end": "10:50",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "10:56",
+            "end": "11:11",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "11:15",
+            "end": "11:38",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "11:39",
+            "end": "11:40",
+            "cat": "personal",
+            "src": "macos",
+            "title": "Tanmoy Chakraborty (@Tanmoy_Chak) / X",
+            "note": "x.com"
+          },
+          {
+            "start": "11:41",
+            "end": "11:43",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "11:43",
+            "end": "11:45",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "11:46",
+            "end": "11:52",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "12:16",
+            "end": "12:18",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "13:25",
+            "end": "13:26",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "13:27",
+            "end": "13:39",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "134 hits"
+          },
+          {
+            "start": "13:43",
+            "end": "13:45",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Ticketmaster Payments",
+            "note": "payments.ticketmaster.com.au"
+          },
+          {
+            "start": "13:45",
+            "end": "14:01",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "14:02",
+            "end": "14:09",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "25 hits"
+          },
+          {
+            "start": "14:09",
+            "end": "14:16",
+            "cat": "personal",
+            "src": "macos",
+            "title": "Ticketmaster | Checkout Confirmation",
+            "note": "ticketmaster.com.au"
+          },
+          {
+            "start": "14:16",
+            "end": "14:21",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Credits | OpenRouter",
+            "note": "openrouter.ai"
+          },
+          {
+            "start": "14:21",
+            "end": "14:22",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,697) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "14:23",
+            "end": "14:24",
+            "cat": "admin",
+            "src": "macos",
+            "title": "btc usd - Google Search",
+            "note": "google.com"
+          },
+          {
+            "start": "14:24",
+            "end": "14:26",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "14:27",
+            "end": "14:38",
+            "cat": "coding",
+            "src": "claude",
+            "title": "Claude session · report",
+            "note": "94 hits"
+          },
+          {
+            "start": "14:38",
+            "end": "14:44",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "14:44",
+            "end": "15:18",
+            "cat": "admin",
+            "src": "macos",
+            "title": "btc usd - Google Search",
+            "note": "google.com"
+          },
+          {
+            "start": "15:18",
+            "end": "15:25",
+            "cat": "research",
+            "src": "macos",
+            "title": "Staying in the loop: Measuring human oversight of agent-medi",
+            "note": "openai.com"
+          },
+          {
+            "start": "15:25",
+            "end": "15:26",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "15:26",
+            "end": "16:01",
+            "cat": "research",
+            "src": "macos",
+            "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "16:03",
+            "end": "16:06",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "16:07",
+            "end": "16:08",
+            "cat": "writing",
+            "src": "macos",
+            "title": "accomodation and transportation - Google Drive",
+            "note": "drive.google.com"
+          },
+          {
+            "start": "16:08",
+            "end": "16:12",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Torino Porta Nuova to Turin Palace Hotel - Google Maps",
+            "note": "google.com"
+          },
+          {
+            "start": "16:12",
+            "end": "16:26",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,697) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "17:35",
+            "end": "17:45",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,697) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
           }
         ],
-        "logged": 26,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0.0,
+        "logged": 264,
+        "real": 181,
+        "deep": 181,
+        "ratio": 0.6851248723053752,
         "stats": {
-          "contextSwitches": 1,
-          "tabsOpened": 6,
-          "longestFocus": "0m",
-          "justOneMoreThing": 0
+          "contextSwitches": 22,
+          "tabsOpened": 0,
+          "longestFocus": "1h 9m",
+          "justOneMoreThing": 3
         }
       },
       {
@@ -116149,17 +116413,1266 @@
         "weekend": false,
         "dateShort": "Thu, Dec 24",
         "dateLong": "Thursday, December 24",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "06:02",
+        "dayEnd": "10:27",
+        "events": [
+          {
+            "start": "06:02",
+            "end": "06:04",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:04",
+            "end": "06:05",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:05",
+            "end": "06:06",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:07",
+            "end": "06:09",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:09",
+            "end": "06:10",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:10",
+            "end": "06:10",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:10",
+            "end": "06:11",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:11",
+            "end": "06:12",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:12",
+            "end": "06:13",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:13",
+            "end": "06:14",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:14",
+            "end": "06:15",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:15",
+            "end": "06:15",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:16",
+            "end": "06:16",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:16",
+            "end": "06:18",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:18",
+            "end": "06:19",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:20",
+            "end": "06:20",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:20",
+            "end": "06:21",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:21",
+            "end": "06:24",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:24",
+            "end": "06:25",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:26",
+            "end": "06:27",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:27",
+            "end": "06:28",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:28",
+            "end": "06:29",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:29",
+            "end": "06:30",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:31",
+            "end": "06:32",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:32",
+            "end": "06:33",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:33",
+            "end": "06:34",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:34",
+            "end": "06:36",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:36",
+            "end": "06:37",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:38",
+            "end": "06:41",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:41",
+            "end": "06:41",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:41",
+            "end": "06:42",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:43",
+            "end": "06:44",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:44",
+            "end": "06:46",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:46",
+            "end": "06:46",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:46",
+            "end": "06:47",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:47",
+            "end": "06:48",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:48",
+            "end": "06:49",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:49",
+            "end": "06:50",
+            "cat": "coding",
+            "src": "local",
+            "title": "experiment.json",
+            "note": "7 hits"
+          },
+          {
+            "start": "06:51",
+            "end": "06:52",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:53",
+            "end": "06:54",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:54",
+            "end": "06:57",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:58",
+            "end": "06:58",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "06:58",
+            "end": "06:59",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:00",
+            "end": "07:01",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:01",
+            "end": "07:02",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:02",
+            "end": "07:03",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:03",
+            "end": "07:04",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:05",
+            "end": "07:05",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:05",
+            "end": "07:06",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:06",
+            "end": "07:08",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:08",
+            "end": "07:09",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:09",
+            "end": "07:09",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:10",
+            "end": "07:12",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:12",
+            "end": "07:13",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:14",
+            "end": "07:15",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:15",
+            "end": "07:16",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:17",
+            "end": "07:18",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:19",
+            "end": "07:21",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:22",
+            "end": "07:23",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:23",
+            "end": "07:24",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:25",
+            "end": "07:26",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:27",
+            "end": "07:28",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:29",
+            "end": "07:29",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:30",
+            "end": "07:31",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:31",
+            "end": "07:32",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:32",
+            "end": "07:33",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:35",
+            "end": "07:36",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:36",
+            "end": "07:37",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:38",
+            "end": "07:38",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:38",
+            "end": "07:40",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:40",
+            "end": "07:41",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:42",
+            "end": "07:42",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:43",
+            "end": "07:45",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:45",
+            "end": "07:46",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:47",
+            "end": "07:48",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:48",
+            "end": "07:49",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:49",
+            "end": "07:50",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:50",
+            "end": "07:51",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:51",
+            "end": "07:52",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:52",
+            "end": "07:53",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:53",
+            "end": "07:54",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:54",
+            "end": "07:55",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:55",
+            "end": "07:55",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:55",
+            "end": "07:56",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:56",
+            "end": "07:57",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:57",
+            "end": "07:58",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "07:58",
+            "end": "08:00",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:01",
+            "end": "08:02",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:02",
+            "end": "08:03",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:03",
+            "end": "08:05",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:06",
+            "end": "08:06",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:07",
+            "end": "08:08",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:08",
+            "end": "08:10",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:11",
+            "end": "08:11",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:12",
+            "end": "08:13",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:13",
+            "end": "08:13",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:13",
+            "end": "08:15",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:16",
+            "end": "08:18",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:18",
+            "end": "08:20",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:21",
+            "end": "08:21",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:22",
+            "end": "08:23",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:23",
+            "end": "08:26",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:26",
+            "end": "08:26",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:27",
+            "end": "08:28",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:28",
+            "end": "08:29",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:30",
+            "end": "08:32",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:32",
+            "end": "08:33",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:33",
+            "end": "08:34",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:35",
+            "end": "08:35",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:36",
+            "end": "08:37",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:37",
+            "end": "08:38",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:39",
+            "end": "08:40",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:40",
+            "end": "08:40",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:41",
+            "end": "08:41",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:42",
+            "end": "08:44",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:44",
+            "end": "08:45",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:45",
+            "end": "08:46",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:47",
+            "end": "08:49",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:49",
+            "end": "08:50",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:50",
+            "end": "08:52",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:52",
+            "end": "08:54",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:54",
+            "end": "08:55",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:55",
+            "end": "08:57",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:57",
+            "end": "08:59",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "08:59",
+            "end": "09:00",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:01",
+            "end": "09:02",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:02",
+            "end": "09:04",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:04",
+            "end": "09:06",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:06",
+            "end": "09:06",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:06",
+            "end": "09:07",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:07",
+            "end": "09:09",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:10",
+            "end": "09:10",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:10",
+            "end": "09:11",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:12",
+            "end": "09:14",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:14",
+            "end": "09:15",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:15",
+            "end": "09:16",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:17",
+            "end": "09:19",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:19",
+            "end": "09:24",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:29",
+            "end": "09:32",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:33",
+            "end": "09:34",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:35",
+            "end": "09:36",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:37",
+            "end": "09:37",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:38",
+            "end": "09:39",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:40",
+            "end": "09:41",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:43",
+            "end": "09:44",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:45",
+            "end": "09:46",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "2 hits"
+          },
+          {
+            "start": "09:48",
+            "end": "09:49",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:50",
+            "end": "09:51",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:53",
+            "end": "09:54",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "2 hits"
+          },
+          {
+            "start": "09:55",
+            "end": "09:56",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:56",
+            "end": "09:58",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:58",
+            "end": "09:59",
+            "cat": "writing",
+            "src": "local",
+            "title": "codex.txt",
+            "note": "1 hit"
+          },
+          {
+            "start": "09:59",
+            "end": "10:11",
+            "cat": "coding",
+            "src": "local",
+            "title": "experiment.json",
+            "note": "5 hits"
+          },
+          {
+            "start": "10:12",
+            "end": "10:16",
+            "cat": "coding",
+            "src": "local",
+            "title": "experiment.json",
+            "note": "5 hits"
+          },
+          {
+            "start": "10:17",
+            "end": "10:22",
+            "cat": "coding",
+            "src": "local",
+            "title": "manifest.json",
+            "note": "8 hits"
+          },
+          {
+            "start": "10:23",
+            "end": "10:27",
+            "cat": "coding",
+            "src": "local",
+            "title": "manifest.json",
+            "note": "8 hits"
+          }
+        ],
+        "logged": 207,
+        "real": 207,
+        "deep": 207,
+        "ratio": 1.0,
         "stats": {
-          "contextSwitches": 0,
+          "contextSwitches": 3,
           "tabsOpened": 0,
-          "longestFocus": "0m",
+          "longestFocus": "3h 27m",
           "justOneMoreThing": 0
         }
       },
@@ -122439,490 +123952,490 @@
       "weekend": false
     },
     {
-      "key": "2026-12-22",
-      "dayNum": 22,
-      "dow": 2,
-      "weekend": false,
-      "dateShort": "Tue, Dec 22",
       "dateLong": "Tuesday, December 22",
-      "dayStart": "09:17",
+      "dateShort": "Tue, Dec 22",
       "dayEnd": "18:11",
+      "dayNum": 22,
+      "dayStart": "09:17",
+      "deep": 224,
+      "dow": 2,
       "events": [
         {
-          "start": "09:17",
+          "cat": "writing",
           "end": "09:22",
-          "cat": "writing",
+          "note": "overleaf.com",
           "src": "macos",
-          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
-          "note": "overleaf.com"
+          "start": "09:17",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
         },
         {
-          "start": "09:23",
+          "cat": "admin",
           "end": "09:26",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Your Club Med booking confirmation. Booking reference number",
-          "note": "mail.google.com"
+          "start": "09:23",
+          "title": "Your Club Med booking confirmation. Booking reference number"
         },
         {
-          "start": "09:28",
+          "cat": "coding",
           "end": "09:29",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "09:28",
+          "title": "VSCode"
         },
         {
-          "start": "09:30",
+          "cat": "coding",
           "end": "09:33",
-          "cat": "coding",
+          "note": "30 hits",
           "src": "claude",
-          "title": "Claude session · ada",
-          "note": "30 hits"
+          "start": "09:30",
+          "title": "Claude session · ada"
         },
         {
-          "start": "09:35",
+          "cat": "coding",
           "end": "09:39",
-          "cat": "coding",
+          "note": "42 hits",
           "src": "claude",
-          "title": "Claude session · ada",
-          "note": "42 hits"
+          "start": "09:35",
+          "title": "Claude session · ada"
         },
         {
-          "start": "09:39",
+          "cat": "writing",
           "end": "09:42",
-          "cat": "writing",
+          "note": "drive.google.com",
           "src": "macos",
-          "title": "Your Club Med booking confirmation. Booking reference number",
-          "note": "drive.google.com"
+          "start": "09:39",
+          "title": "Your Club Med booking confirmation. Booking reference number"
         },
         {
-          "start": "10:03",
+          "cat": "admin",
           "end": "10:05",
-          "cat": "admin",
+          "note": "lefrecce.it",
           "src": "macos",
-          "title": "Solutions | Trenitalia",
-          "note": "lefrecce.it"
+          "start": "10:03",
+          "title": "Solutions | Trenitalia"
         },
         {
-          "start": "10:07",
+          "cat": "admin",
           "end": "10:09",
-          "cat": "admin",
+          "note": "google.com",
           "src": "macos",
-          "title": "Club Med Pragelato-Sestriere - Italian Alps to Turin, Metrop",
-          "note": "google.com"
+          "start": "10:07",
+          "title": "Club Med Pragelato-Sestriere - Italian Alps to Turin, Metrop"
         },
         {
-          "start": "10:27",
+          "cat": "admin",
           "end": "10:28",
-          "cat": "admin",
+          "note": "lefrecce.it",
           "src": "macos",
-          "title": "Solutions | Trenitalia",
-          "note": "lefrecce.it"
+          "start": "10:27",
+          "title": "Solutions | Trenitalia"
         },
         {
-          "start": "10:30",
+          "cat": "admin",
           "end": "10:34",
-          "cat": "admin",
+          "note": "google.com",
           "src": "macos",
-          "title": "Club Med Pragelato-Sestriere - Italian Alps to Archaeologica",
-          "note": "google.com"
+          "start": "10:30",
+          "title": "Club Med Pragelato-Sestriere - Italian Alps to Archaeologica"
         },
         {
-          "start": "10:35",
+          "cat": "personal",
           "end": "10:38",
-          "cat": "personal",
+          "note": "theverge.com",
           "src": "macos",
-          "title": "OpenAI says an experimental AI model unexpectedly trained a ",
-          "note": "theverge.com"
+          "start": "10:35",
+          "title": "OpenAI says an experimental AI model unexpectedly trained a "
         },
         {
-          "start": "10:43",
+          "cat": "admin",
           "end": "10:45",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-          "note": "sport.mq.edu.au"
+          "start": "10:43",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
         },
         {
-          "start": "10:45",
+          "cat": "research",
           "end": "10:47",
-          "cat": "research",
+          "note": "openai.com",
           "src": "macos",
-          "title": "Unexpected goal drift during use of an internal model outsid",
-          "note": "openai.com"
+          "start": "10:45",
+          "title": "Unexpected goal drift during use of an internal model outsid"
         },
         {
-          "start": "10:50",
+          "cat": "coding",
           "end": "10:54",
-          "cat": "coding",
+          "note": "42 hits",
           "src": "claude",
-          "title": "Claude session · ada",
-          "note": "42 hits"
+          "start": "10:50",
+          "title": "Claude session · ada"
         },
         {
-          "start": "10:55",
+          "cat": "coding",
           "end": "11:07",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "10:55",
+          "title": "VSCode"
         },
         {
-          "start": "11:26",
+          "cat": "writing",
           "end": "11:30",
-          "cat": "writing",
+          "note": "drive.google.com",
           "src": "macos",
-          "title": "accomodation and transportation - Google Drive",
-          "note": "drive.google.com"
+          "start": "11:26",
+          "title": "accomodation and transportation - Google Drive"
         },
         {
-          "start": "11:30",
+          "cat": "admin",
           "end": "11:31",
-          "cat": "admin",
+          "note": "google.com",
           "src": "macos",
-          "title": "Club Med Pragelato-Sestriere - Italian Alps to Torino Airpor",
-          "note": "google.com"
+          "start": "11:30",
+          "title": "Club Med Pragelato-Sestriere - Italian Alps to Torino Airpor"
         },
         {
-          "start": "11:53",
+          "cat": "admin",
           "end": "11:57",
-          "cat": "admin",
+          "note": "google.com",
           "src": "macos",
-          "title": "Club Med Pragelato-Sestriere - Italian Alps to Torino Airpor",
-          "note": "google.com"
+          "start": "11:53",
+          "title": "Club Med Pragelato-Sestriere - Italian Alps to Torino Airpor"
         },
         {
-          "start": "11:57",
+          "cat": "coding",
           "end": "11:59",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "11:57",
+          "title": "VSCode"
         },
         {
-          "start": "12:08",
+          "cat": "admin",
           "end": "12:11",
-          "cat": "admin",
+          "note": "google.com",
           "src": "macos",
-          "title": "Club Med Pragelato-Sestriere - Italian Alps to Torino Airpor",
-          "note": "google.com"
+          "start": "12:08",
+          "title": "Club Med Pragelato-Sestriere - Italian Alps to Torino Airpor"
         },
         {
-          "start": "13:20",
+          "cat": "coding",
           "end": "13:22",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "13:20",
+          "title": "VSCode"
         },
         {
-          "start": "13:27",
-          "end": "13:39",
           "cat": "personal",
+          "end": "13:39",
+          "note": "reddit.com",
           "src": "macos",
-          "title": "[D] Tsinghua ICLR paper withdrawn due to numerous AI generat",
-          "note": "reddit.com"
+          "start": "13:27",
+          "title": "[D] Tsinghua ICLR paper withdrawn due to numerous AI generat"
         },
         {
-          "start": "13:42",
+          "cat": "coding",
           "end": "13:44",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "13:42",
+          "title": "VSCode"
         },
         {
-          "start": "13:47",
+          "cat": "research",
           "end": "13:54",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
-          "note": "arxiv.org"
+          "start": "13:47",
+          "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf"
         },
         {
-          "start": "13:55",
+          "cat": "coding",
           "end": "14:06",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "13:55",
+          "title": "VSCode"
         },
         {
-          "start": "14:06",
+          "cat": "research",
           "end": "14:20",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
-          "note": "arxiv.org"
+          "start": "14:06",
+          "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf"
         },
         {
-          "start": "14:20",
+          "cat": "coding",
           "end": "14:21",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "14:20",
+          "title": "VSCode"
         },
         {
-          "start": "14:21",
+          "cat": "research",
           "end": "14:26",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
-          "note": "arxiv.org"
+          "start": "14:21",
+          "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf"
         },
         {
-          "start": "14:26",
+          "cat": "coding",
           "end": "14:27",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "14:26",
+          "title": "VSCode"
         },
         {
-          "start": "14:27",
+          "cat": "research",
           "end": "14:33",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
-          "note": "arxiv.org"
+          "start": "14:27",
+          "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf"
         },
         {
-          "start": "14:33",
+          "cat": "coding",
           "end": "14:35",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "14:33",
+          "title": "VSCode"
         },
         {
-          "start": "14:35",
+          "cat": "research",
           "end": "14:48",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
-          "note": "arxiv.org"
+          "start": "14:35",
+          "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf"
         },
         {
-          "start": "14:51",
+          "cat": "research",
           "end": "15:00",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf",
-          "note": "arxiv.org"
+          "start": "14:51",
+          "title": "Lean4Agent: Formal Modeling and Verification for Agent Workf"
         },
         {
-          "start": "15:00",
+          "cat": "writing",
           "end": "15:03",
-          "cat": "writing",
+          "note": "overleaf.com",
           "src": "macos",
-          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
-          "note": "overleaf.com"
+          "start": "15:00",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
         },
         {
-          "start": "15:31",
+          "cat": "coding",
           "end": "15:35",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "15:31",
+          "title": "VSCode"
         },
         {
-          "start": "15:38",
+          "cat": "writing",
           "end": "15:44",
-          "cat": "writing",
+          "note": "overleaf.com",
           "src": "macos",
-          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
-          "note": "overleaf.com"
+          "start": "15:38",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
         },
         {
-          "start": "16:04",
+          "cat": "writing",
           "end": "16:05",
-          "cat": "writing",
+          "note": "overleaf.com",
           "src": "macos",
-          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
-          "note": "overleaf.com"
+          "start": "16:04",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf"
         },
         {
-          "start": "16:07",
+          "cat": "coding",
           "end": "16:08",
-          "cat": "coding",
+          "note": "alignment.anthropic.com",
           "src": "macos",
-          "title": "Anthropic’s alignment evaluations | Anthropic Alignment Blog",
-          "note": "alignment.anthropic.com"
+          "start": "16:07",
+          "title": "Anthropic’s alignment evaluations | Anthropic Alignment Blog"
         },
         {
-          "start": "16:08",
+          "cat": "admin",
           "end": "16:12",
-          "cat": "admin",
+          "note": "com.tinyspeck.slackmacgap",
           "src": "macos",
-          "title": "slackmacgap",
-          "note": "com.tinyspeck.slackmacgap"
+          "start": "16:08",
+          "title": "slackmacgap"
         },
         {
-          "start": "16:12",
+          "cat": "writing",
           "end": "16:16",
-          "cat": "writing",
+          "note": "md.obsidian",
           "src": "macos",
-          "title": "obsidian",
-          "note": "md.obsidian"
+          "start": "16:12",
+          "title": "obsidian"
         },
         {
-          "start": "16:16",
+          "cat": "coding",
           "end": "16:21",
-          "cat": "coding",
+          "note": "alignment.anthropic.com",
           "src": "macos",
-          "title": "Anthropic’s alignment evaluations | Anthropic Alignment Blog",
-          "note": "alignment.anthropic.com"
+          "start": "16:16",
+          "title": "Anthropic’s alignment evaluations | Anthropic Alignment Blog"
         },
         {
-          "start": "16:21",
+          "cat": "writing",
           "end": "16:25",
-          "cat": "writing",
+          "note": "md.obsidian",
           "src": "macos",
-          "title": "obsidian",
-          "note": "md.obsidian"
+          "start": "16:21",
+          "title": "obsidian"
         },
         {
-          "start": "16:26",
+          "cat": "coding",
           "end": "16:32",
-          "cat": "coding",
+          "note": "anthropic.com",
           "src": "macos",
-          "title": "Alignment faking in large language models \\ Anthropic",
-          "note": "anthropic.com"
+          "start": "16:26",
+          "title": "Alignment faking in large language models \\ Anthropic"
         },
         {
-          "start": "16:32",
+          "cat": "writing",
           "end": "16:34",
-          "cat": "writing",
+          "note": "md.obsidian",
           "src": "macos",
-          "title": "obsidian",
-          "note": "md.obsidian"
+          "start": "16:32",
+          "title": "obsidian"
         },
         {
-          "start": "16:34",
+          "cat": "coding",
           "end": "16:40",
-          "cat": "coding",
+          "note": "alignment.anthropic.com",
           "src": "macos",
-          "title": "Pretraining data can play a large role in misalignment | Ant",
-          "note": "alignment.anthropic.com"
+          "start": "16:34",
+          "title": "Pretraining data can play a large role in misalignment | Ant"
         },
         {
-          "start": "16:40",
+          "cat": "writing",
           "end": "16:44",
-          "cat": "writing",
+          "note": "md.obsidian",
           "src": "macos",
-          "title": "obsidian",
-          "note": "md.obsidian"
+          "start": "16:40",
+          "title": "obsidian"
         },
         {
-          "start": "16:44",
+          "cat": "coding",
           "end": "16:51",
-          "cat": "coding",
+          "note": "anthropic.com",
           "src": "macos",
-          "title": "Teaching Claude why \\ Anthropic",
-          "note": "anthropic.com"
+          "start": "16:44",
+          "title": "Teaching Claude why \\ Anthropic"
         },
         {
-          "start": "16:51",
+          "cat": "writing",
           "end": "17:03",
-          "cat": "writing",
+          "note": "md.obsidian",
           "src": "macos",
-          "title": "obsidian",
-          "note": "md.obsidian"
+          "start": "16:51",
+          "title": "obsidian"
         },
         {
-          "start": "17:03",
+          "cat": "coding",
           "end": "17:13",
-          "cat": "coding",
+          "note": "anthropic.com",
           "src": "macos",
-          "title": "Teaching Claude why \\ Anthropic",
-          "note": "anthropic.com"
+          "start": "17:03",
+          "title": "Teaching Claude why \\ Anthropic"
         },
         {
-          "start": "17:13",
+          "cat": "writing",
           "end": "17:26",
-          "cat": "writing",
+          "note": "md.obsidian",
           "src": "macos",
-          "title": "obsidian",
-          "note": "md.obsidian"
+          "start": "17:13",
+          "title": "obsidian"
         },
         {
-          "start": "17:26",
+          "cat": "writing",
           "end": "17:28",
-          "cat": "writing",
+          "note": "md.obsidian",
           "src": "macos",
-          "title": "obsidian",
-          "note": "md.obsidian"
+          "start": "17:26",
+          "title": "obsidian"
         },
         {
-          "start": "17:28",
+          "cat": "coding",
           "end": "17:29",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "17:28",
+          "title": "codex"
         },
         {
-          "start": "17:30",
+          "cat": "writing",
           "end": "17:35",
-          "cat": "writing",
+          "note": "md.obsidian",
           "src": "macos",
-          "title": "obsidian",
-          "note": "md.obsidian"
+          "start": "17:30",
+          "title": "obsidian"
         },
         {
-          "start": "17:35",
+          "cat": "coding",
           "end": "17:38",
-          "cat": "coding",
+          "note": "anthropic.com",
           "src": "macos",
-          "title": "Teaching Claude why \\ Anthropic",
-          "note": "anthropic.com"
+          "start": "17:35",
+          "title": "Teaching Claude why \\ Anthropic"
         },
         {
-          "start": "17:38",
+          "cat": "admin",
           "end": "17:44",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-          "note": "sport.mq.edu.au"
+          "start": "17:38",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
         },
         {
-          "start": "17:44",
-          "end": "17:47",
           "cat": "writing",
+          "end": "17:47",
+          "note": "md.obsidian",
           "src": "macos",
-          "title": "obsidian",
-          "note": "md.obsidian"
+          "start": "17:44",
+          "title": "obsidian"
         },
         {
-          "start": "17:47",
-          "end": "18:01",
           "cat": "admin",
+          "end": "18:01",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-          "note": "sport.mq.edu.au"
+          "start": "17:47",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
         },
         {
-          "start": "18:01",
-          "end": "18:11",
           "cat": "coding",
+          "end": "18:11",
+          "note": "claude.ai",
           "src": "macos",
-          "title": "Transcripts and AI misalignment - Claude",
-          "note": "claude.ai"
+          "start": "18:01",
+          "title": "Transcripts and AI misalignment - Claude"
         }
       ],
+      "key": "2026-12-22",
       "logged": 284,
-      "real": 224,
-      "deep": 224,
       "ratio": 0.7903830495754518,
+      "real": 224,
       "stats": {
         "contextSwitches": 47,
-        "tabsOpened": 0,
+        "justOneMoreThing": 4,
         "longestFocus": "1h 26m",
-        "justOneMoreThing": 4
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
       "key": "2026-12-23",
@@ -122932,34 +124445,298 @@
       "dateShort": "Wed, Dec 23",
       "dateLong": "Wednesday, December 23",
       "dayStart": "10:08",
-      "dayEnd": "10:34",
+      "dayEnd": "17:45",
       "events": [
         {
           "start": "10:08",
-          "end": "10:33",
+          "end": "10:11",
           "cat": "admin",
-          "src": "chrome",
+          "src": "macos",
           "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
           "note": "mail.google.com"
         },
         {
-          "start": "10:33",
-          "end": "10:34",
+          "start": "10:14",
+          "end": "10:15",
           "cat": "personal",
-          "src": "chrome",
+          "src": "macos",
           "title": "Booking.com: Search results: Oulx-Cesana-Clavi%C3%A8re-Sestr",
           "note": "booking.com"
+        },
+        {
+          "start": "10:18",
+          "end": "10:19",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "10:20",
+          "end": "10:23",
+          "cat": "writing",
+          "src": "macos",
+          "title": "obsidian",
+          "note": "md.obsidian"
+        },
+        {
+          "start": "10:23",
+          "end": "10:26",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "10:26",
+          "end": "10:29",
+          "cat": "writing",
+          "src": "macos",
+          "title": "obsidian",
+          "note": "md.obsidian"
+        },
+        {
+          "start": "10:29",
+          "end": "10:50",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "10:56",
+          "end": "11:11",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "11:15",
+          "end": "11:38",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "11:39",
+          "end": "11:40",
+          "cat": "personal",
+          "src": "macos",
+          "title": "Tanmoy Chakraborty (@Tanmoy_Chak) / X",
+          "note": "x.com"
+        },
+        {
+          "start": "11:41",
+          "end": "11:43",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "11:43",
+          "end": "11:45",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "11:46",
+          "end": "11:52",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "12:16",
+          "end": "12:18",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "13:25",
+          "end": "13:26",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "13:27",
+          "end": "13:39",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "134 hits"
+        },
+        {
+          "start": "13:43",
+          "end": "13:45",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Ticketmaster Payments",
+          "note": "payments.ticketmaster.com.au"
+        },
+        {
+          "start": "13:45",
+          "end": "14:01",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "14:02",
+          "end": "14:09",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "25 hits"
+        },
+        {
+          "start": "14:09",
+          "end": "14:16",
+          "cat": "personal",
+          "src": "macos",
+          "title": "Ticketmaster | Checkout Confirmation",
+          "note": "ticketmaster.com.au"
+        },
+        {
+          "start": "14:16",
+          "end": "14:21",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Credits | OpenRouter",
+          "note": "openrouter.ai"
+        },
+        {
+          "start": "14:21",
+          "end": "14:22",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,697) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "14:23",
+          "end": "14:24",
+          "cat": "admin",
+          "src": "macos",
+          "title": "btc usd - Google Search",
+          "note": "google.com"
+        },
+        {
+          "start": "14:24",
+          "end": "14:26",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "14:27",
+          "end": "14:38",
+          "cat": "coding",
+          "src": "claude",
+          "title": "Claude session · report",
+          "note": "94 hits"
+        },
+        {
+          "start": "14:38",
+          "end": "14:44",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "14:44",
+          "end": "15:18",
+          "cat": "admin",
+          "src": "macos",
+          "title": "btc usd - Google Search",
+          "note": "google.com"
+        },
+        {
+          "start": "15:18",
+          "end": "15:25",
+          "cat": "research",
+          "src": "macos",
+          "title": "Staying in the loop: Measuring human oversight of agent-medi",
+          "note": "openai.com"
+        },
+        {
+          "start": "15:25",
+          "end": "15:26",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "15:26",
+          "end": "16:01",
+          "cat": "research",
+          "src": "macos",
+          "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "16:03",
+          "end": "16:06",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "16:07",
+          "end": "16:08",
+          "cat": "writing",
+          "src": "macos",
+          "title": "accomodation and transportation - Google Drive",
+          "note": "drive.google.com"
+        },
+        {
+          "start": "16:08",
+          "end": "16:12",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Torino Porta Nuova to Turin Palace Hotel - Google Maps",
+          "note": "google.com"
+        },
+        {
+          "start": "16:12",
+          "end": "16:26",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,697) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "17:35",
+          "end": "17:45",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,697) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
         }
       ],
-      "logged": 26,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0.0,
+      "logged": 264,
+      "real": 181,
+      "deep": 181,
+      "ratio": 0.6851248723053752,
       "stats": {
-        "contextSwitches": 1,
-        "tabsOpened": 6,
-        "longestFocus": "0m",
-        "justOneMoreThing": 0
+        "contextSwitches": 22,
+        "tabsOpened": 0,
+        "longestFocus": "1h 9m",
+        "justOneMoreThing": 3
       }
     },
     {
@@ -122969,17 +124746,1266 @@
       "weekend": false,
       "dateShort": "Thu, Dec 24",
       "dateLong": "Thursday, December 24",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "06:02",
+      "dayEnd": "10:27",
+      "events": [
+        {
+          "start": "06:02",
+          "end": "06:04",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:04",
+          "end": "06:05",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:05",
+          "end": "06:06",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:07",
+          "end": "06:09",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:09",
+          "end": "06:10",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:10",
+          "end": "06:10",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:10",
+          "end": "06:11",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:11",
+          "end": "06:12",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:12",
+          "end": "06:13",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:13",
+          "end": "06:14",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:14",
+          "end": "06:15",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:15",
+          "end": "06:15",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:16",
+          "end": "06:16",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:16",
+          "end": "06:18",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:18",
+          "end": "06:19",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:20",
+          "end": "06:20",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:20",
+          "end": "06:21",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:21",
+          "end": "06:24",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:24",
+          "end": "06:25",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:26",
+          "end": "06:27",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:27",
+          "end": "06:28",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:28",
+          "end": "06:29",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:29",
+          "end": "06:30",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:31",
+          "end": "06:32",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:32",
+          "end": "06:33",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:33",
+          "end": "06:34",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:34",
+          "end": "06:36",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:36",
+          "end": "06:37",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:38",
+          "end": "06:41",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:41",
+          "end": "06:41",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:41",
+          "end": "06:42",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:43",
+          "end": "06:44",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:44",
+          "end": "06:46",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:46",
+          "end": "06:46",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:46",
+          "end": "06:47",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:47",
+          "end": "06:48",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:48",
+          "end": "06:49",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:49",
+          "end": "06:50",
+          "cat": "coding",
+          "src": "local",
+          "title": "experiment.json",
+          "note": "7 hits"
+        },
+        {
+          "start": "06:51",
+          "end": "06:52",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:53",
+          "end": "06:54",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:54",
+          "end": "06:57",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:58",
+          "end": "06:58",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "06:58",
+          "end": "06:59",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:00",
+          "end": "07:01",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:01",
+          "end": "07:02",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:02",
+          "end": "07:03",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:03",
+          "end": "07:04",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:05",
+          "end": "07:05",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:05",
+          "end": "07:06",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:06",
+          "end": "07:08",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:08",
+          "end": "07:09",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:09",
+          "end": "07:09",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:10",
+          "end": "07:12",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:12",
+          "end": "07:13",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:14",
+          "end": "07:15",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:15",
+          "end": "07:16",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:17",
+          "end": "07:18",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:19",
+          "end": "07:21",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:22",
+          "end": "07:23",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:23",
+          "end": "07:24",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:25",
+          "end": "07:26",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:27",
+          "end": "07:28",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:29",
+          "end": "07:29",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:30",
+          "end": "07:31",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:31",
+          "end": "07:32",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:32",
+          "end": "07:33",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:35",
+          "end": "07:36",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:36",
+          "end": "07:37",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:38",
+          "end": "07:38",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:38",
+          "end": "07:40",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:40",
+          "end": "07:41",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:42",
+          "end": "07:42",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:43",
+          "end": "07:45",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:45",
+          "end": "07:46",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:47",
+          "end": "07:48",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:48",
+          "end": "07:49",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:49",
+          "end": "07:50",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:50",
+          "end": "07:51",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:51",
+          "end": "07:52",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:52",
+          "end": "07:53",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:53",
+          "end": "07:54",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:54",
+          "end": "07:55",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:55",
+          "end": "07:55",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:55",
+          "end": "07:56",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:56",
+          "end": "07:57",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:57",
+          "end": "07:58",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "07:58",
+          "end": "08:00",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:01",
+          "end": "08:02",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:02",
+          "end": "08:03",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:03",
+          "end": "08:05",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:06",
+          "end": "08:06",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:07",
+          "end": "08:08",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:08",
+          "end": "08:10",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:11",
+          "end": "08:11",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:12",
+          "end": "08:13",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:13",
+          "end": "08:13",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:13",
+          "end": "08:15",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:16",
+          "end": "08:18",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:18",
+          "end": "08:20",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:21",
+          "end": "08:21",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:22",
+          "end": "08:23",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:23",
+          "end": "08:26",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:26",
+          "end": "08:26",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:27",
+          "end": "08:28",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:28",
+          "end": "08:29",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:30",
+          "end": "08:32",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:32",
+          "end": "08:33",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:33",
+          "end": "08:34",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:35",
+          "end": "08:35",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:36",
+          "end": "08:37",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:37",
+          "end": "08:38",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:39",
+          "end": "08:40",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:40",
+          "end": "08:40",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:41",
+          "end": "08:41",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:42",
+          "end": "08:44",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:44",
+          "end": "08:45",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:45",
+          "end": "08:46",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:47",
+          "end": "08:49",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:49",
+          "end": "08:50",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:50",
+          "end": "08:52",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:52",
+          "end": "08:54",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:54",
+          "end": "08:55",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:55",
+          "end": "08:57",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:57",
+          "end": "08:59",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "08:59",
+          "end": "09:00",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:01",
+          "end": "09:02",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:02",
+          "end": "09:04",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:04",
+          "end": "09:06",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:06",
+          "end": "09:06",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:06",
+          "end": "09:07",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:07",
+          "end": "09:09",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:10",
+          "end": "09:10",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:10",
+          "end": "09:11",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:12",
+          "end": "09:14",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:14",
+          "end": "09:15",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:15",
+          "end": "09:16",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:17",
+          "end": "09:19",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:19",
+          "end": "09:24",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:29",
+          "end": "09:32",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:33",
+          "end": "09:34",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:35",
+          "end": "09:36",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:37",
+          "end": "09:37",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:38",
+          "end": "09:39",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:40",
+          "end": "09:41",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:43",
+          "end": "09:44",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:45",
+          "end": "09:46",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "2 hits"
+        },
+        {
+          "start": "09:48",
+          "end": "09:49",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:50",
+          "end": "09:51",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:53",
+          "end": "09:54",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "2 hits"
+        },
+        {
+          "start": "09:55",
+          "end": "09:56",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:56",
+          "end": "09:58",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:58",
+          "end": "09:59",
+          "cat": "writing",
+          "src": "local",
+          "title": "codex.txt",
+          "note": "1 hit"
+        },
+        {
+          "start": "09:59",
+          "end": "10:11",
+          "cat": "coding",
+          "src": "local",
+          "title": "experiment.json",
+          "note": "5 hits"
+        },
+        {
+          "start": "10:12",
+          "end": "10:16",
+          "cat": "coding",
+          "src": "local",
+          "title": "experiment.json",
+          "note": "5 hits"
+        },
+        {
+          "start": "10:17",
+          "end": "10:22",
+          "cat": "coding",
+          "src": "local",
+          "title": "manifest.json",
+          "note": "8 hits"
+        },
+        {
+          "start": "10:23",
+          "end": "10:27",
+          "cat": "coding",
+          "src": "local",
+          "title": "manifest.json",
+          "note": "8 hits"
+        }
+      ],
+      "logged": 207,
+      "real": 207,
+      "deep": 207,
+      "ratio": 1.0,
       "stats": {
-        "contextSwitches": 0,
+        "contextSwitches": 3,
         "tabsOpened": 0,
-        "longestFocus": "0m",
+        "longestFocus": "3h 27m",
         "justOneMoreThing": 0
       }
     },
