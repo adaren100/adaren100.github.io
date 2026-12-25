@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-25T11:16:46+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-26T10:54:59+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -117641,14 +117641,6 @@
             "note": "3 hits"
           },
           {
-            "start": "10:39",
-            "end": "10:44",
-            "cat": "coding",
-            "src": "local",
-            "title": "data.js",
-            "note": "2 hits"
-          },
-          {
             "start": "11:49",
             "end": "11:53",
             "cat": "coding",
@@ -117665,14 +117657,14 @@
             "note": "5 hits"
           }
         ],
-        "logged": 213,
-        "real": 213,
-        "deep": 213,
+        "logged": 208,
+        "real": 208,
+        "deep": 208,
         "ratio": 1.0,
         "stats": {
           "contextSwitches": 5,
           "tabsOpened": 0,
-          "longestFocus": "3h 33m",
+          "longestFocus": "3h 28m",
           "justOneMoreThing": 0
         }
       },
@@ -117684,7 +117676,7 @@
         "dateShort": "Fri, Dec 25",
         "dateLong": "Friday, December 25",
         "dayStart": "11:14",
-        "dayEnd": "11:19",
+        "dayEnd": "12:37",
         "events": [
           {
             "start": "11:14",
@@ -117693,16 +117685,32 @@
             "src": "local",
             "title": "2026-12-23-animating-worlds.md",
             "note": "1 hit"
+          },
+          {
+            "start": "11:19",
+            "end": "11:21",
+            "cat": "coding",
+            "src": "local",
+            "title": "data.js",
+            "note": "2 hits"
+          },
+          {
+            "start": "12:32",
+            "end": "12:37",
+            "cat": "writing",
+            "src": "local",
+            "title": "2026-12-23-surprising-agent-behavior-in-eim1.md",
+            "note": "1 hit"
           }
         ],
-        "logged": 5,
-        "real": 5,
-        "deep": 5,
+        "logged": 12,
+        "real": 12,
+        "deep": 12,
         "ratio": 1.0,
         "stats": {
-          "contextSwitches": 0,
+          "contextSwitches": 2,
           "tabsOpened": 0,
-          "longestFocus": "5m",
+          "longestFocus": "12m",
           "justOneMoreThing": 0
         }
       },
@@ -125983,14 +125991,6 @@
           "note": "3 hits"
         },
         {
-          "start": "10:39",
-          "end": "10:44",
-          "cat": "coding",
-          "src": "local",
-          "title": "data.js",
-          "note": "2 hits"
-        },
-        {
           "start": "11:49",
           "end": "11:53",
           "cat": "coding",
@@ -126007,14 +126007,14 @@
           "note": "5 hits"
         }
       ],
-      "logged": 213,
-      "real": 213,
-      "deep": 213,
+      "logged": 208,
+      "real": 208,
+      "deep": 208,
       "ratio": 1.0,
       "stats": {
         "contextSwitches": 5,
         "tabsOpened": 0,
-        "longestFocus": "3h 33m",
+        "longestFocus": "3h 28m",
         "justOneMoreThing": 0
       }
     },
@@ -126026,7 +126026,7 @@
       "dateShort": "Fri, Dec 25",
       "dateLong": "Friday, December 25",
       "dayStart": "11:14",
-      "dayEnd": "11:19",
+      "dayEnd": "12:37",
       "events": [
         {
           "start": "11:14",
@@ -126035,16 +126035,32 @@
           "src": "local",
           "title": "2026-12-23-animating-worlds.md",
           "note": "1 hit"
+        },
+        {
+          "start": "11:19",
+          "end": "11:21",
+          "cat": "coding",
+          "src": "local",
+          "title": "data.js",
+          "note": "2 hits"
+        },
+        {
+          "start": "12:32",
+          "end": "12:37",
+          "cat": "writing",
+          "src": "local",
+          "title": "2026-12-23-surprising-agent-behavior-in-eim1.md",
+          "note": "1 hit"
         }
       ],
-      "logged": 5,
-      "real": 5,
-      "deep": 5,
+      "logged": 12,
+      "real": 12,
+      "deep": 12,
       "ratio": 1.0,
       "stats": {
-        "contextSwitches": 0,
+        "contextSwitches": 2,
         "tabsOpened": 0,
-        "longestFocus": "5m",
+        "longestFocus": "12m",
         "justOneMoreThing": 0
       }
     },
