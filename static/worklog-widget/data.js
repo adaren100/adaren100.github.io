@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-24T10:39:31+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-25T11:16:46+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -116287,7 +116287,7 @@
             "end": "14:22",
             "cat": "admin",
             "src": "macos",
-            "title": "Inbox (3,697) - ada.ren.cn@gmail.com - Gmail",
+            "title": "Inbox (3,700) - ada.ren.cn@gmail.com - Gmail",
             "note": "mail.google.com"
           },
           {
@@ -116383,7 +116383,7 @@
             "end": "16:26",
             "cat": "admin",
             "src": "macos",
-            "title": "Inbox (3,697) - ada.ren.cn@gmail.com - Gmail",
+            "title": "Inbox (3,700) - ada.ren.cn@gmail.com - Gmail",
             "note": "mail.google.com"
           },
           {
@@ -116391,7 +116391,7 @@
             "end": "17:45",
             "cat": "admin",
             "src": "macos",
-            "title": "Inbox (3,697) - ada.ren.cn@gmail.com - Gmail",
+            "title": "Inbox (3,700) - ada.ren.cn@gmail.com - Gmail",
             "note": "mail.google.com"
           }
         ],
@@ -116414,7 +116414,7 @@
         "dateShort": "Thu, Dec 24",
         "dateLong": "Thursday, December 24",
         "dayStart": "06:02",
-        "dayEnd": "10:27",
+        "dayEnd": "12:00",
         "events": [
           {
             "start": "06:02",
@@ -117579,10 +117579,10 @@
           {
             "start": "09:45",
             "end": "09:46",
-            "cat": "writing",
+            "cat": "coding",
             "src": "local",
-            "title": "codex.txt",
-            "note": "2 hits"
+            "title": "experiment.json",
+            "note": "5 hits"
           },
           {
             "start": "09:48",
@@ -117634,45 +117634,45 @@
           },
           {
             "start": "09:59",
-            "end": "10:11",
-            "cat": "coding",
-            "src": "local",
-            "title": "experiment.json",
-            "note": "5 hits"
-          },
-          {
-            "start": "10:12",
             "end": "10:16",
             "cat": "coding",
             "src": "local",
             "title": "experiment.json",
+            "note": "3 hits"
+          },
+          {
+            "start": "10:39",
+            "end": "10:44",
+            "cat": "coding",
+            "src": "local",
+            "title": "data.js",
+            "note": "2 hits"
+          },
+          {
+            "start": "11:49",
+            "end": "11:53",
+            "cat": "coding",
+            "src": "local",
+            "title": "config.json",
+            "note": "3 hits"
+          },
+          {
+            "start": "11:55",
+            "end": "12:00",
+            "cat": "coding",
+            "src": "local",
+            "title": "result.json",
             "note": "5 hits"
-          },
-          {
-            "start": "10:17",
-            "end": "10:22",
-            "cat": "coding",
-            "src": "local",
-            "title": "manifest.json",
-            "note": "8 hits"
-          },
-          {
-            "start": "10:23",
-            "end": "10:27",
-            "cat": "coding",
-            "src": "local",
-            "title": "manifest.json",
-            "note": "8 hits"
           }
         ],
-        "logged": 207,
-        "real": 207,
-        "deep": 207,
+        "logged": 213,
+        "real": 213,
+        "deep": 213,
         "ratio": 1.0,
         "stats": {
-          "contextSwitches": 3,
+          "contextSwitches": 5,
           "tabsOpened": 0,
-          "longestFocus": "3h 27m",
+          "longestFocus": "3h 33m",
           "justOneMoreThing": 0
         }
       },
@@ -117683,17 +117683,26 @@
         "weekend": false,
         "dateShort": "Fri, Dec 25",
         "dateLong": "Friday, December 25",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "11:14",
+        "dayEnd": "11:19",
+        "events": [
+          {
+            "start": "11:14",
+            "end": "11:19",
+            "cat": "writing",
+            "src": "local",
+            "title": "2026-12-23-animating-worlds.md",
+            "note": "1 hit"
+          }
+        ],
+        "logged": 5,
+        "real": 5,
+        "deep": 5,
+        "ratio": 1.0,
         "stats": {
           "contextSwitches": 0,
           "tabsOpened": 0,
-          "longestFocus": "0m",
+          "longestFocus": "5m",
           "justOneMoreThing": 0
         }
       },
@@ -124620,7 +124629,7 @@
           "end": "14:22",
           "cat": "admin",
           "src": "macos",
-          "title": "Inbox (3,697) - ada.ren.cn@gmail.com - Gmail",
+          "title": "Inbox (3,700) - ada.ren.cn@gmail.com - Gmail",
           "note": "mail.google.com"
         },
         {
@@ -124716,7 +124725,7 @@
           "end": "16:26",
           "cat": "admin",
           "src": "macos",
-          "title": "Inbox (3,697) - ada.ren.cn@gmail.com - Gmail",
+          "title": "Inbox (3,700) - ada.ren.cn@gmail.com - Gmail",
           "note": "mail.google.com"
         },
         {
@@ -124724,7 +124733,7 @@
           "end": "17:45",
           "cat": "admin",
           "src": "macos",
-          "title": "Inbox (3,697) - ada.ren.cn@gmail.com - Gmail",
+          "title": "Inbox (3,700) - ada.ren.cn@gmail.com - Gmail",
           "note": "mail.google.com"
         }
       ],
@@ -124747,7 +124756,7 @@
       "dateShort": "Thu, Dec 24",
       "dateLong": "Thursday, December 24",
       "dayStart": "06:02",
-      "dayEnd": "10:27",
+      "dayEnd": "12:00",
       "events": [
         {
           "start": "06:02",
@@ -125912,10 +125921,10 @@
         {
           "start": "09:45",
           "end": "09:46",
-          "cat": "writing",
+          "cat": "coding",
           "src": "local",
-          "title": "codex.txt",
-          "note": "2 hits"
+          "title": "experiment.json",
+          "note": "5 hits"
         },
         {
           "start": "09:48",
@@ -125967,45 +125976,45 @@
         },
         {
           "start": "09:59",
-          "end": "10:11",
-          "cat": "coding",
-          "src": "local",
-          "title": "experiment.json",
-          "note": "5 hits"
-        },
-        {
-          "start": "10:12",
           "end": "10:16",
           "cat": "coding",
           "src": "local",
           "title": "experiment.json",
+          "note": "3 hits"
+        },
+        {
+          "start": "10:39",
+          "end": "10:44",
+          "cat": "coding",
+          "src": "local",
+          "title": "data.js",
+          "note": "2 hits"
+        },
+        {
+          "start": "11:49",
+          "end": "11:53",
+          "cat": "coding",
+          "src": "local",
+          "title": "config.json",
+          "note": "3 hits"
+        },
+        {
+          "start": "11:55",
+          "end": "12:00",
+          "cat": "coding",
+          "src": "local",
+          "title": "result.json",
           "note": "5 hits"
-        },
-        {
-          "start": "10:17",
-          "end": "10:22",
-          "cat": "coding",
-          "src": "local",
-          "title": "manifest.json",
-          "note": "8 hits"
-        },
-        {
-          "start": "10:23",
-          "end": "10:27",
-          "cat": "coding",
-          "src": "local",
-          "title": "manifest.json",
-          "note": "8 hits"
         }
       ],
-      "logged": 207,
-      "real": 207,
-      "deep": 207,
+      "logged": 213,
+      "real": 213,
+      "deep": 213,
       "ratio": 1.0,
       "stats": {
-        "contextSwitches": 3,
+        "contextSwitches": 5,
         "tabsOpened": 0,
-        "longestFocus": "3h 27m",
+        "longestFocus": "3h 33m",
         "justOneMoreThing": 0
       }
     },
@@ -126016,17 +126025,26 @@
       "weekend": false,
       "dateShort": "Fri, Dec 25",
       "dateLong": "Friday, December 25",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "11:14",
+      "dayEnd": "11:19",
+      "events": [
+        {
+          "start": "11:14",
+          "end": "11:19",
+          "cat": "writing",
+          "src": "local",
+          "title": "2026-12-23-animating-worlds.md",
+          "note": "1 hit"
+        }
+      ],
+      "logged": 5,
+      "real": 5,
+      "deep": 5,
+      "ratio": 1.0,
       "stats": {
         "contextSwitches": 0,
         "tabsOpened": 0,
-        "longestFocus": "0m",
+        "longestFocus": "5m",
         "justOneMoreThing": 0
       }
     },
