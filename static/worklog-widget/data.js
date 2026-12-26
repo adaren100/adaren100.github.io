@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-26T10:54:59+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-27T10:20:50+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -116105,1614 +116105,1614 @@
         "weekend": false
       },
       {
-        "key": "2026-12-23",
-        "dayNum": 23,
-        "dow": 3,
-        "weekend": false,
-        "dateShort": "Wed, Dec 23",
         "dateLong": "Wednesday, December 23",
-        "dayStart": "10:08",
+        "dateShort": "Wed, Dec 23",
         "dayEnd": "17:45",
+        "dayNum": 23,
+        "dayStart": "10:08",
+        "deep": 181,
+        "dow": 3,
         "events": [
           {
-            "start": "10:08",
+            "cat": "admin",
             "end": "10:11",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
-            "note": "mail.google.com"
+            "start": "10:08",
+            "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu"
           },
           {
-            "start": "10:14",
+            "cat": "personal",
             "end": "10:15",
-            "cat": "personal",
+            "note": "booking.com",
             "src": "macos",
-            "title": "Booking.com: Search results: Oulx-Cesana-Clavi%C3%A8re-Sestr",
-            "note": "booking.com"
+            "start": "10:14",
+            "title": "Booking.com: Search results: Oulx-Cesana-Clavi%C3%A8re-Sestr"
           },
           {
-            "start": "10:18",
+            "cat": "coding",
             "end": "10:19",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "10:18",
+            "title": "VSCode"
           },
           {
-            "start": "10:20",
+            "cat": "writing",
             "end": "10:23",
-            "cat": "writing",
+            "note": "md.obsidian",
             "src": "macos",
-            "title": "obsidian",
-            "note": "md.obsidian"
+            "start": "10:20",
+            "title": "obsidian"
           },
           {
-            "start": "10:23",
+            "cat": "coding",
             "end": "10:26",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "10:23",
+            "title": "VSCode"
           },
           {
-            "start": "10:26",
+            "cat": "writing",
             "end": "10:29",
-            "cat": "writing",
+            "note": "md.obsidian",
             "src": "macos",
-            "title": "obsidian",
-            "note": "md.obsidian"
+            "start": "10:26",
+            "title": "obsidian"
           },
           {
-            "start": "10:29",
+            "cat": "coding",
             "end": "10:50",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "10:29",
+            "title": "VSCode"
           },
           {
-            "start": "10:56",
+            "cat": "coding",
             "end": "11:11",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "10:56",
+            "title": "VSCode"
           },
           {
-            "start": "11:15",
+            "cat": "coding",
             "end": "11:38",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "11:15",
+            "title": "VSCode"
           },
           {
-            "start": "11:39",
+            "cat": "personal",
             "end": "11:40",
-            "cat": "personal",
+            "note": "x.com",
             "src": "macos",
-            "title": "Tanmoy Chakraborty (@Tanmoy_Chak) / X",
-            "note": "x.com"
+            "start": "11:39",
+            "title": "Tanmoy Chakraborty (@Tanmoy_Chak) / X"
           },
           {
-            "start": "11:41",
+            "cat": "admin",
             "end": "11:43",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
-            "note": "mail.google.com"
+            "start": "11:41",
+            "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu"
           },
           {
-            "start": "11:43",
+            "cat": "admin",
             "end": "11:45",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
-            "note": "mail.google.com"
+            "start": "11:43",
+            "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu"
           },
           {
-            "start": "11:46",
+            "cat": "coding",
             "end": "11:52",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "11:46",
+            "title": "VSCode"
           },
           {
-            "start": "12:16",
+            "cat": "coding",
             "end": "12:18",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "12:16",
+            "title": "VSCode"
           },
           {
-            "start": "13:25",
+            "cat": "coding",
             "end": "13:26",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "13:25",
+            "title": "VSCode"
           },
           {
-            "start": "13:27",
+            "cat": "coding",
             "end": "13:39",
-            "cat": "coding",
+            "note": "134 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "134 hits"
+            "start": "13:27",
+            "title": "Claude session · report"
           },
           {
-            "start": "13:43",
+            "cat": "admin",
             "end": "13:45",
-            "cat": "admin",
+            "note": "payments.ticketmaster.com.au",
             "src": "macos",
-            "title": "Ticketmaster Payments",
-            "note": "payments.ticketmaster.com.au"
+            "start": "13:43",
+            "title": "Ticketmaster Payments"
           },
           {
-            "start": "13:45",
+            "cat": "coding",
             "end": "14:01",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "13:45",
+            "title": "VSCode"
           },
           {
-            "start": "14:02",
+            "cat": "coding",
             "end": "14:09",
-            "cat": "coding",
+            "note": "25 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "25 hits"
+            "start": "14:02",
+            "title": "Claude session · report"
           },
           {
-            "start": "14:09",
-            "end": "14:16",
             "cat": "personal",
+            "end": "14:16",
+            "note": "ticketmaster.com.au",
             "src": "macos",
-            "title": "Ticketmaster | Checkout Confirmation",
-            "note": "ticketmaster.com.au"
+            "start": "14:09",
+            "title": "Ticketmaster | Checkout Confirmation"
           },
           {
-            "start": "14:16",
+            "cat": "coding",
             "end": "14:21",
-            "cat": "coding",
+            "note": "openrouter.ai",
             "src": "macos",
-            "title": "Credits | OpenRouter",
-            "note": "openrouter.ai"
+            "start": "14:16",
+            "title": "Credits | OpenRouter"
           },
           {
-            "start": "14:21",
+            "cat": "admin",
             "end": "14:22",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,700) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "14:21",
+            "title": "Inbox (3,700) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "14:23",
+            "cat": "admin",
             "end": "14:24",
-            "cat": "admin",
+            "note": "google.com",
             "src": "macos",
-            "title": "btc usd - Google Search",
-            "note": "google.com"
+            "start": "14:23",
+            "title": "btc usd - Google Search"
           },
           {
-            "start": "14:24",
+            "cat": "coding",
             "end": "14:26",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "14:24",
+            "title": "VSCode"
           },
           {
-            "start": "14:27",
+            "cat": "coding",
             "end": "14:38",
-            "cat": "coding",
+            "note": "94 hits",
             "src": "claude",
-            "title": "Claude session · report",
-            "note": "94 hits"
+            "start": "14:27",
+            "title": "Claude session · report"
           },
           {
-            "start": "14:38",
+            "cat": "coding",
             "end": "14:44",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "14:38",
+            "title": "VSCode"
           },
           {
-            "start": "14:44",
+            "cat": "admin",
             "end": "15:18",
-            "cat": "admin",
+            "note": "google.com",
             "src": "macos",
-            "title": "btc usd - Google Search",
-            "note": "google.com"
+            "start": "14:44",
+            "title": "btc usd - Google Search"
           },
           {
-            "start": "15:18",
+            "cat": "research",
             "end": "15:25",
-            "cat": "research",
+            "note": "openai.com",
             "src": "macos",
-            "title": "Staying in the loop: Measuring human oversight of agent-medi",
-            "note": "openai.com"
+            "start": "15:18",
+            "title": "Staying in the loop: Measuring human oversight of agent-medi"
           },
           {
-            "start": "15:25",
-            "end": "15:26",
             "cat": "coding",
+            "end": "15:26",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "15:25",
+            "title": "VSCode"
           },
           {
-            "start": "15:26",
-            "end": "16:01",
             "cat": "research",
+            "end": "16:01",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long",
-            "note": "arxiv.org"
+            "start": "15:26",
+            "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long"
           },
           {
-            "start": "16:03",
+            "cat": "admin",
             "end": "16:06",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
-            "note": "mail.google.com"
+            "start": "16:03",
+            "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu"
           },
           {
-            "start": "16:07",
-            "end": "16:08",
             "cat": "writing",
+            "end": "16:08",
+            "note": "drive.google.com",
             "src": "macos",
-            "title": "accomodation and transportation - Google Drive",
-            "note": "drive.google.com"
+            "start": "16:07",
+            "title": "accomodation and transportation - Google Drive"
           },
           {
-            "start": "16:08",
+            "cat": "admin",
             "end": "16:12",
-            "cat": "admin",
+            "note": "google.com",
             "src": "macos",
-            "title": "Torino Porta Nuova to Turin Palace Hotel - Google Maps",
-            "note": "google.com"
+            "start": "16:08",
+            "title": "Torino Porta Nuova to Turin Palace Hotel - Google Maps"
           },
           {
-            "start": "16:12",
+            "cat": "admin",
             "end": "16:26",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,700) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "16:12",
+            "title": "Inbox (3,700) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "17:35",
-            "end": "17:45",
             "cat": "admin",
+            "end": "17:45",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,700) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "17:35",
+            "title": "Inbox (3,700) - ada.ren.cn@gmail.com - Gmail"
           }
         ],
+        "key": "2026-12-23",
         "logged": 264,
-        "real": 181,
-        "deep": 181,
         "ratio": 0.6851248723053752,
+        "real": 181,
         "stats": {
           "contextSwitches": 22,
-          "tabsOpened": 0,
+          "justOneMoreThing": 3,
           "longestFocus": "1h 9m",
-          "justOneMoreThing": 3
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
-        "key": "2026-12-24",
-        "dayNum": 24,
-        "dow": 4,
-        "weekend": false,
-        "dateShort": "Thu, Dec 24",
         "dateLong": "Thursday, December 24",
-        "dayStart": "06:02",
+        "dateShort": "Thu, Dec 24",
         "dayEnd": "12:00",
+        "dayNum": 24,
+        "dayStart": "06:02",
+        "deep": 208,
+        "dow": 4,
         "events": [
           {
-            "start": "06:02",
+            "cat": "writing",
             "end": "06:04",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:02",
+            "title": "codex.txt"
           },
           {
-            "start": "06:04",
+            "cat": "writing",
             "end": "06:05",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:04",
+            "title": "codex.txt"
           },
           {
-            "start": "06:05",
+            "cat": "writing",
             "end": "06:06",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:05",
+            "title": "codex.txt"
           },
           {
-            "start": "06:07",
+            "cat": "writing",
             "end": "06:09",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:07",
+            "title": "codex.txt"
           },
           {
+            "cat": "writing",
+            "end": "06:10",
+            "note": "1 hit",
+            "src": "local",
             "start": "06:09",
-            "end": "06:10",
-            "cat": "writing",
-            "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "title": "codex.txt"
           },
           {
-            "start": "06:10",
-            "end": "06:10",
             "cat": "writing",
+            "end": "06:10",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:10",
+            "title": "codex.txt"
           },
           {
-            "start": "06:10",
+            "cat": "writing",
             "end": "06:11",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:10",
+            "title": "codex.txt"
           },
           {
-            "start": "06:11",
+            "cat": "writing",
             "end": "06:12",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:11",
+            "title": "codex.txt"
           },
           {
-            "start": "06:12",
+            "cat": "writing",
             "end": "06:13",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:12",
+            "title": "codex.txt"
           },
           {
-            "start": "06:13",
+            "cat": "writing",
             "end": "06:14",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:13",
+            "title": "codex.txt"
           },
           {
+            "cat": "writing",
+            "end": "06:15",
+            "note": "1 hit",
+            "src": "local",
             "start": "06:14",
-            "end": "06:15",
-            "cat": "writing",
-            "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "title": "codex.txt"
           },
           {
+            "cat": "writing",
+            "end": "06:15",
+            "note": "1 hit",
+            "src": "local",
             "start": "06:15",
-            "end": "06:15",
-            "cat": "writing",
-            "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "title": "codex.txt"
           },
           {
-            "start": "06:16",
+            "cat": "writing",
             "end": "06:16",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
-          },
-          {
             "start": "06:16",
+            "title": "codex.txt"
+          },
+          {
+            "cat": "writing",
             "end": "06:18",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:16",
+            "title": "codex.txt"
           },
           {
-            "start": "06:18",
+            "cat": "writing",
             "end": "06:19",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:18",
+            "title": "codex.txt"
           },
           {
-            "start": "06:20",
+            "cat": "writing",
             "end": "06:20",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
-          },
-          {
             "start": "06:20",
+            "title": "codex.txt"
+          },
+          {
+            "cat": "writing",
             "end": "06:21",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:20",
+            "title": "codex.txt"
           },
           {
-            "start": "06:21",
+            "cat": "writing",
             "end": "06:24",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:21",
+            "title": "codex.txt"
           },
           {
-            "start": "06:24",
+            "cat": "writing",
             "end": "06:25",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:24",
+            "title": "codex.txt"
           },
           {
-            "start": "06:26",
+            "cat": "writing",
             "end": "06:27",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:26",
+            "title": "codex.txt"
           },
           {
-            "start": "06:27",
+            "cat": "writing",
             "end": "06:28",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:27",
+            "title": "codex.txt"
           },
           {
-            "start": "06:28",
+            "cat": "writing",
             "end": "06:29",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:28",
+            "title": "codex.txt"
           },
           {
-            "start": "06:29",
+            "cat": "writing",
             "end": "06:30",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:29",
+            "title": "codex.txt"
           },
           {
-            "start": "06:31",
+            "cat": "writing",
             "end": "06:32",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:31",
+            "title": "codex.txt"
           },
           {
-            "start": "06:32",
+            "cat": "writing",
             "end": "06:33",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:32",
+            "title": "codex.txt"
           },
           {
-            "start": "06:33",
+            "cat": "writing",
             "end": "06:34",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:33",
+            "title": "codex.txt"
           },
           {
-            "start": "06:34",
+            "cat": "writing",
             "end": "06:36",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:34",
+            "title": "codex.txt"
           },
           {
-            "start": "06:36",
+            "cat": "writing",
             "end": "06:37",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:36",
+            "title": "codex.txt"
           },
           {
+            "cat": "writing",
+            "end": "06:41",
+            "note": "1 hit",
+            "src": "local",
             "start": "06:38",
-            "end": "06:41",
-            "cat": "writing",
-            "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "title": "codex.txt"
           },
           {
-            "start": "06:41",
-            "end": "06:41",
             "cat": "writing",
+            "end": "06:41",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:41",
+            "title": "codex.txt"
           },
           {
-            "start": "06:41",
+            "cat": "writing",
             "end": "06:42",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:41",
+            "title": "codex.txt"
           },
           {
-            "start": "06:43",
+            "cat": "writing",
             "end": "06:44",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:43",
+            "title": "codex.txt"
           },
           {
+            "cat": "writing",
+            "end": "06:46",
+            "note": "1 hit",
+            "src": "local",
             "start": "06:44",
-            "end": "06:46",
-            "cat": "writing",
-            "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "title": "codex.txt"
           },
           {
-            "start": "06:46",
-            "end": "06:46",
             "cat": "writing",
+            "end": "06:46",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:46",
+            "title": "codex.txt"
           },
           {
-            "start": "06:46",
+            "cat": "writing",
             "end": "06:47",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:46",
+            "title": "codex.txt"
           },
           {
-            "start": "06:47",
+            "cat": "writing",
             "end": "06:48",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:47",
+            "title": "codex.txt"
           },
           {
-            "start": "06:48",
+            "cat": "writing",
             "end": "06:49",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:48",
+            "title": "codex.txt"
           },
           {
-            "start": "06:49",
+            "cat": "coding",
             "end": "06:50",
-            "cat": "coding",
+            "note": "7 hits",
             "src": "local",
-            "title": "experiment.json",
-            "note": "7 hits"
+            "start": "06:49",
+            "title": "experiment.json"
           },
           {
-            "start": "06:51",
+            "cat": "writing",
             "end": "06:52",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:51",
+            "title": "codex.txt"
           },
           {
-            "start": "06:53",
+            "cat": "writing",
             "end": "06:54",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:53",
+            "title": "codex.txt"
           },
           {
-            "start": "06:54",
+            "cat": "writing",
             "end": "06:57",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:54",
+            "title": "codex.txt"
           },
           {
-            "start": "06:58",
+            "cat": "writing",
             "end": "06:58",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
-          },
-          {
             "start": "06:58",
+            "title": "codex.txt"
+          },
+          {
+            "cat": "writing",
             "end": "06:59",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "06:58",
+            "title": "codex.txt"
           },
           {
-            "start": "07:00",
+            "cat": "writing",
             "end": "07:01",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:00",
+            "title": "codex.txt"
           },
           {
-            "start": "07:01",
+            "cat": "writing",
             "end": "07:02",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:01",
+            "title": "codex.txt"
           },
           {
-            "start": "07:02",
+            "cat": "writing",
             "end": "07:03",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:02",
+            "title": "codex.txt"
           },
           {
-            "start": "07:03",
+            "cat": "writing",
             "end": "07:04",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:03",
+            "title": "codex.txt"
           },
           {
-            "start": "07:05",
+            "cat": "writing",
             "end": "07:05",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
-          },
-          {
             "start": "07:05",
+            "title": "codex.txt"
+          },
+          {
+            "cat": "writing",
             "end": "07:06",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:05",
+            "title": "codex.txt"
           },
           {
-            "start": "07:06",
+            "cat": "writing",
             "end": "07:08",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:06",
+            "title": "codex.txt"
           },
           {
+            "cat": "writing",
+            "end": "07:09",
+            "note": "1 hit",
+            "src": "local",
             "start": "07:08",
-            "end": "07:09",
-            "cat": "writing",
-            "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "title": "codex.txt"
           },
           {
+            "cat": "writing",
+            "end": "07:09",
+            "note": "1 hit",
+            "src": "local",
             "start": "07:09",
-            "end": "07:09",
-            "cat": "writing",
-            "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "title": "codex.txt"
           },
           {
-            "start": "07:10",
+            "cat": "writing",
             "end": "07:12",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:10",
+            "title": "codex.txt"
           },
           {
-            "start": "07:12",
+            "cat": "writing",
             "end": "07:13",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:12",
+            "title": "codex.txt"
           },
           {
-            "start": "07:14",
+            "cat": "writing",
             "end": "07:15",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:14",
+            "title": "codex.txt"
           },
           {
-            "start": "07:15",
+            "cat": "writing",
             "end": "07:16",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:15",
+            "title": "codex.txt"
           },
           {
-            "start": "07:17",
+            "cat": "writing",
             "end": "07:18",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:17",
+            "title": "codex.txt"
           },
           {
-            "start": "07:19",
+            "cat": "writing",
             "end": "07:21",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:19",
+            "title": "codex.txt"
           },
           {
-            "start": "07:22",
+            "cat": "writing",
             "end": "07:23",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:22",
+            "title": "codex.txt"
           },
           {
-            "start": "07:23",
+            "cat": "writing",
             "end": "07:24",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:23",
+            "title": "codex.txt"
           },
           {
-            "start": "07:25",
+            "cat": "writing",
             "end": "07:26",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:25",
+            "title": "codex.txt"
           },
           {
-            "start": "07:27",
+            "cat": "writing",
             "end": "07:28",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:27",
+            "title": "codex.txt"
           },
           {
-            "start": "07:29",
+            "cat": "writing",
             "end": "07:29",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:29",
+            "title": "codex.txt"
           },
           {
-            "start": "07:30",
+            "cat": "writing",
             "end": "07:31",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:30",
+            "title": "codex.txt"
           },
           {
-            "start": "07:31",
+            "cat": "writing",
             "end": "07:32",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:31",
+            "title": "codex.txt"
           },
           {
-            "start": "07:32",
+            "cat": "writing",
             "end": "07:33",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:32",
+            "title": "codex.txt"
           },
           {
-            "start": "07:35",
+            "cat": "writing",
             "end": "07:36",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:35",
+            "title": "codex.txt"
           },
           {
-            "start": "07:36",
+            "cat": "writing",
             "end": "07:37",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:36",
+            "title": "codex.txt"
           },
           {
-            "start": "07:38",
+            "cat": "writing",
             "end": "07:38",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
-          },
-          {
             "start": "07:38",
+            "title": "codex.txt"
+          },
+          {
+            "cat": "writing",
             "end": "07:40",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:38",
+            "title": "codex.txt"
           },
           {
-            "start": "07:40",
+            "cat": "writing",
             "end": "07:41",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:40",
+            "title": "codex.txt"
           },
           {
-            "start": "07:42",
+            "cat": "writing",
             "end": "07:42",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:42",
+            "title": "codex.txt"
           },
           {
-            "start": "07:43",
+            "cat": "writing",
             "end": "07:45",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:43",
+            "title": "codex.txt"
           },
           {
-            "start": "07:45",
+            "cat": "writing",
             "end": "07:46",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:45",
+            "title": "codex.txt"
           },
           {
-            "start": "07:47",
+            "cat": "writing",
             "end": "07:48",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:47",
+            "title": "codex.txt"
           },
           {
-            "start": "07:48",
+            "cat": "writing",
             "end": "07:49",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:48",
+            "title": "codex.txt"
           },
           {
-            "start": "07:49",
+            "cat": "writing",
             "end": "07:50",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:49",
+            "title": "codex.txt"
           },
           {
-            "start": "07:50",
+            "cat": "writing",
             "end": "07:51",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:50",
+            "title": "codex.txt"
           },
           {
-            "start": "07:51",
+            "cat": "writing",
             "end": "07:52",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:51",
+            "title": "codex.txt"
           },
           {
-            "start": "07:52",
+            "cat": "writing",
             "end": "07:53",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:52",
+            "title": "codex.txt"
           },
           {
-            "start": "07:53",
+            "cat": "writing",
             "end": "07:54",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:53",
+            "title": "codex.txt"
           },
           {
+            "cat": "writing",
+            "end": "07:55",
+            "note": "1 hit",
+            "src": "local",
             "start": "07:54",
-            "end": "07:55",
-            "cat": "writing",
-            "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "title": "codex.txt"
           },
           {
-            "start": "07:55",
-            "end": "07:55",
             "cat": "writing",
+            "end": "07:55",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:55",
+            "title": "codex.txt"
           },
           {
-            "start": "07:55",
+            "cat": "writing",
             "end": "07:56",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:55",
+            "title": "codex.txt"
           },
           {
-            "start": "07:56",
+            "cat": "writing",
             "end": "07:57",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:56",
+            "title": "codex.txt"
           },
           {
-            "start": "07:57",
+            "cat": "writing",
             "end": "07:58",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:57",
+            "title": "codex.txt"
           },
           {
-            "start": "07:58",
+            "cat": "writing",
             "end": "08:00",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "07:58",
+            "title": "codex.txt"
           },
           {
-            "start": "08:01",
+            "cat": "writing",
             "end": "08:02",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:01",
+            "title": "codex.txt"
           },
           {
-            "start": "08:02",
+            "cat": "writing",
             "end": "08:03",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:02",
+            "title": "codex.txt"
           },
           {
-            "start": "08:03",
+            "cat": "writing",
             "end": "08:05",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:03",
+            "title": "codex.txt"
           },
           {
-            "start": "08:06",
+            "cat": "writing",
             "end": "08:06",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:06",
+            "title": "codex.txt"
           },
           {
-            "start": "08:07",
+            "cat": "writing",
             "end": "08:08",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:07",
+            "title": "codex.txt"
           },
           {
-            "start": "08:08",
+            "cat": "writing",
             "end": "08:10",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:08",
+            "title": "codex.txt"
           },
           {
-            "start": "08:11",
+            "cat": "writing",
             "end": "08:11",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:11",
+            "title": "codex.txt"
           },
           {
+            "cat": "writing",
+            "end": "08:13",
+            "note": "1 hit",
+            "src": "local",
             "start": "08:12",
-            "end": "08:13",
-            "cat": "writing",
-            "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "title": "codex.txt"
           },
           {
-            "start": "08:13",
-            "end": "08:13",
             "cat": "writing",
+            "end": "08:13",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:13",
+            "title": "codex.txt"
           },
           {
-            "start": "08:13",
+            "cat": "writing",
             "end": "08:15",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:13",
+            "title": "codex.txt"
           },
           {
-            "start": "08:16",
+            "cat": "writing",
             "end": "08:18",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:16",
+            "title": "codex.txt"
           },
           {
-            "start": "08:18",
+            "cat": "writing",
             "end": "08:20",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:18",
+            "title": "codex.txt"
           },
           {
-            "start": "08:21",
+            "cat": "writing",
             "end": "08:21",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:21",
+            "title": "codex.txt"
           },
           {
-            "start": "08:22",
+            "cat": "writing",
             "end": "08:23",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:22",
+            "title": "codex.txt"
           },
           {
+            "cat": "writing",
+            "end": "08:26",
+            "note": "1 hit",
+            "src": "local",
             "start": "08:23",
-            "end": "08:26",
-            "cat": "writing",
-            "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "title": "codex.txt"
           },
           {
+            "cat": "writing",
+            "end": "08:26",
+            "note": "1 hit",
+            "src": "local",
             "start": "08:26",
-            "end": "08:26",
-            "cat": "writing",
-            "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "title": "codex.txt"
           },
           {
-            "start": "08:27",
+            "cat": "writing",
             "end": "08:28",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:27",
+            "title": "codex.txt"
           },
           {
-            "start": "08:28",
+            "cat": "writing",
             "end": "08:29",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:28",
+            "title": "codex.txt"
           },
           {
-            "start": "08:30",
+            "cat": "writing",
             "end": "08:32",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:30",
+            "title": "codex.txt"
           },
           {
-            "start": "08:32",
+            "cat": "writing",
             "end": "08:33",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:32",
+            "title": "codex.txt"
           },
           {
-            "start": "08:33",
+            "cat": "writing",
             "end": "08:34",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:33",
+            "title": "codex.txt"
           },
           {
-            "start": "08:35",
+            "cat": "writing",
             "end": "08:35",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:35",
+            "title": "codex.txt"
           },
           {
-            "start": "08:36",
+            "cat": "writing",
             "end": "08:37",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:36",
+            "title": "codex.txt"
           },
           {
-            "start": "08:37",
+            "cat": "writing",
             "end": "08:38",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:37",
+            "title": "codex.txt"
           },
           {
+            "cat": "writing",
+            "end": "08:40",
+            "note": "1 hit",
+            "src": "local",
             "start": "08:39",
-            "end": "08:40",
-            "cat": "writing",
-            "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "title": "codex.txt"
           },
           {
+            "cat": "writing",
+            "end": "08:40",
+            "note": "1 hit",
+            "src": "local",
             "start": "08:40",
-            "end": "08:40",
-            "cat": "writing",
-            "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "title": "codex.txt"
           },
           {
-            "start": "08:41",
+            "cat": "writing",
             "end": "08:41",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:41",
+            "title": "codex.txt"
           },
           {
-            "start": "08:42",
+            "cat": "writing",
             "end": "08:44",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:42",
+            "title": "codex.txt"
           },
           {
-            "start": "08:44",
+            "cat": "writing",
             "end": "08:45",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:44",
+            "title": "codex.txt"
           },
           {
-            "start": "08:45",
+            "cat": "writing",
             "end": "08:46",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:45",
+            "title": "codex.txt"
           },
           {
-            "start": "08:47",
+            "cat": "writing",
             "end": "08:49",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:47",
+            "title": "codex.txt"
           },
           {
-            "start": "08:49",
+            "cat": "writing",
             "end": "08:50",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:49",
+            "title": "codex.txt"
           },
           {
-            "start": "08:50",
+            "cat": "writing",
             "end": "08:52",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:50",
+            "title": "codex.txt"
           },
           {
-            "start": "08:52",
+            "cat": "writing",
             "end": "08:54",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:52",
+            "title": "codex.txt"
           },
           {
-            "start": "08:54",
+            "cat": "writing",
             "end": "08:55",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:54",
+            "title": "codex.txt"
           },
           {
-            "start": "08:55",
+            "cat": "writing",
             "end": "08:57",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:55",
+            "title": "codex.txt"
           },
           {
-            "start": "08:57",
+            "cat": "writing",
             "end": "08:59",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:57",
+            "title": "codex.txt"
           },
           {
-            "start": "08:59",
+            "cat": "writing",
             "end": "09:00",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "08:59",
+            "title": "codex.txt"
           },
           {
-            "start": "09:01",
+            "cat": "writing",
             "end": "09:02",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:01",
+            "title": "codex.txt"
           },
           {
-            "start": "09:02",
+            "cat": "writing",
             "end": "09:04",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:02",
+            "title": "codex.txt"
           },
           {
+            "cat": "writing",
+            "end": "09:06",
+            "note": "1 hit",
+            "src": "local",
             "start": "09:04",
-            "end": "09:06",
-            "cat": "writing",
-            "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "title": "codex.txt"
           },
           {
-            "start": "09:06",
-            "end": "09:06",
             "cat": "writing",
+            "end": "09:06",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:06",
+            "title": "codex.txt"
           },
           {
-            "start": "09:06",
+            "cat": "writing",
             "end": "09:07",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:06",
+            "title": "codex.txt"
           },
           {
-            "start": "09:07",
+            "cat": "writing",
             "end": "09:09",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:07",
+            "title": "codex.txt"
           },
           {
-            "start": "09:10",
+            "cat": "writing",
             "end": "09:10",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
-          },
-          {
             "start": "09:10",
+            "title": "codex.txt"
+          },
+          {
+            "cat": "writing",
             "end": "09:11",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:10",
+            "title": "codex.txt"
           },
           {
-            "start": "09:12",
+            "cat": "writing",
             "end": "09:14",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:12",
+            "title": "codex.txt"
           },
           {
-            "start": "09:14",
+            "cat": "writing",
             "end": "09:15",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:14",
+            "title": "codex.txt"
           },
           {
-            "start": "09:15",
+            "cat": "writing",
             "end": "09:16",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:15",
+            "title": "codex.txt"
           },
           {
-            "start": "09:17",
+            "cat": "writing",
             "end": "09:19",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:17",
+            "title": "codex.txt"
           },
           {
-            "start": "09:19",
+            "cat": "writing",
             "end": "09:24",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:19",
+            "title": "codex.txt"
           },
           {
-            "start": "09:29",
+            "cat": "writing",
             "end": "09:32",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:29",
+            "title": "codex.txt"
           },
           {
-            "start": "09:33",
+            "cat": "writing",
             "end": "09:34",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:33",
+            "title": "codex.txt"
           },
           {
-            "start": "09:35",
+            "cat": "writing",
             "end": "09:36",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:35",
+            "title": "codex.txt"
           },
           {
-            "start": "09:37",
+            "cat": "writing",
             "end": "09:37",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:37",
+            "title": "codex.txt"
           },
           {
-            "start": "09:38",
+            "cat": "writing",
             "end": "09:39",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:38",
+            "title": "codex.txt"
           },
           {
-            "start": "09:40",
+            "cat": "writing",
             "end": "09:41",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:40",
+            "title": "codex.txt"
           },
           {
-            "start": "09:43",
+            "cat": "writing",
             "end": "09:44",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:43",
+            "title": "codex.txt"
           },
           {
-            "start": "09:45",
+            "cat": "coding",
             "end": "09:46",
-            "cat": "coding",
+            "note": "5 hits",
             "src": "local",
-            "title": "experiment.json",
-            "note": "5 hits"
+            "start": "09:45",
+            "title": "experiment.json"
           },
           {
-            "start": "09:48",
+            "cat": "writing",
             "end": "09:49",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:48",
+            "title": "codex.txt"
           },
           {
-            "start": "09:50",
+            "cat": "writing",
             "end": "09:51",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:50",
+            "title": "codex.txt"
           },
           {
-            "start": "09:53",
+            "cat": "writing",
             "end": "09:54",
-            "cat": "writing",
+            "note": "2 hits",
             "src": "local",
-            "title": "codex.txt",
-            "note": "2 hits"
+            "start": "09:53",
+            "title": "codex.txt"
           },
           {
-            "start": "09:55",
+            "cat": "writing",
             "end": "09:56",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:55",
+            "title": "codex.txt"
           },
           {
-            "start": "09:56",
+            "cat": "writing",
             "end": "09:58",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:56",
+            "title": "codex.txt"
           },
           {
-            "start": "09:58",
+            "cat": "writing",
             "end": "09:59",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "codex.txt",
-            "note": "1 hit"
+            "start": "09:58",
+            "title": "codex.txt"
           },
           {
-            "start": "09:59",
+            "cat": "coding",
             "end": "10:16",
-            "cat": "coding",
+            "note": "3 hits",
             "src": "local",
-            "title": "experiment.json",
-            "note": "3 hits"
+            "start": "09:59",
+            "title": "experiment.json"
           },
           {
-            "start": "11:49",
+            "cat": "coding",
             "end": "11:53",
-            "cat": "coding",
+            "note": "3 hits",
             "src": "local",
-            "title": "config.json",
-            "note": "3 hits"
+            "start": "11:49",
+            "title": "config.json"
           },
           {
-            "start": "11:55",
-            "end": "12:00",
             "cat": "coding",
+            "end": "12:00",
+            "note": "5 hits",
             "src": "local",
-            "title": "result.json",
-            "note": "5 hits"
+            "start": "11:55",
+            "title": "result.json"
           }
         ],
+        "key": "2026-12-24",
         "logged": 208,
-        "real": 208,
-        "deep": 208,
         "ratio": 1.0,
+        "real": 208,
         "stats": {
           "contextSwitches": 5,
-          "tabsOpened": 0,
+          "justOneMoreThing": 0,
           "longestFocus": "3h 28m",
-          "justOneMoreThing": 0
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
-        "key": "2026-12-25",
-        "dayNum": 25,
-        "dow": 5,
-        "weekend": false,
-        "dateShort": "Fri, Dec 25",
         "dateLong": "Friday, December 25",
-        "dayStart": "11:14",
+        "dateShort": "Fri, Dec 25",
         "dayEnd": "12:37",
+        "dayNum": 25,
+        "dayStart": "11:14",
+        "deep": 12,
+        "dow": 5,
         "events": [
           {
-            "start": "11:14",
+            "cat": "writing",
             "end": "11:19",
-            "cat": "writing",
+            "note": "1 hit",
             "src": "local",
-            "title": "2026-12-23-animating-worlds.md",
-            "note": "1 hit"
+            "start": "11:14",
+            "title": "2026-12-23-animating-worlds.md"
           },
           {
-            "start": "11:19",
-            "end": "11:21",
             "cat": "coding",
+            "end": "11:21",
+            "note": "2 hits",
             "src": "local",
-            "title": "data.js",
-            "note": "2 hits"
+            "start": "11:19",
+            "title": "data.js"
           },
           {
-            "start": "12:32",
-            "end": "12:37",
             "cat": "writing",
+            "end": "12:37",
+            "note": "1 hit",
             "src": "local",
-            "title": "2026-12-23-surprising-agent-behavior-in-eim1.md",
-            "note": "1 hit"
+            "start": "12:32",
+            "title": "2026-12-23-surprising-agent-behavior-in-eim1.md"
           }
         ],
+        "key": "2026-12-25",
         "logged": 12,
-        "real": 12,
-        "deep": 12,
         "ratio": 1.0,
+        "real": 12,
         "stats": {
           "contextSwitches": 2,
-          "tabsOpened": 0,
+          "justOneMoreThing": 0,
           "longestFocus": "12m",
-          "justOneMoreThing": 0
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
         "key": "2026-12-26",
@@ -117721,18 +117721,435 @@
         "weekend": true,
         "dateShort": "Sat, Dec 26",
         "dateLong": "Saturday, December 26",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "10:59",
+        "dayEnd": "19:26",
+        "events": [
+          {
+            "start": "10:59",
+            "end": "11:00",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "11:15",
+            "end": "11:21",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(5) Week in the Life of a Startup Founder | Launching My App",
+            "note": "youtube.com"
+          },
+          {
+            "start": "11:22",
+            "end": "11:30",
+            "cat": "personal",
+            "src": "macos",
+            "title": "CMU AI Agents 2026：17。人类工作中的AI代理 - YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "11:30",
+            "end": "11:43",
+            "cat": "personal",
+            "src": "macos",
+            "title": "CMU AI Agents 2026：17。人类工作中的AI代理 - YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "11:44",
+            "end": "11:57",
+            "cat": "admin",
+            "src": "macos",
+            "title": "流畅阅读 · 设置",
+            "note": "chrome-extension://djnlaiohfaaifbibleebj"
+          },
+          {
+            "start": "12:00",
+            "end": "12:03",
+            "cat": "personal",
+            "src": "macos",
+            "title": "CMU AI Agents 2026：15. 编排与监控 - YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "12:07",
+            "end": "12:17",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,704) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "12:17",
+            "end": "12:35",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Shamsuddeen Hassan Muhammad",
+            "note": "shmuhammadd.github.io"
+          },
+          {
+            "start": "12:35",
+            "end": "12:42",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Google Translate",
+            "note": "translate.google.com"
+          },
+          {
+            "start": "12:45",
+            "end": "12:48",
+            "cat": "research",
+            "src": "macos",
+            "title": "Docent - Analyze Complex AI Behaviors | Transluce AI",
+            "note": "transluce.org"
+          },
+          {
+            "start": "12:48",
+            "end": "12:57",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Google Translate",
+            "note": "translate.google.com"
+          },
+          {
+            "start": "12:58",
+            "end": "13:02",
+            "cat": "research",
+            "src": "macos",
+            "title": "Hodoscope: Unsupervised Monitoring for AI Misbehaviors",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "13:02",
+            "end": "13:09",
+            "cat": "coding",
+            "src": "macos",
+            "title": "apple/embedding-atlas: Embedding Atlas is a tool that provid",
+            "note": "github.com"
+          },
+          {
+            "start": "13:11",
+            "end": "13:15",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Saujas' homepage",
+            "note": "saujasv.github.io"
+          },
+          {
+            "start": "13:16",
+            "end": "13:27",
+            "cat": "research",
+            "src": "macos",
+            "title": "‪Ziqian Zhong‬ - ‪Google Scholar‬",
+            "note": "scholar.google.com"
+          },
+          {
+            "start": "13:27",
+            "end": "13:28",
+            "cat": "personal",
+            "src": "macos",
+            "title": "CMU AI Agents 2026：19。重新思考代理时代的人类—人工智能协作 - YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "13:29",
+            "end": "13:32",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(5) Valerie Chen (@valeriechen_) / X",
+            "note": "x.com"
+          },
+          {
+            "start": "13:32",
+            "end": "13:41",
+            "cat": "admin",
+            "src": "macos",
+            "title": "uiuc - Google Search",
+            "note": "google.com"
+          },
+          {
+            "start": "13:41",
+            "end": "13:51",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(5) Valerie Chen (@valeriechen_) / X",
+            "note": "x.com"
+          },
+          {
+            "start": "13:51",
+            "end": "13:54",
+            "cat": "admin",
+            "src": "macos",
+            "title": "slackmacgap",
+            "note": "com.tinyspeck.slackmacgap"
+          },
+          {
+            "start": "13:54",
+            "end": "14:02",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(5) Valerie Chen (@valeriechen_) / X",
+            "note": "x.com"
+          },
+          {
+            "start": "14:02",
+            "end": "14:03",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Valerie Chen",
+            "note": "valeriechen.github.io"
+          },
+          {
+            "start": "14:04",
+            "end": "14:11",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(5) 主页 / X",
+            "note": "x.com"
+          },
+          {
+            "start": "14:14",
+            "end": "14:23",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(5) 主页 / X",
+            "note": "x.com"
+          },
+          {
+            "start": "14:23",
+            "end": "14:30",
+            "cat": "research",
+            "src": "macos",
+            "title": "Designing AI Systems for Human-AI Collaboration - Clarivate",
+            "note": "proquest.com"
+          },
+          {
+            "start": "14:30",
+            "end": "14:33",
+            "cat": "research",
+            "src": "macos",
+            "title": "A Rubric-Supervised Critic from Sparse Real-World Outcomes",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "14:33",
+            "end": "14:38",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Feed | LinkedIn",
+            "note": "linkedin.com"
+          },
+          {
+            "start": "14:39",
+            "end": "14:43",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Feed | LinkedIn",
+            "note": "linkedin.com"
+          },
+          {
+            "start": "14:43",
+            "end": "14:45",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Notifications | LinkedIn",
+            "note": "linkedin.com"
+          },
+          {
+            "start": "14:47",
+            "end": "14:54",
+            "cat": "admin",
+            "src": "macos",
+            "title": "403 Forbidden",
+            "note": "mq.edu.au"
+          },
+          {
+            "start": "15:59",
+            "end": "16:09",
+            "cat": "admin",
+            "src": "macos",
+            "title": "403 Forbidden",
+            "note": "mq.edu.au"
+          },
+          {
+            "start": "16:09",
+            "end": "16:11",
+            "cat": "admin",
+            "src": "macos",
+            "title": "ARC grants - Google Search",
+            "note": "google.com"
+          },
+          {
+            "start": "16:11",
+            "end": "16:16",
+            "cat": "admin",
+            "src": "macos",
+            "title": "ARC grants - Google Search",
+            "note": "google.com"
+          },
+          {
+            "start": "16:16",
+            "end": "16:19",
+            "cat": "research",
+            "src": "macos",
+            "title": "Macquarie University secures $17.6 million in ARC research f",
+            "note": "lighthouse.mq.edu.au"
+          },
+          {
+            "start": "16:20",
+            "end": "16:22",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Towards Trustworthy AI | Qiongkai Xu",
+            "note": "xuqiongkai.github.io"
+          },
+          {
+            "start": "16:22",
+            "end": "16:48",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn",
+            "note": "findanexpert.unimelb.edu.au"
+          },
+          {
+            "start": "17:02",
+            "end": "17:08",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "17:09",
+            "end": "17:10",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn",
+            "note": "findanexpert.unimelb.edu.au"
+          },
+          {
+            "start": "17:10",
+            "end": "17:11",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "17:11",
+            "end": "17:16",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn",
+            "note": "findanexpert.unimelb.edu.au"
+          },
+          {
+            "start": "17:16",
+            "end": "17:17",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "17:17",
+            "end": "17:18",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn",
+            "note": "findanexpert.unimelb.edu.au"
+          },
+          {
+            "start": "17:25",
+            "end": "17:29",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "17:31",
+            "end": "17:32",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "17:33",
+            "end": "17:39",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "17:39",
+            "end": "17:55",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "17:55",
+            "end": "17:57",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "17:59",
+            "end": "18:02",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "18:04",
+            "end": "18:17",
+            "cat": "research",
+            "src": "macos",
+            "title": "Does One Question Suffice? Single-Turn Clarification for Und",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "18:17",
+            "end": "18:46",
+            "cat": "personal",
+            "src": "macos",
+            "title": "CMU AI Agents 2026：20。重新排名与评论模型 - YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "18:50",
+            "end": "18:53",
+            "cat": "personal",
+            "src": "macos",
+            "title": "CMU AI Agents 2026：20。重新排名与评论模型 - YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "19:04",
+            "end": "19:26",
+            "cat": "personal",
+            "src": "macos",
+            "title": "CMU AI Agents 2026：20。重新排名与评论模型 - YouTube",
+            "note": "youtube.com"
+          }
+        ],
+        "logged": 357,
+        "real": 116,
+        "deep": 116,
+        "ratio": 0.32589817870555626,
         "stats": {
-          "contextSwitches": 0,
+          "contextSwitches": 32,
           "tabsOpened": 0,
-          "longestFocus": "0m",
-          "justOneMoreThing": 0
+          "longestFocus": "45m",
+          "justOneMoreThing": 5
         }
       },
       {
@@ -117742,17 +118159,26 @@
         "weekend": true,
         "dateShort": "Sun, Dec 27",
         "dateLong": "Sunday, December 27",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "09:39",
+        "dayEnd": "09:41",
+        "events": [
+          {
+            "start": "09:39",
+            "end": "09:41",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          }
+        ],
+        "logged": 2,
+        "real": 2,
+        "deep": 2,
+        "ratio": 1.0,
         "stats": {
           "contextSwitches": 0,
           "tabsOpened": 0,
-          "longestFocus": "0m",
+          "longestFocus": "2m",
           "justOneMoreThing": 0
         }
       },
@@ -124455,1614 +124881,1614 @@
       "weekend": false
     },
     {
-      "key": "2026-12-23",
-      "dayNum": 23,
-      "dow": 3,
-      "weekend": false,
-      "dateShort": "Wed, Dec 23",
       "dateLong": "Wednesday, December 23",
-      "dayStart": "10:08",
+      "dateShort": "Wed, Dec 23",
       "dayEnd": "17:45",
+      "dayNum": 23,
+      "dayStart": "10:08",
+      "deep": 181,
+      "dow": 3,
       "events": [
         {
-          "start": "10:08",
+          "cat": "admin",
           "end": "10:11",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
-          "note": "mail.google.com"
+          "start": "10:08",
+          "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu"
         },
         {
-          "start": "10:14",
+          "cat": "personal",
           "end": "10:15",
-          "cat": "personal",
+          "note": "booking.com",
           "src": "macos",
-          "title": "Booking.com: Search results: Oulx-Cesana-Clavi%C3%A8re-Sestr",
-          "note": "booking.com"
+          "start": "10:14",
+          "title": "Booking.com: Search results: Oulx-Cesana-Clavi%C3%A8re-Sestr"
         },
         {
-          "start": "10:18",
+          "cat": "coding",
           "end": "10:19",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "10:18",
+          "title": "VSCode"
         },
         {
-          "start": "10:20",
+          "cat": "writing",
           "end": "10:23",
-          "cat": "writing",
+          "note": "md.obsidian",
           "src": "macos",
-          "title": "obsidian",
-          "note": "md.obsidian"
+          "start": "10:20",
+          "title": "obsidian"
         },
         {
-          "start": "10:23",
+          "cat": "coding",
           "end": "10:26",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "10:23",
+          "title": "VSCode"
         },
         {
-          "start": "10:26",
+          "cat": "writing",
           "end": "10:29",
-          "cat": "writing",
+          "note": "md.obsidian",
           "src": "macos",
-          "title": "obsidian",
-          "note": "md.obsidian"
+          "start": "10:26",
+          "title": "obsidian"
         },
         {
-          "start": "10:29",
+          "cat": "coding",
           "end": "10:50",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "10:29",
+          "title": "VSCode"
         },
         {
-          "start": "10:56",
+          "cat": "coding",
           "end": "11:11",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "10:56",
+          "title": "VSCode"
         },
         {
-          "start": "11:15",
+          "cat": "coding",
           "end": "11:38",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "11:15",
+          "title": "VSCode"
         },
         {
-          "start": "11:39",
+          "cat": "personal",
           "end": "11:40",
-          "cat": "personal",
+          "note": "x.com",
           "src": "macos",
-          "title": "Tanmoy Chakraborty (@Tanmoy_Chak) / X",
-          "note": "x.com"
+          "start": "11:39",
+          "title": "Tanmoy Chakraborty (@Tanmoy_Chak) / X"
         },
         {
-          "start": "11:41",
+          "cat": "admin",
           "end": "11:43",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
-          "note": "mail.google.com"
+          "start": "11:41",
+          "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu"
         },
         {
-          "start": "11:43",
+          "cat": "admin",
           "end": "11:45",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
-          "note": "mail.google.com"
+          "start": "11:43",
+          "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu"
         },
         {
-          "start": "11:46",
+          "cat": "coding",
           "end": "11:52",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "11:46",
+          "title": "VSCode"
         },
         {
-          "start": "12:16",
+          "cat": "coding",
           "end": "12:18",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "12:16",
+          "title": "VSCode"
         },
         {
-          "start": "13:25",
+          "cat": "coding",
           "end": "13:26",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "13:25",
+          "title": "VSCode"
         },
         {
-          "start": "13:27",
+          "cat": "coding",
           "end": "13:39",
-          "cat": "coding",
+          "note": "134 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "134 hits"
+          "start": "13:27",
+          "title": "Claude session · report"
         },
         {
-          "start": "13:43",
+          "cat": "admin",
           "end": "13:45",
-          "cat": "admin",
+          "note": "payments.ticketmaster.com.au",
           "src": "macos",
-          "title": "Ticketmaster Payments",
-          "note": "payments.ticketmaster.com.au"
+          "start": "13:43",
+          "title": "Ticketmaster Payments"
         },
         {
-          "start": "13:45",
+          "cat": "coding",
           "end": "14:01",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "13:45",
+          "title": "VSCode"
         },
         {
-          "start": "14:02",
+          "cat": "coding",
           "end": "14:09",
-          "cat": "coding",
+          "note": "25 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "25 hits"
+          "start": "14:02",
+          "title": "Claude session · report"
         },
         {
-          "start": "14:09",
-          "end": "14:16",
           "cat": "personal",
+          "end": "14:16",
+          "note": "ticketmaster.com.au",
           "src": "macos",
-          "title": "Ticketmaster | Checkout Confirmation",
-          "note": "ticketmaster.com.au"
+          "start": "14:09",
+          "title": "Ticketmaster | Checkout Confirmation"
         },
         {
-          "start": "14:16",
+          "cat": "coding",
           "end": "14:21",
-          "cat": "coding",
+          "note": "openrouter.ai",
           "src": "macos",
-          "title": "Credits | OpenRouter",
-          "note": "openrouter.ai"
+          "start": "14:16",
+          "title": "Credits | OpenRouter"
         },
         {
-          "start": "14:21",
+          "cat": "admin",
           "end": "14:22",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,700) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "14:21",
+          "title": "Inbox (3,700) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "14:23",
+          "cat": "admin",
           "end": "14:24",
-          "cat": "admin",
+          "note": "google.com",
           "src": "macos",
-          "title": "btc usd - Google Search",
-          "note": "google.com"
+          "start": "14:23",
+          "title": "btc usd - Google Search"
         },
         {
-          "start": "14:24",
+          "cat": "coding",
           "end": "14:26",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "14:24",
+          "title": "VSCode"
         },
         {
-          "start": "14:27",
+          "cat": "coding",
           "end": "14:38",
-          "cat": "coding",
+          "note": "94 hits",
           "src": "claude",
-          "title": "Claude session · report",
-          "note": "94 hits"
+          "start": "14:27",
+          "title": "Claude session · report"
         },
         {
-          "start": "14:38",
+          "cat": "coding",
           "end": "14:44",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "14:38",
+          "title": "VSCode"
         },
         {
-          "start": "14:44",
+          "cat": "admin",
           "end": "15:18",
-          "cat": "admin",
+          "note": "google.com",
           "src": "macos",
-          "title": "btc usd - Google Search",
-          "note": "google.com"
+          "start": "14:44",
+          "title": "btc usd - Google Search"
         },
         {
-          "start": "15:18",
+          "cat": "research",
           "end": "15:25",
-          "cat": "research",
+          "note": "openai.com",
           "src": "macos",
-          "title": "Staying in the loop: Measuring human oversight of agent-medi",
-          "note": "openai.com"
+          "start": "15:18",
+          "title": "Staying in the loop: Measuring human oversight of agent-medi"
         },
         {
-          "start": "15:25",
-          "end": "15:26",
           "cat": "coding",
+          "end": "15:26",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "15:25",
+          "title": "VSCode"
         },
         {
-          "start": "15:26",
-          "end": "16:01",
           "cat": "research",
+          "end": "16:01",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long",
-          "note": "arxiv.org"
+          "start": "15:26",
+          "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long"
         },
         {
-          "start": "16:03",
+          "cat": "admin",
           "end": "16:06",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
-          "note": "mail.google.com"
+          "start": "16:03",
+          "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu"
         },
         {
-          "start": "16:07",
-          "end": "16:08",
           "cat": "writing",
+          "end": "16:08",
+          "note": "drive.google.com",
           "src": "macos",
-          "title": "accomodation and transportation - Google Drive",
-          "note": "drive.google.com"
+          "start": "16:07",
+          "title": "accomodation and transportation - Google Drive"
         },
         {
-          "start": "16:08",
+          "cat": "admin",
           "end": "16:12",
-          "cat": "admin",
+          "note": "google.com",
           "src": "macos",
-          "title": "Torino Porta Nuova to Turin Palace Hotel - Google Maps",
-          "note": "google.com"
+          "start": "16:08",
+          "title": "Torino Porta Nuova to Turin Palace Hotel - Google Maps"
         },
         {
-          "start": "16:12",
+          "cat": "admin",
           "end": "16:26",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,700) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "16:12",
+          "title": "Inbox (3,700) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "17:35",
-          "end": "17:45",
           "cat": "admin",
+          "end": "17:45",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,700) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "17:35",
+          "title": "Inbox (3,700) - ada.ren.cn@gmail.com - Gmail"
         }
       ],
+      "key": "2026-12-23",
       "logged": 264,
-      "real": 181,
-      "deep": 181,
       "ratio": 0.6851248723053752,
+      "real": 181,
       "stats": {
         "contextSwitches": 22,
-        "tabsOpened": 0,
+        "justOneMoreThing": 3,
         "longestFocus": "1h 9m",
-        "justOneMoreThing": 3
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
-      "key": "2026-12-24",
-      "dayNum": 24,
-      "dow": 4,
-      "weekend": false,
-      "dateShort": "Thu, Dec 24",
       "dateLong": "Thursday, December 24",
-      "dayStart": "06:02",
+      "dateShort": "Thu, Dec 24",
       "dayEnd": "12:00",
+      "dayNum": 24,
+      "dayStart": "06:02",
+      "deep": 208,
+      "dow": 4,
       "events": [
         {
-          "start": "06:02",
+          "cat": "writing",
           "end": "06:04",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:02",
+          "title": "codex.txt"
         },
         {
-          "start": "06:04",
+          "cat": "writing",
           "end": "06:05",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:04",
+          "title": "codex.txt"
         },
         {
-          "start": "06:05",
+          "cat": "writing",
           "end": "06:06",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:05",
+          "title": "codex.txt"
         },
         {
-          "start": "06:07",
+          "cat": "writing",
           "end": "06:09",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:07",
+          "title": "codex.txt"
         },
         {
+          "cat": "writing",
+          "end": "06:10",
+          "note": "1 hit",
+          "src": "local",
           "start": "06:09",
-          "end": "06:10",
-          "cat": "writing",
-          "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "title": "codex.txt"
         },
         {
-          "start": "06:10",
-          "end": "06:10",
           "cat": "writing",
+          "end": "06:10",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:10",
+          "title": "codex.txt"
         },
         {
-          "start": "06:10",
+          "cat": "writing",
           "end": "06:11",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:10",
+          "title": "codex.txt"
         },
         {
-          "start": "06:11",
+          "cat": "writing",
           "end": "06:12",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:11",
+          "title": "codex.txt"
         },
         {
-          "start": "06:12",
+          "cat": "writing",
           "end": "06:13",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:12",
+          "title": "codex.txt"
         },
         {
-          "start": "06:13",
+          "cat": "writing",
           "end": "06:14",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:13",
+          "title": "codex.txt"
         },
         {
+          "cat": "writing",
+          "end": "06:15",
+          "note": "1 hit",
+          "src": "local",
           "start": "06:14",
-          "end": "06:15",
-          "cat": "writing",
-          "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "title": "codex.txt"
         },
         {
+          "cat": "writing",
+          "end": "06:15",
+          "note": "1 hit",
+          "src": "local",
           "start": "06:15",
-          "end": "06:15",
-          "cat": "writing",
-          "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "title": "codex.txt"
         },
         {
-          "start": "06:16",
+          "cat": "writing",
           "end": "06:16",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
-        },
-        {
           "start": "06:16",
+          "title": "codex.txt"
+        },
+        {
+          "cat": "writing",
           "end": "06:18",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:16",
+          "title": "codex.txt"
         },
         {
-          "start": "06:18",
+          "cat": "writing",
           "end": "06:19",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:18",
+          "title": "codex.txt"
         },
         {
-          "start": "06:20",
+          "cat": "writing",
           "end": "06:20",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
-        },
-        {
           "start": "06:20",
+          "title": "codex.txt"
+        },
+        {
+          "cat": "writing",
           "end": "06:21",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:20",
+          "title": "codex.txt"
         },
         {
-          "start": "06:21",
+          "cat": "writing",
           "end": "06:24",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:21",
+          "title": "codex.txt"
         },
         {
-          "start": "06:24",
+          "cat": "writing",
           "end": "06:25",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:24",
+          "title": "codex.txt"
         },
         {
-          "start": "06:26",
+          "cat": "writing",
           "end": "06:27",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:26",
+          "title": "codex.txt"
         },
         {
-          "start": "06:27",
+          "cat": "writing",
           "end": "06:28",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:27",
+          "title": "codex.txt"
         },
         {
-          "start": "06:28",
+          "cat": "writing",
           "end": "06:29",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:28",
+          "title": "codex.txt"
         },
         {
-          "start": "06:29",
+          "cat": "writing",
           "end": "06:30",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:29",
+          "title": "codex.txt"
         },
         {
-          "start": "06:31",
+          "cat": "writing",
           "end": "06:32",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:31",
+          "title": "codex.txt"
         },
         {
-          "start": "06:32",
+          "cat": "writing",
           "end": "06:33",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:32",
+          "title": "codex.txt"
         },
         {
-          "start": "06:33",
+          "cat": "writing",
           "end": "06:34",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:33",
+          "title": "codex.txt"
         },
         {
-          "start": "06:34",
+          "cat": "writing",
           "end": "06:36",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:34",
+          "title": "codex.txt"
         },
         {
-          "start": "06:36",
+          "cat": "writing",
           "end": "06:37",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:36",
+          "title": "codex.txt"
         },
         {
+          "cat": "writing",
+          "end": "06:41",
+          "note": "1 hit",
+          "src": "local",
           "start": "06:38",
-          "end": "06:41",
-          "cat": "writing",
-          "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "title": "codex.txt"
         },
         {
-          "start": "06:41",
-          "end": "06:41",
           "cat": "writing",
+          "end": "06:41",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:41",
+          "title": "codex.txt"
         },
         {
-          "start": "06:41",
+          "cat": "writing",
           "end": "06:42",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:41",
+          "title": "codex.txt"
         },
         {
-          "start": "06:43",
+          "cat": "writing",
           "end": "06:44",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:43",
+          "title": "codex.txt"
         },
         {
+          "cat": "writing",
+          "end": "06:46",
+          "note": "1 hit",
+          "src": "local",
           "start": "06:44",
-          "end": "06:46",
-          "cat": "writing",
-          "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "title": "codex.txt"
         },
         {
-          "start": "06:46",
-          "end": "06:46",
           "cat": "writing",
+          "end": "06:46",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:46",
+          "title": "codex.txt"
         },
         {
-          "start": "06:46",
+          "cat": "writing",
           "end": "06:47",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:46",
+          "title": "codex.txt"
         },
         {
-          "start": "06:47",
+          "cat": "writing",
           "end": "06:48",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:47",
+          "title": "codex.txt"
         },
         {
-          "start": "06:48",
+          "cat": "writing",
           "end": "06:49",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:48",
+          "title": "codex.txt"
         },
         {
-          "start": "06:49",
+          "cat": "coding",
           "end": "06:50",
-          "cat": "coding",
+          "note": "7 hits",
           "src": "local",
-          "title": "experiment.json",
-          "note": "7 hits"
+          "start": "06:49",
+          "title": "experiment.json"
         },
         {
-          "start": "06:51",
+          "cat": "writing",
           "end": "06:52",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:51",
+          "title": "codex.txt"
         },
         {
-          "start": "06:53",
+          "cat": "writing",
           "end": "06:54",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:53",
+          "title": "codex.txt"
         },
         {
-          "start": "06:54",
+          "cat": "writing",
           "end": "06:57",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:54",
+          "title": "codex.txt"
         },
         {
-          "start": "06:58",
+          "cat": "writing",
           "end": "06:58",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
-        },
-        {
           "start": "06:58",
+          "title": "codex.txt"
+        },
+        {
+          "cat": "writing",
           "end": "06:59",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "06:58",
+          "title": "codex.txt"
         },
         {
-          "start": "07:00",
+          "cat": "writing",
           "end": "07:01",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:00",
+          "title": "codex.txt"
         },
         {
-          "start": "07:01",
+          "cat": "writing",
           "end": "07:02",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:01",
+          "title": "codex.txt"
         },
         {
-          "start": "07:02",
+          "cat": "writing",
           "end": "07:03",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:02",
+          "title": "codex.txt"
         },
         {
-          "start": "07:03",
+          "cat": "writing",
           "end": "07:04",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:03",
+          "title": "codex.txt"
         },
         {
-          "start": "07:05",
+          "cat": "writing",
           "end": "07:05",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
-        },
-        {
           "start": "07:05",
+          "title": "codex.txt"
+        },
+        {
+          "cat": "writing",
           "end": "07:06",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:05",
+          "title": "codex.txt"
         },
         {
-          "start": "07:06",
+          "cat": "writing",
           "end": "07:08",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:06",
+          "title": "codex.txt"
         },
         {
+          "cat": "writing",
+          "end": "07:09",
+          "note": "1 hit",
+          "src": "local",
           "start": "07:08",
-          "end": "07:09",
-          "cat": "writing",
-          "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "title": "codex.txt"
         },
         {
+          "cat": "writing",
+          "end": "07:09",
+          "note": "1 hit",
+          "src": "local",
           "start": "07:09",
-          "end": "07:09",
-          "cat": "writing",
-          "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "title": "codex.txt"
         },
         {
-          "start": "07:10",
+          "cat": "writing",
           "end": "07:12",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:10",
+          "title": "codex.txt"
         },
         {
-          "start": "07:12",
+          "cat": "writing",
           "end": "07:13",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:12",
+          "title": "codex.txt"
         },
         {
-          "start": "07:14",
+          "cat": "writing",
           "end": "07:15",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:14",
+          "title": "codex.txt"
         },
         {
-          "start": "07:15",
+          "cat": "writing",
           "end": "07:16",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:15",
+          "title": "codex.txt"
         },
         {
-          "start": "07:17",
+          "cat": "writing",
           "end": "07:18",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:17",
+          "title": "codex.txt"
         },
         {
-          "start": "07:19",
+          "cat": "writing",
           "end": "07:21",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:19",
+          "title": "codex.txt"
         },
         {
-          "start": "07:22",
+          "cat": "writing",
           "end": "07:23",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:22",
+          "title": "codex.txt"
         },
         {
-          "start": "07:23",
+          "cat": "writing",
           "end": "07:24",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:23",
+          "title": "codex.txt"
         },
         {
-          "start": "07:25",
+          "cat": "writing",
           "end": "07:26",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:25",
+          "title": "codex.txt"
         },
         {
-          "start": "07:27",
+          "cat": "writing",
           "end": "07:28",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:27",
+          "title": "codex.txt"
         },
         {
-          "start": "07:29",
+          "cat": "writing",
           "end": "07:29",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:29",
+          "title": "codex.txt"
         },
         {
-          "start": "07:30",
+          "cat": "writing",
           "end": "07:31",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:30",
+          "title": "codex.txt"
         },
         {
-          "start": "07:31",
+          "cat": "writing",
           "end": "07:32",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:31",
+          "title": "codex.txt"
         },
         {
-          "start": "07:32",
+          "cat": "writing",
           "end": "07:33",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:32",
+          "title": "codex.txt"
         },
         {
-          "start": "07:35",
+          "cat": "writing",
           "end": "07:36",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:35",
+          "title": "codex.txt"
         },
         {
-          "start": "07:36",
+          "cat": "writing",
           "end": "07:37",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:36",
+          "title": "codex.txt"
         },
         {
-          "start": "07:38",
+          "cat": "writing",
           "end": "07:38",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
-        },
-        {
           "start": "07:38",
+          "title": "codex.txt"
+        },
+        {
+          "cat": "writing",
           "end": "07:40",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:38",
+          "title": "codex.txt"
         },
         {
-          "start": "07:40",
+          "cat": "writing",
           "end": "07:41",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:40",
+          "title": "codex.txt"
         },
         {
-          "start": "07:42",
+          "cat": "writing",
           "end": "07:42",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:42",
+          "title": "codex.txt"
         },
         {
-          "start": "07:43",
+          "cat": "writing",
           "end": "07:45",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:43",
+          "title": "codex.txt"
         },
         {
-          "start": "07:45",
+          "cat": "writing",
           "end": "07:46",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:45",
+          "title": "codex.txt"
         },
         {
-          "start": "07:47",
+          "cat": "writing",
           "end": "07:48",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:47",
+          "title": "codex.txt"
         },
         {
-          "start": "07:48",
+          "cat": "writing",
           "end": "07:49",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:48",
+          "title": "codex.txt"
         },
         {
-          "start": "07:49",
+          "cat": "writing",
           "end": "07:50",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:49",
+          "title": "codex.txt"
         },
         {
-          "start": "07:50",
+          "cat": "writing",
           "end": "07:51",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:50",
+          "title": "codex.txt"
         },
         {
-          "start": "07:51",
+          "cat": "writing",
           "end": "07:52",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:51",
+          "title": "codex.txt"
         },
         {
-          "start": "07:52",
+          "cat": "writing",
           "end": "07:53",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:52",
+          "title": "codex.txt"
         },
         {
-          "start": "07:53",
+          "cat": "writing",
           "end": "07:54",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:53",
+          "title": "codex.txt"
         },
         {
+          "cat": "writing",
+          "end": "07:55",
+          "note": "1 hit",
+          "src": "local",
           "start": "07:54",
-          "end": "07:55",
-          "cat": "writing",
-          "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "title": "codex.txt"
         },
         {
-          "start": "07:55",
-          "end": "07:55",
           "cat": "writing",
+          "end": "07:55",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:55",
+          "title": "codex.txt"
         },
         {
-          "start": "07:55",
+          "cat": "writing",
           "end": "07:56",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:55",
+          "title": "codex.txt"
         },
         {
-          "start": "07:56",
+          "cat": "writing",
           "end": "07:57",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:56",
+          "title": "codex.txt"
         },
         {
-          "start": "07:57",
+          "cat": "writing",
           "end": "07:58",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:57",
+          "title": "codex.txt"
         },
         {
-          "start": "07:58",
+          "cat": "writing",
           "end": "08:00",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "07:58",
+          "title": "codex.txt"
         },
         {
-          "start": "08:01",
+          "cat": "writing",
           "end": "08:02",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:01",
+          "title": "codex.txt"
         },
         {
-          "start": "08:02",
+          "cat": "writing",
           "end": "08:03",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:02",
+          "title": "codex.txt"
         },
         {
-          "start": "08:03",
+          "cat": "writing",
           "end": "08:05",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:03",
+          "title": "codex.txt"
         },
         {
-          "start": "08:06",
+          "cat": "writing",
           "end": "08:06",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:06",
+          "title": "codex.txt"
         },
         {
-          "start": "08:07",
+          "cat": "writing",
           "end": "08:08",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:07",
+          "title": "codex.txt"
         },
         {
-          "start": "08:08",
+          "cat": "writing",
           "end": "08:10",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:08",
+          "title": "codex.txt"
         },
         {
-          "start": "08:11",
+          "cat": "writing",
           "end": "08:11",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:11",
+          "title": "codex.txt"
         },
         {
+          "cat": "writing",
+          "end": "08:13",
+          "note": "1 hit",
+          "src": "local",
           "start": "08:12",
-          "end": "08:13",
-          "cat": "writing",
-          "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "title": "codex.txt"
         },
         {
-          "start": "08:13",
-          "end": "08:13",
           "cat": "writing",
+          "end": "08:13",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:13",
+          "title": "codex.txt"
         },
         {
-          "start": "08:13",
+          "cat": "writing",
           "end": "08:15",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:13",
+          "title": "codex.txt"
         },
         {
-          "start": "08:16",
+          "cat": "writing",
           "end": "08:18",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:16",
+          "title": "codex.txt"
         },
         {
-          "start": "08:18",
+          "cat": "writing",
           "end": "08:20",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:18",
+          "title": "codex.txt"
         },
         {
-          "start": "08:21",
+          "cat": "writing",
           "end": "08:21",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:21",
+          "title": "codex.txt"
         },
         {
-          "start": "08:22",
+          "cat": "writing",
           "end": "08:23",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:22",
+          "title": "codex.txt"
         },
         {
+          "cat": "writing",
+          "end": "08:26",
+          "note": "1 hit",
+          "src": "local",
           "start": "08:23",
-          "end": "08:26",
-          "cat": "writing",
-          "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "title": "codex.txt"
         },
         {
+          "cat": "writing",
+          "end": "08:26",
+          "note": "1 hit",
+          "src": "local",
           "start": "08:26",
-          "end": "08:26",
-          "cat": "writing",
-          "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "title": "codex.txt"
         },
         {
-          "start": "08:27",
+          "cat": "writing",
           "end": "08:28",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:27",
+          "title": "codex.txt"
         },
         {
-          "start": "08:28",
+          "cat": "writing",
           "end": "08:29",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:28",
+          "title": "codex.txt"
         },
         {
-          "start": "08:30",
+          "cat": "writing",
           "end": "08:32",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:30",
+          "title": "codex.txt"
         },
         {
-          "start": "08:32",
+          "cat": "writing",
           "end": "08:33",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:32",
+          "title": "codex.txt"
         },
         {
-          "start": "08:33",
+          "cat": "writing",
           "end": "08:34",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:33",
+          "title": "codex.txt"
         },
         {
-          "start": "08:35",
+          "cat": "writing",
           "end": "08:35",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:35",
+          "title": "codex.txt"
         },
         {
-          "start": "08:36",
+          "cat": "writing",
           "end": "08:37",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:36",
+          "title": "codex.txt"
         },
         {
-          "start": "08:37",
+          "cat": "writing",
           "end": "08:38",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:37",
+          "title": "codex.txt"
         },
         {
+          "cat": "writing",
+          "end": "08:40",
+          "note": "1 hit",
+          "src": "local",
           "start": "08:39",
-          "end": "08:40",
-          "cat": "writing",
-          "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "title": "codex.txt"
         },
         {
+          "cat": "writing",
+          "end": "08:40",
+          "note": "1 hit",
+          "src": "local",
           "start": "08:40",
-          "end": "08:40",
-          "cat": "writing",
-          "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "title": "codex.txt"
         },
         {
-          "start": "08:41",
+          "cat": "writing",
           "end": "08:41",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:41",
+          "title": "codex.txt"
         },
         {
-          "start": "08:42",
+          "cat": "writing",
           "end": "08:44",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:42",
+          "title": "codex.txt"
         },
         {
-          "start": "08:44",
+          "cat": "writing",
           "end": "08:45",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:44",
+          "title": "codex.txt"
         },
         {
-          "start": "08:45",
+          "cat": "writing",
           "end": "08:46",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:45",
+          "title": "codex.txt"
         },
         {
-          "start": "08:47",
+          "cat": "writing",
           "end": "08:49",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:47",
+          "title": "codex.txt"
         },
         {
-          "start": "08:49",
+          "cat": "writing",
           "end": "08:50",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:49",
+          "title": "codex.txt"
         },
         {
-          "start": "08:50",
+          "cat": "writing",
           "end": "08:52",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:50",
+          "title": "codex.txt"
         },
         {
-          "start": "08:52",
+          "cat": "writing",
           "end": "08:54",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:52",
+          "title": "codex.txt"
         },
         {
-          "start": "08:54",
+          "cat": "writing",
           "end": "08:55",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:54",
+          "title": "codex.txt"
         },
         {
-          "start": "08:55",
+          "cat": "writing",
           "end": "08:57",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:55",
+          "title": "codex.txt"
         },
         {
-          "start": "08:57",
+          "cat": "writing",
           "end": "08:59",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:57",
+          "title": "codex.txt"
         },
         {
-          "start": "08:59",
+          "cat": "writing",
           "end": "09:00",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "08:59",
+          "title": "codex.txt"
         },
         {
-          "start": "09:01",
+          "cat": "writing",
           "end": "09:02",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:01",
+          "title": "codex.txt"
         },
         {
-          "start": "09:02",
+          "cat": "writing",
           "end": "09:04",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:02",
+          "title": "codex.txt"
         },
         {
+          "cat": "writing",
+          "end": "09:06",
+          "note": "1 hit",
+          "src": "local",
           "start": "09:04",
-          "end": "09:06",
-          "cat": "writing",
-          "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "title": "codex.txt"
         },
         {
-          "start": "09:06",
-          "end": "09:06",
           "cat": "writing",
+          "end": "09:06",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:06",
+          "title": "codex.txt"
         },
         {
-          "start": "09:06",
+          "cat": "writing",
           "end": "09:07",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:06",
+          "title": "codex.txt"
         },
         {
-          "start": "09:07",
+          "cat": "writing",
           "end": "09:09",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:07",
+          "title": "codex.txt"
         },
         {
-          "start": "09:10",
+          "cat": "writing",
           "end": "09:10",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
-        },
-        {
           "start": "09:10",
+          "title": "codex.txt"
+        },
+        {
+          "cat": "writing",
           "end": "09:11",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:10",
+          "title": "codex.txt"
         },
         {
-          "start": "09:12",
+          "cat": "writing",
           "end": "09:14",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:12",
+          "title": "codex.txt"
         },
         {
-          "start": "09:14",
+          "cat": "writing",
           "end": "09:15",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:14",
+          "title": "codex.txt"
         },
         {
-          "start": "09:15",
+          "cat": "writing",
           "end": "09:16",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:15",
+          "title": "codex.txt"
         },
         {
-          "start": "09:17",
+          "cat": "writing",
           "end": "09:19",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:17",
+          "title": "codex.txt"
         },
         {
-          "start": "09:19",
+          "cat": "writing",
           "end": "09:24",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:19",
+          "title": "codex.txt"
         },
         {
-          "start": "09:29",
+          "cat": "writing",
           "end": "09:32",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:29",
+          "title": "codex.txt"
         },
         {
-          "start": "09:33",
+          "cat": "writing",
           "end": "09:34",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:33",
+          "title": "codex.txt"
         },
         {
-          "start": "09:35",
+          "cat": "writing",
           "end": "09:36",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:35",
+          "title": "codex.txt"
         },
         {
-          "start": "09:37",
+          "cat": "writing",
           "end": "09:37",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:37",
+          "title": "codex.txt"
         },
         {
-          "start": "09:38",
+          "cat": "writing",
           "end": "09:39",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:38",
+          "title": "codex.txt"
         },
         {
-          "start": "09:40",
+          "cat": "writing",
           "end": "09:41",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:40",
+          "title": "codex.txt"
         },
         {
-          "start": "09:43",
+          "cat": "writing",
           "end": "09:44",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:43",
+          "title": "codex.txt"
         },
         {
-          "start": "09:45",
+          "cat": "coding",
           "end": "09:46",
-          "cat": "coding",
+          "note": "5 hits",
           "src": "local",
-          "title": "experiment.json",
-          "note": "5 hits"
+          "start": "09:45",
+          "title": "experiment.json"
         },
         {
-          "start": "09:48",
+          "cat": "writing",
           "end": "09:49",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:48",
+          "title": "codex.txt"
         },
         {
-          "start": "09:50",
+          "cat": "writing",
           "end": "09:51",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:50",
+          "title": "codex.txt"
         },
         {
-          "start": "09:53",
+          "cat": "writing",
           "end": "09:54",
-          "cat": "writing",
+          "note": "2 hits",
           "src": "local",
-          "title": "codex.txt",
-          "note": "2 hits"
+          "start": "09:53",
+          "title": "codex.txt"
         },
         {
-          "start": "09:55",
+          "cat": "writing",
           "end": "09:56",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:55",
+          "title": "codex.txt"
         },
         {
-          "start": "09:56",
+          "cat": "writing",
           "end": "09:58",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:56",
+          "title": "codex.txt"
         },
         {
-          "start": "09:58",
+          "cat": "writing",
           "end": "09:59",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "codex.txt",
-          "note": "1 hit"
+          "start": "09:58",
+          "title": "codex.txt"
         },
         {
-          "start": "09:59",
+          "cat": "coding",
           "end": "10:16",
-          "cat": "coding",
+          "note": "3 hits",
           "src": "local",
-          "title": "experiment.json",
-          "note": "3 hits"
+          "start": "09:59",
+          "title": "experiment.json"
         },
         {
-          "start": "11:49",
+          "cat": "coding",
           "end": "11:53",
-          "cat": "coding",
+          "note": "3 hits",
           "src": "local",
-          "title": "config.json",
-          "note": "3 hits"
+          "start": "11:49",
+          "title": "config.json"
         },
         {
-          "start": "11:55",
-          "end": "12:00",
           "cat": "coding",
+          "end": "12:00",
+          "note": "5 hits",
           "src": "local",
-          "title": "result.json",
-          "note": "5 hits"
+          "start": "11:55",
+          "title": "result.json"
         }
       ],
+      "key": "2026-12-24",
       "logged": 208,
-      "real": 208,
-      "deep": 208,
       "ratio": 1.0,
+      "real": 208,
       "stats": {
         "contextSwitches": 5,
-        "tabsOpened": 0,
+        "justOneMoreThing": 0,
         "longestFocus": "3h 28m",
-        "justOneMoreThing": 0
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
-      "key": "2026-12-25",
-      "dayNum": 25,
-      "dow": 5,
-      "weekend": false,
-      "dateShort": "Fri, Dec 25",
       "dateLong": "Friday, December 25",
-      "dayStart": "11:14",
+      "dateShort": "Fri, Dec 25",
       "dayEnd": "12:37",
+      "dayNum": 25,
+      "dayStart": "11:14",
+      "deep": 12,
+      "dow": 5,
       "events": [
         {
-          "start": "11:14",
+          "cat": "writing",
           "end": "11:19",
-          "cat": "writing",
+          "note": "1 hit",
           "src": "local",
-          "title": "2026-12-23-animating-worlds.md",
-          "note": "1 hit"
+          "start": "11:14",
+          "title": "2026-12-23-animating-worlds.md"
         },
         {
-          "start": "11:19",
-          "end": "11:21",
           "cat": "coding",
+          "end": "11:21",
+          "note": "2 hits",
           "src": "local",
-          "title": "data.js",
-          "note": "2 hits"
+          "start": "11:19",
+          "title": "data.js"
         },
         {
-          "start": "12:32",
-          "end": "12:37",
           "cat": "writing",
+          "end": "12:37",
+          "note": "1 hit",
           "src": "local",
-          "title": "2026-12-23-surprising-agent-behavior-in-eim1.md",
-          "note": "1 hit"
+          "start": "12:32",
+          "title": "2026-12-23-surprising-agent-behavior-in-eim1.md"
         }
       ],
+      "key": "2026-12-25",
       "logged": 12,
-      "real": 12,
-      "deep": 12,
       "ratio": 1.0,
+      "real": 12,
       "stats": {
         "contextSwitches": 2,
-        "tabsOpened": 0,
+        "justOneMoreThing": 0,
         "longestFocus": "12m",
-        "justOneMoreThing": 0
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
       "key": "2026-12-26",
@@ -126071,18 +126497,435 @@
       "weekend": true,
       "dateShort": "Sat, Dec 26",
       "dateLong": "Saturday, December 26",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "10:59",
+      "dayEnd": "19:26",
+      "events": [
+        {
+          "start": "10:59",
+          "end": "11:00",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "11:15",
+          "end": "11:21",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(5) Week in the Life of a Startup Founder | Launching My App",
+          "note": "youtube.com"
+        },
+        {
+          "start": "11:22",
+          "end": "11:30",
+          "cat": "personal",
+          "src": "macos",
+          "title": "CMU AI Agents 2026：17。人类工作中的AI代理 - YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "11:30",
+          "end": "11:43",
+          "cat": "personal",
+          "src": "macos",
+          "title": "CMU AI Agents 2026：17。人类工作中的AI代理 - YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "11:44",
+          "end": "11:57",
+          "cat": "admin",
+          "src": "macos",
+          "title": "流畅阅读 · 设置",
+          "note": "chrome-extension://djnlaiohfaaifbibleebj"
+        },
+        {
+          "start": "12:00",
+          "end": "12:03",
+          "cat": "personal",
+          "src": "macos",
+          "title": "CMU AI Agents 2026：15. 编排与监控 - YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "12:07",
+          "end": "12:17",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,704) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "12:17",
+          "end": "12:35",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Shamsuddeen Hassan Muhammad",
+          "note": "shmuhammadd.github.io"
+        },
+        {
+          "start": "12:35",
+          "end": "12:42",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Google Translate",
+          "note": "translate.google.com"
+        },
+        {
+          "start": "12:45",
+          "end": "12:48",
+          "cat": "research",
+          "src": "macos",
+          "title": "Docent - Analyze Complex AI Behaviors | Transluce AI",
+          "note": "transluce.org"
+        },
+        {
+          "start": "12:48",
+          "end": "12:57",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Google Translate",
+          "note": "translate.google.com"
+        },
+        {
+          "start": "12:58",
+          "end": "13:02",
+          "cat": "research",
+          "src": "macos",
+          "title": "Hodoscope: Unsupervised Monitoring for AI Misbehaviors",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "13:02",
+          "end": "13:09",
+          "cat": "coding",
+          "src": "macos",
+          "title": "apple/embedding-atlas: Embedding Atlas is a tool that provid",
+          "note": "github.com"
+        },
+        {
+          "start": "13:11",
+          "end": "13:15",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Saujas' homepage",
+          "note": "saujasv.github.io"
+        },
+        {
+          "start": "13:16",
+          "end": "13:27",
+          "cat": "research",
+          "src": "macos",
+          "title": "‪Ziqian Zhong‬ - ‪Google Scholar‬",
+          "note": "scholar.google.com"
+        },
+        {
+          "start": "13:27",
+          "end": "13:28",
+          "cat": "personal",
+          "src": "macos",
+          "title": "CMU AI Agents 2026：19。重新思考代理时代的人类—人工智能协作 - YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "13:29",
+          "end": "13:32",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(5) Valerie Chen (@valeriechen_) / X",
+          "note": "x.com"
+        },
+        {
+          "start": "13:32",
+          "end": "13:41",
+          "cat": "admin",
+          "src": "macos",
+          "title": "uiuc - Google Search",
+          "note": "google.com"
+        },
+        {
+          "start": "13:41",
+          "end": "13:51",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(5) Valerie Chen (@valeriechen_) / X",
+          "note": "x.com"
+        },
+        {
+          "start": "13:51",
+          "end": "13:54",
+          "cat": "admin",
+          "src": "macos",
+          "title": "slackmacgap",
+          "note": "com.tinyspeck.slackmacgap"
+        },
+        {
+          "start": "13:54",
+          "end": "14:02",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(5) Valerie Chen (@valeriechen_) / X",
+          "note": "x.com"
+        },
+        {
+          "start": "14:02",
+          "end": "14:03",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Valerie Chen",
+          "note": "valeriechen.github.io"
+        },
+        {
+          "start": "14:04",
+          "end": "14:11",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(5) 主页 / X",
+          "note": "x.com"
+        },
+        {
+          "start": "14:14",
+          "end": "14:23",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(5) 主页 / X",
+          "note": "x.com"
+        },
+        {
+          "start": "14:23",
+          "end": "14:30",
+          "cat": "research",
+          "src": "macos",
+          "title": "Designing AI Systems for Human-AI Collaboration - Clarivate",
+          "note": "proquest.com"
+        },
+        {
+          "start": "14:30",
+          "end": "14:33",
+          "cat": "research",
+          "src": "macos",
+          "title": "A Rubric-Supervised Critic from Sparse Real-World Outcomes",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "14:33",
+          "end": "14:38",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Feed | LinkedIn",
+          "note": "linkedin.com"
+        },
+        {
+          "start": "14:39",
+          "end": "14:43",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Feed | LinkedIn",
+          "note": "linkedin.com"
+        },
+        {
+          "start": "14:43",
+          "end": "14:45",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Notifications | LinkedIn",
+          "note": "linkedin.com"
+        },
+        {
+          "start": "14:47",
+          "end": "14:54",
+          "cat": "admin",
+          "src": "macos",
+          "title": "403 Forbidden",
+          "note": "mq.edu.au"
+        },
+        {
+          "start": "15:59",
+          "end": "16:09",
+          "cat": "admin",
+          "src": "macos",
+          "title": "403 Forbidden",
+          "note": "mq.edu.au"
+        },
+        {
+          "start": "16:09",
+          "end": "16:11",
+          "cat": "admin",
+          "src": "macos",
+          "title": "ARC grants - Google Search",
+          "note": "google.com"
+        },
+        {
+          "start": "16:11",
+          "end": "16:16",
+          "cat": "admin",
+          "src": "macos",
+          "title": "ARC grants - Google Search",
+          "note": "google.com"
+        },
+        {
+          "start": "16:16",
+          "end": "16:19",
+          "cat": "research",
+          "src": "macos",
+          "title": "Macquarie University secures $17.6 million in ARC research f",
+          "note": "lighthouse.mq.edu.au"
+        },
+        {
+          "start": "16:20",
+          "end": "16:22",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Towards Trustworthy AI | Qiongkai Xu",
+          "note": "xuqiongkai.github.io"
+        },
+        {
+          "start": "16:22",
+          "end": "16:48",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn",
+          "note": "findanexpert.unimelb.edu.au"
+        },
+        {
+          "start": "17:02",
+          "end": "17:08",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "17:09",
+          "end": "17:10",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn",
+          "note": "findanexpert.unimelb.edu.au"
+        },
+        {
+          "start": "17:10",
+          "end": "17:11",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "17:11",
+          "end": "17:16",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn",
+          "note": "findanexpert.unimelb.edu.au"
+        },
+        {
+          "start": "17:16",
+          "end": "17:17",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "17:17",
+          "end": "17:18",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn",
+          "note": "findanexpert.unimelb.edu.au"
+        },
+        {
+          "start": "17:25",
+          "end": "17:29",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "17:31",
+          "end": "17:32",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "17:33",
+          "end": "17:39",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "17:39",
+          "end": "17:55",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "17:55",
+          "end": "17:57",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "17:59",
+          "end": "18:02",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "18:04",
+          "end": "18:17",
+          "cat": "research",
+          "src": "macos",
+          "title": "Does One Question Suffice? Single-Turn Clarification for Und",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "18:17",
+          "end": "18:46",
+          "cat": "personal",
+          "src": "macos",
+          "title": "CMU AI Agents 2026：20。重新排名与评论模型 - YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "18:50",
+          "end": "18:53",
+          "cat": "personal",
+          "src": "macos",
+          "title": "CMU AI Agents 2026：20。重新排名与评论模型 - YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "19:04",
+          "end": "19:26",
+          "cat": "personal",
+          "src": "macos",
+          "title": "CMU AI Agents 2026：20。重新排名与评论模型 - YouTube",
+          "note": "youtube.com"
+        }
+      ],
+      "logged": 357,
+      "real": 116,
+      "deep": 116,
+      "ratio": 0.32589817870555626,
       "stats": {
-        "contextSwitches": 0,
+        "contextSwitches": 32,
         "tabsOpened": 0,
-        "longestFocus": "0m",
-        "justOneMoreThing": 0
+        "longestFocus": "45m",
+        "justOneMoreThing": 5
       }
     },
     {
@@ -126092,17 +126935,26 @@
       "weekend": true,
       "dateShort": "Sun, Dec 27",
       "dateLong": "Sunday, December 27",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "09:39",
+      "dayEnd": "09:41",
+      "events": [
+        {
+          "start": "09:39",
+          "end": "09:41",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        }
+      ],
+      "logged": 2,
+      "real": 2,
+      "deep": 2,
+      "ratio": 1.0,
       "stats": {
         "contextSwitches": 0,
         "tabsOpened": 0,
-        "longestFocus": "0m",
+        "longestFocus": "2m",
         "justOneMoreThing": 0
       }
     },
