@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-27T10:20:50+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-28T10:22:21+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -117715,442 +117715,442 @@
         "weekend": false
       },
       {
-        "key": "2026-12-26",
-        "dayNum": 26,
-        "dow": 6,
-        "weekend": true,
-        "dateShort": "Sat, Dec 26",
         "dateLong": "Saturday, December 26",
-        "dayStart": "10:59",
+        "dateShort": "Sat, Dec 26",
         "dayEnd": "19:26",
+        "dayNum": 26,
+        "dayStart": "10:59",
+        "deep": 116,
+        "dow": 6,
         "events": [
           {
-            "start": "10:59",
+            "cat": "coding",
             "end": "11:00",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "10:59",
+            "title": "VSCode"
           },
           {
-            "start": "11:15",
+            "cat": "personal",
             "end": "11:21",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "(5) Week in the Life of a Startup Founder | Launching My App",
-            "note": "youtube.com"
+            "start": "11:15",
+            "title": "(5) Week in the Life of a Startup Founder | Launching My App"
           },
           {
-            "start": "11:22",
+            "cat": "personal",
             "end": "11:30",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "CMU AI Agents 2026：17。人类工作中的AI代理 - YouTube",
-            "note": "youtube.com"
+            "start": "11:22",
+            "title": "CMU AI Agents 2026：17。人类工作中的AI代理 - YouTube"
           },
           {
-            "start": "11:30",
+            "cat": "personal",
             "end": "11:43",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "CMU AI Agents 2026：17。人类工作中的AI代理 - YouTube",
-            "note": "youtube.com"
+            "start": "11:30",
+            "title": "CMU AI Agents 2026：17。人类工作中的AI代理 - YouTube"
           },
           {
-            "start": "11:44",
+            "cat": "admin",
             "end": "11:57",
-            "cat": "admin",
+            "note": "chrome-extension://djnlaiohfaaifbibleebj",
             "src": "macos",
-            "title": "流畅阅读 · 设置",
-            "note": "chrome-extension://djnlaiohfaaifbibleebj"
+            "start": "11:44",
+            "title": "流畅阅读 · 设置"
           },
           {
-            "start": "12:00",
+            "cat": "personal",
             "end": "12:03",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "CMU AI Agents 2026：15. 编排与监控 - YouTube",
-            "note": "youtube.com"
+            "start": "12:00",
+            "title": "CMU AI Agents 2026：15. 编排与监控 - YouTube"
           },
           {
-            "start": "12:07",
+            "cat": "admin",
             "end": "12:17",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,704) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "12:07",
+            "title": "Inbox (3,704) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "12:17",
+            "cat": "coding",
             "end": "12:35",
-            "cat": "coding",
+            "note": "shmuhammadd.github.io",
             "src": "macos",
-            "title": "Shamsuddeen Hassan Muhammad",
-            "note": "shmuhammadd.github.io"
+            "start": "12:17",
+            "title": "Shamsuddeen Hassan Muhammad"
           },
           {
-            "start": "12:35",
+            "cat": "admin",
             "end": "12:42",
-            "cat": "admin",
+            "note": "translate.google.com",
             "src": "macos",
-            "title": "Google Translate",
-            "note": "translate.google.com"
+            "start": "12:35",
+            "title": "Google Translate"
           },
           {
-            "start": "12:45",
+            "cat": "research",
             "end": "12:48",
-            "cat": "research",
+            "note": "transluce.org",
             "src": "macos",
-            "title": "Docent - Analyze Complex AI Behaviors | Transluce AI",
-            "note": "transluce.org"
+            "start": "12:45",
+            "title": "Docent - Analyze Complex AI Behaviors | Transluce AI"
           },
           {
-            "start": "12:48",
+            "cat": "admin",
             "end": "12:57",
-            "cat": "admin",
+            "note": "translate.google.com",
             "src": "macos",
-            "title": "Google Translate",
-            "note": "translate.google.com"
+            "start": "12:48",
+            "title": "Google Translate"
           },
           {
-            "start": "12:58",
+            "cat": "research",
             "end": "13:02",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Hodoscope: Unsupervised Monitoring for AI Misbehaviors",
-            "note": "arxiv.org"
+            "start": "12:58",
+            "title": "Hodoscope: Unsupervised Monitoring for AI Misbehaviors"
           },
           {
-            "start": "13:02",
+            "cat": "coding",
             "end": "13:09",
-            "cat": "coding",
+            "note": "github.com",
             "src": "macos",
-            "title": "apple/embedding-atlas: Embedding Atlas is a tool that provid",
-            "note": "github.com"
+            "start": "13:02",
+            "title": "apple/embedding-atlas: Embedding Atlas is a tool that provid"
           },
           {
-            "start": "13:11",
+            "cat": "coding",
             "end": "13:15",
-            "cat": "coding",
+            "note": "saujasv.github.io",
             "src": "macos",
-            "title": "Saujas' homepage",
-            "note": "saujasv.github.io"
+            "start": "13:11",
+            "title": "Saujas' homepage"
           },
           {
-            "start": "13:16",
+            "cat": "research",
             "end": "13:27",
-            "cat": "research",
+            "note": "scholar.google.com",
             "src": "macos",
-            "title": "‪Ziqian Zhong‬ - ‪Google Scholar‬",
-            "note": "scholar.google.com"
+            "start": "13:16",
+            "title": "‪Ziqian Zhong‬ - ‪Google Scholar‬"
           },
           {
-            "start": "13:27",
+            "cat": "personal",
             "end": "13:28",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "CMU AI Agents 2026：19。重新思考代理时代的人类—人工智能协作 - YouTube",
-            "note": "youtube.com"
+            "start": "13:27",
+            "title": "CMU AI Agents 2026：19。重新思考代理时代的人类—人工智能协作 - YouTube"
           },
           {
-            "start": "13:29",
+            "cat": "personal",
             "end": "13:32",
-            "cat": "personal",
+            "note": "x.com",
             "src": "macos",
-            "title": "(5) Valerie Chen (@valeriechen_) / X",
-            "note": "x.com"
+            "start": "13:29",
+            "title": "(5) Valerie Chen (@valeriechen_) / X"
           },
           {
-            "start": "13:32",
+            "cat": "admin",
             "end": "13:41",
-            "cat": "admin",
+            "note": "google.com",
             "src": "macos",
-            "title": "uiuc - Google Search",
-            "note": "google.com"
+            "start": "13:32",
+            "title": "uiuc - Google Search"
           },
           {
-            "start": "13:41",
+            "cat": "personal",
             "end": "13:51",
-            "cat": "personal",
+            "note": "x.com",
             "src": "macos",
-            "title": "(5) Valerie Chen (@valeriechen_) / X",
-            "note": "x.com"
+            "start": "13:41",
+            "title": "(5) Valerie Chen (@valeriechen_) / X"
           },
           {
-            "start": "13:51",
+            "cat": "admin",
             "end": "13:54",
-            "cat": "admin",
+            "note": "com.tinyspeck.slackmacgap",
             "src": "macos",
-            "title": "slackmacgap",
-            "note": "com.tinyspeck.slackmacgap"
+            "start": "13:51",
+            "title": "slackmacgap"
           },
           {
-            "start": "13:54",
+            "cat": "personal",
             "end": "14:02",
-            "cat": "personal",
+            "note": "x.com",
             "src": "macos",
-            "title": "(5) Valerie Chen (@valeriechen_) / X",
-            "note": "x.com"
+            "start": "13:54",
+            "title": "(5) Valerie Chen (@valeriechen_) / X"
           },
           {
-            "start": "14:02",
+            "cat": "coding",
             "end": "14:03",
-            "cat": "coding",
+            "note": "valeriechen.github.io",
             "src": "macos",
-            "title": "Valerie Chen",
-            "note": "valeriechen.github.io"
+            "start": "14:02",
+            "title": "Valerie Chen"
           },
           {
-            "start": "14:04",
+            "cat": "personal",
             "end": "14:11",
-            "cat": "personal",
+            "note": "x.com",
             "src": "macos",
-            "title": "(5) 主页 / X",
-            "note": "x.com"
+            "start": "14:04",
+            "title": "(5) 主页 / X"
           },
           {
-            "start": "14:14",
+            "cat": "personal",
             "end": "14:23",
-            "cat": "personal",
+            "note": "x.com",
             "src": "macos",
-            "title": "(5) 主页 / X",
-            "note": "x.com"
+            "start": "14:14",
+            "title": "(5) 主页 / X"
           },
           {
-            "start": "14:23",
+            "cat": "research",
             "end": "14:30",
-            "cat": "research",
+            "note": "proquest.com",
             "src": "macos",
-            "title": "Designing AI Systems for Human-AI Collaboration - Clarivate",
-            "note": "proquest.com"
+            "start": "14:23",
+            "title": "Designing AI Systems for Human-AI Collaboration - Clarivate"
           },
           {
-            "start": "14:30",
+            "cat": "research",
             "end": "14:33",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "A Rubric-Supervised Critic from Sparse Real-World Outcomes",
-            "note": "arxiv.org"
+            "start": "14:30",
+            "title": "A Rubric-Supervised Critic from Sparse Real-World Outcomes"
           },
           {
-            "start": "14:33",
+            "cat": "admin",
             "end": "14:38",
-            "cat": "admin",
+            "note": "linkedin.com",
             "src": "macos",
-            "title": "Feed | LinkedIn",
-            "note": "linkedin.com"
+            "start": "14:33",
+            "title": "Feed | LinkedIn"
           },
           {
-            "start": "14:39",
+            "cat": "admin",
             "end": "14:43",
-            "cat": "admin",
+            "note": "linkedin.com",
             "src": "macos",
-            "title": "Feed | LinkedIn",
-            "note": "linkedin.com"
+            "start": "14:39",
+            "title": "Feed | LinkedIn"
           },
           {
-            "start": "14:43",
+            "cat": "admin",
             "end": "14:45",
-            "cat": "admin",
+            "note": "linkedin.com",
             "src": "macos",
-            "title": "Notifications | LinkedIn",
-            "note": "linkedin.com"
+            "start": "14:43",
+            "title": "Notifications | LinkedIn"
           },
           {
-            "start": "14:47",
+            "cat": "admin",
             "end": "14:54",
-            "cat": "admin",
+            "note": "mq.edu.au",
             "src": "macos",
-            "title": "403 Forbidden",
-            "note": "mq.edu.au"
+            "start": "14:47",
+            "title": "403 Forbidden"
           },
           {
-            "start": "15:59",
+            "cat": "admin",
             "end": "16:09",
-            "cat": "admin",
+            "note": "mq.edu.au",
             "src": "macos",
-            "title": "403 Forbidden",
-            "note": "mq.edu.au"
+            "start": "15:59",
+            "title": "403 Forbidden"
           },
           {
-            "start": "16:09",
+            "cat": "admin",
             "end": "16:11",
-            "cat": "admin",
+            "note": "google.com",
             "src": "macos",
-            "title": "ARC grants - Google Search",
-            "note": "google.com"
+            "start": "16:09",
+            "title": "ARC grants - Google Search"
           },
           {
-            "start": "16:11",
+            "cat": "admin",
             "end": "16:16",
-            "cat": "admin",
+            "note": "google.com",
             "src": "macos",
-            "title": "ARC grants - Google Search",
-            "note": "google.com"
+            "start": "16:11",
+            "title": "ARC grants - Google Search"
           },
           {
-            "start": "16:16",
+            "cat": "research",
             "end": "16:19",
-            "cat": "research",
+            "note": "lighthouse.mq.edu.au",
             "src": "macos",
-            "title": "Macquarie University secures $17.6 million in ARC research f",
-            "note": "lighthouse.mq.edu.au"
+            "start": "16:16",
+            "title": "Macquarie University secures $17.6 million in ARC research f"
           },
           {
-            "start": "16:20",
+            "cat": "coding",
             "end": "16:22",
-            "cat": "coding",
+            "note": "xuqiongkai.github.io",
             "src": "macos",
-            "title": "Towards Trustworthy AI | Qiongkai Xu",
-            "note": "xuqiongkai.github.io"
+            "start": "16:20",
+            "title": "Towards Trustworthy AI | Qiongkai Xu"
           },
           {
-            "start": "16:22",
+            "cat": "admin",
             "end": "16:48",
-            "cat": "admin",
+            "note": "findanexpert.unimelb.edu.au",
             "src": "macos",
-            "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn",
-            "note": "findanexpert.unimelb.edu.au"
+            "start": "16:22",
+            "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn"
           },
           {
-            "start": "17:02",
+            "cat": "coding",
             "end": "17:08",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "17:02",
+            "title": "VSCode"
           },
           {
-            "start": "17:09",
+            "cat": "admin",
             "end": "17:10",
-            "cat": "admin",
+            "note": "findanexpert.unimelb.edu.au",
             "src": "macos",
-            "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn",
-            "note": "findanexpert.unimelb.edu.au"
+            "start": "17:09",
+            "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn"
           },
           {
-            "start": "17:10",
+            "cat": "coding",
             "end": "17:11",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "17:10",
+            "title": "VSCode"
           },
           {
-            "start": "17:11",
+            "cat": "admin",
             "end": "17:16",
-            "cat": "admin",
+            "note": "findanexpert.unimelb.edu.au",
             "src": "macos",
-            "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn",
-            "note": "findanexpert.unimelb.edu.au"
+            "start": "17:11",
+            "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn"
           },
           {
-            "start": "17:16",
+            "cat": "coding",
             "end": "17:17",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "17:16",
+            "title": "VSCode"
           },
           {
-            "start": "17:17",
-            "end": "17:18",
             "cat": "admin",
+            "end": "17:18",
+            "note": "findanexpert.unimelb.edu.au",
             "src": "macos",
-            "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn",
-            "note": "findanexpert.unimelb.edu.au"
+            "start": "17:17",
+            "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn"
           },
           {
-            "start": "17:25",
+            "cat": "coding",
             "end": "17:29",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "17:25",
+            "title": "VSCode"
           },
           {
-            "start": "17:31",
+            "cat": "coding",
             "end": "17:32",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "17:31",
+            "title": "VSCode"
           },
           {
-            "start": "17:33",
+            "cat": "coding",
             "end": "17:39",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "17:33",
+            "title": "VSCode"
           },
           {
-            "start": "17:39",
+            "cat": "coding",
             "end": "17:55",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "17:39",
+            "title": "VSCode"
           },
           {
-            "start": "17:55",
+            "cat": "coding",
             "end": "17:57",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "17:55",
+            "title": "VSCode"
           },
           {
-            "start": "17:59",
+            "cat": "coding",
             "end": "18:02",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "17:59",
+            "title": "VSCode"
           },
           {
-            "start": "18:04",
-            "end": "18:17",
             "cat": "research",
+            "end": "18:17",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "Does One Question Suffice? Single-Turn Clarification for Und",
-            "note": "arxiv.org"
+            "start": "18:04",
+            "title": "Does One Question Suffice? Single-Turn Clarification for Und"
           },
           {
-            "start": "18:17",
+            "cat": "personal",
             "end": "18:46",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "CMU AI Agents 2026：20。重新排名与评论模型 - YouTube",
-            "note": "youtube.com"
+            "start": "18:17",
+            "title": "CMU AI Agents 2026：20。重新排名与评论模型 - YouTube"
           },
           {
-            "start": "18:50",
+            "cat": "personal",
             "end": "18:53",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "CMU AI Agents 2026：20。重新排名与评论模型 - YouTube",
-            "note": "youtube.com"
+            "start": "18:50",
+            "title": "CMU AI Agents 2026：20。重新排名与评论模型 - YouTube"
           },
           {
-            "start": "19:04",
-            "end": "19:26",
             "cat": "personal",
+            "end": "19:26",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "CMU AI Agents 2026：20。重新排名与评论模型 - YouTube",
-            "note": "youtube.com"
+            "start": "19:04",
+            "title": "CMU AI Agents 2026：20。重新排名与评论模型 - YouTube"
           }
         ],
+        "key": "2026-12-26",
         "logged": 357,
-        "real": 116,
-        "deep": 116,
         "ratio": 0.32589817870555626,
+        "real": 116,
         "stats": {
           "contextSwitches": 32,
-          "tabsOpened": 0,
+          "justOneMoreThing": 5,
           "longestFocus": "45m",
-          "justOneMoreThing": 5
-        }
+          "tabsOpened": 0
+        },
+        "weekend": true
       },
       {
         "key": "2026-12-27",
@@ -118160,11 +118160,49 @@
         "dateShort": "Sun, Dec 27",
         "dateLong": "Sunday, December 27",
         "dayStart": "09:39",
-        "dayEnd": "09:41",
+        "dayEnd": "09:59",
         "events": [
           {
             "start": "09:39",
-            "end": "09:41",
+            "end": "09:42",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "09:44",
+            "end": "09:59",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          }
+        ],
+        "logged": 17,
+        "real": 17,
+        "deep": 17,
+        "ratio": 1.0,
+        "stats": {
+          "contextSwitches": 0,
+          "tabsOpened": 0,
+          "longestFocus": "17m",
+          "justOneMoreThing": 0
+        }
+      },
+      {
+        "key": "2026-12-28",
+        "dayNum": 28,
+        "dow": 1,
+        "weekend": false,
+        "dateShort": "Mon, Dec 28",
+        "dateLong": "Monday, December 28",
+        "dayStart": "07:09",
+        "dayEnd": "07:12",
+        "events": [
+          {
+            "start": "07:09",
+            "end": "07:12",
             "cat": "coding",
             "src": "macos",
             "title": "VSCode",
@@ -118179,27 +118217,6 @@
           "contextSwitches": 0,
           "tabsOpened": 0,
           "longestFocus": "2m",
-          "justOneMoreThing": 0
-        }
-      },
-      {
-        "key": "2026-12-28",
-        "dayNum": 28,
-        "dow": 1,
-        "weekend": false,
-        "dateShort": "Mon, Dec 28",
-        "dateLong": "Monday, December 28",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
-        "stats": {
-          "contextSwitches": 0,
-          "tabsOpened": 0,
-          "longestFocus": "0m",
           "justOneMoreThing": 0
         }
       },
@@ -126491,442 +126508,442 @@
       "weekend": false
     },
     {
-      "key": "2026-12-26",
-      "dayNum": 26,
-      "dow": 6,
-      "weekend": true,
-      "dateShort": "Sat, Dec 26",
       "dateLong": "Saturday, December 26",
-      "dayStart": "10:59",
+      "dateShort": "Sat, Dec 26",
       "dayEnd": "19:26",
+      "dayNum": 26,
+      "dayStart": "10:59",
+      "deep": 116,
+      "dow": 6,
       "events": [
         {
-          "start": "10:59",
+          "cat": "coding",
           "end": "11:00",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "10:59",
+          "title": "VSCode"
         },
         {
-          "start": "11:15",
+          "cat": "personal",
           "end": "11:21",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "(5) Week in the Life of a Startup Founder | Launching My App",
-          "note": "youtube.com"
+          "start": "11:15",
+          "title": "(5) Week in the Life of a Startup Founder | Launching My App"
         },
         {
-          "start": "11:22",
+          "cat": "personal",
           "end": "11:30",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "CMU AI Agents 2026：17。人类工作中的AI代理 - YouTube",
-          "note": "youtube.com"
+          "start": "11:22",
+          "title": "CMU AI Agents 2026：17。人类工作中的AI代理 - YouTube"
         },
         {
-          "start": "11:30",
+          "cat": "personal",
           "end": "11:43",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "CMU AI Agents 2026：17。人类工作中的AI代理 - YouTube",
-          "note": "youtube.com"
+          "start": "11:30",
+          "title": "CMU AI Agents 2026：17。人类工作中的AI代理 - YouTube"
         },
         {
-          "start": "11:44",
+          "cat": "admin",
           "end": "11:57",
-          "cat": "admin",
+          "note": "chrome-extension://djnlaiohfaaifbibleebj",
           "src": "macos",
-          "title": "流畅阅读 · 设置",
-          "note": "chrome-extension://djnlaiohfaaifbibleebj"
+          "start": "11:44",
+          "title": "流畅阅读 · 设置"
         },
         {
-          "start": "12:00",
+          "cat": "personal",
           "end": "12:03",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "CMU AI Agents 2026：15. 编排与监控 - YouTube",
-          "note": "youtube.com"
+          "start": "12:00",
+          "title": "CMU AI Agents 2026：15. 编排与监控 - YouTube"
         },
         {
-          "start": "12:07",
+          "cat": "admin",
           "end": "12:17",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,704) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "12:07",
+          "title": "Inbox (3,704) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "12:17",
+          "cat": "coding",
           "end": "12:35",
-          "cat": "coding",
+          "note": "shmuhammadd.github.io",
           "src": "macos",
-          "title": "Shamsuddeen Hassan Muhammad",
-          "note": "shmuhammadd.github.io"
+          "start": "12:17",
+          "title": "Shamsuddeen Hassan Muhammad"
         },
         {
-          "start": "12:35",
+          "cat": "admin",
           "end": "12:42",
-          "cat": "admin",
+          "note": "translate.google.com",
           "src": "macos",
-          "title": "Google Translate",
-          "note": "translate.google.com"
+          "start": "12:35",
+          "title": "Google Translate"
         },
         {
-          "start": "12:45",
+          "cat": "research",
           "end": "12:48",
-          "cat": "research",
+          "note": "transluce.org",
           "src": "macos",
-          "title": "Docent - Analyze Complex AI Behaviors | Transluce AI",
-          "note": "transluce.org"
+          "start": "12:45",
+          "title": "Docent - Analyze Complex AI Behaviors | Transluce AI"
         },
         {
-          "start": "12:48",
+          "cat": "admin",
           "end": "12:57",
-          "cat": "admin",
+          "note": "translate.google.com",
           "src": "macos",
-          "title": "Google Translate",
-          "note": "translate.google.com"
+          "start": "12:48",
+          "title": "Google Translate"
         },
         {
-          "start": "12:58",
+          "cat": "research",
           "end": "13:02",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Hodoscope: Unsupervised Monitoring for AI Misbehaviors",
-          "note": "arxiv.org"
+          "start": "12:58",
+          "title": "Hodoscope: Unsupervised Monitoring for AI Misbehaviors"
         },
         {
-          "start": "13:02",
+          "cat": "coding",
           "end": "13:09",
-          "cat": "coding",
+          "note": "github.com",
           "src": "macos",
-          "title": "apple/embedding-atlas: Embedding Atlas is a tool that provid",
-          "note": "github.com"
+          "start": "13:02",
+          "title": "apple/embedding-atlas: Embedding Atlas is a tool that provid"
         },
         {
-          "start": "13:11",
+          "cat": "coding",
           "end": "13:15",
-          "cat": "coding",
+          "note": "saujasv.github.io",
           "src": "macos",
-          "title": "Saujas' homepage",
-          "note": "saujasv.github.io"
+          "start": "13:11",
+          "title": "Saujas' homepage"
         },
         {
-          "start": "13:16",
+          "cat": "research",
           "end": "13:27",
-          "cat": "research",
+          "note": "scholar.google.com",
           "src": "macos",
-          "title": "‪Ziqian Zhong‬ - ‪Google Scholar‬",
-          "note": "scholar.google.com"
+          "start": "13:16",
+          "title": "‪Ziqian Zhong‬ - ‪Google Scholar‬"
         },
         {
-          "start": "13:27",
+          "cat": "personal",
           "end": "13:28",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "CMU AI Agents 2026：19。重新思考代理时代的人类—人工智能协作 - YouTube",
-          "note": "youtube.com"
+          "start": "13:27",
+          "title": "CMU AI Agents 2026：19。重新思考代理时代的人类—人工智能协作 - YouTube"
         },
         {
-          "start": "13:29",
+          "cat": "personal",
           "end": "13:32",
-          "cat": "personal",
+          "note": "x.com",
           "src": "macos",
-          "title": "(5) Valerie Chen (@valeriechen_) / X",
-          "note": "x.com"
+          "start": "13:29",
+          "title": "(5) Valerie Chen (@valeriechen_) / X"
         },
         {
-          "start": "13:32",
+          "cat": "admin",
           "end": "13:41",
-          "cat": "admin",
+          "note": "google.com",
           "src": "macos",
-          "title": "uiuc - Google Search",
-          "note": "google.com"
+          "start": "13:32",
+          "title": "uiuc - Google Search"
         },
         {
-          "start": "13:41",
+          "cat": "personal",
           "end": "13:51",
-          "cat": "personal",
+          "note": "x.com",
           "src": "macos",
-          "title": "(5) Valerie Chen (@valeriechen_) / X",
-          "note": "x.com"
+          "start": "13:41",
+          "title": "(5) Valerie Chen (@valeriechen_) / X"
         },
         {
-          "start": "13:51",
+          "cat": "admin",
           "end": "13:54",
-          "cat": "admin",
+          "note": "com.tinyspeck.slackmacgap",
           "src": "macos",
-          "title": "slackmacgap",
-          "note": "com.tinyspeck.slackmacgap"
+          "start": "13:51",
+          "title": "slackmacgap"
         },
         {
-          "start": "13:54",
+          "cat": "personal",
           "end": "14:02",
-          "cat": "personal",
+          "note": "x.com",
           "src": "macos",
-          "title": "(5) Valerie Chen (@valeriechen_) / X",
-          "note": "x.com"
+          "start": "13:54",
+          "title": "(5) Valerie Chen (@valeriechen_) / X"
         },
         {
-          "start": "14:02",
+          "cat": "coding",
           "end": "14:03",
-          "cat": "coding",
+          "note": "valeriechen.github.io",
           "src": "macos",
-          "title": "Valerie Chen",
-          "note": "valeriechen.github.io"
+          "start": "14:02",
+          "title": "Valerie Chen"
         },
         {
-          "start": "14:04",
+          "cat": "personal",
           "end": "14:11",
-          "cat": "personal",
+          "note": "x.com",
           "src": "macos",
-          "title": "(5) 主页 / X",
-          "note": "x.com"
+          "start": "14:04",
+          "title": "(5) 主页 / X"
         },
         {
-          "start": "14:14",
+          "cat": "personal",
           "end": "14:23",
-          "cat": "personal",
+          "note": "x.com",
           "src": "macos",
-          "title": "(5) 主页 / X",
-          "note": "x.com"
+          "start": "14:14",
+          "title": "(5) 主页 / X"
         },
         {
-          "start": "14:23",
+          "cat": "research",
           "end": "14:30",
-          "cat": "research",
+          "note": "proquest.com",
           "src": "macos",
-          "title": "Designing AI Systems for Human-AI Collaboration - Clarivate",
-          "note": "proquest.com"
+          "start": "14:23",
+          "title": "Designing AI Systems for Human-AI Collaboration - Clarivate"
         },
         {
-          "start": "14:30",
+          "cat": "research",
           "end": "14:33",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "A Rubric-Supervised Critic from Sparse Real-World Outcomes",
-          "note": "arxiv.org"
+          "start": "14:30",
+          "title": "A Rubric-Supervised Critic from Sparse Real-World Outcomes"
         },
         {
-          "start": "14:33",
+          "cat": "admin",
           "end": "14:38",
-          "cat": "admin",
+          "note": "linkedin.com",
           "src": "macos",
-          "title": "Feed | LinkedIn",
-          "note": "linkedin.com"
+          "start": "14:33",
+          "title": "Feed | LinkedIn"
         },
         {
-          "start": "14:39",
+          "cat": "admin",
           "end": "14:43",
-          "cat": "admin",
+          "note": "linkedin.com",
           "src": "macos",
-          "title": "Feed | LinkedIn",
-          "note": "linkedin.com"
+          "start": "14:39",
+          "title": "Feed | LinkedIn"
         },
         {
-          "start": "14:43",
+          "cat": "admin",
           "end": "14:45",
-          "cat": "admin",
+          "note": "linkedin.com",
           "src": "macos",
-          "title": "Notifications | LinkedIn",
-          "note": "linkedin.com"
+          "start": "14:43",
+          "title": "Notifications | LinkedIn"
         },
         {
-          "start": "14:47",
+          "cat": "admin",
           "end": "14:54",
-          "cat": "admin",
+          "note": "mq.edu.au",
           "src": "macos",
-          "title": "403 Forbidden",
-          "note": "mq.edu.au"
+          "start": "14:47",
+          "title": "403 Forbidden"
         },
         {
-          "start": "15:59",
+          "cat": "admin",
           "end": "16:09",
-          "cat": "admin",
+          "note": "mq.edu.au",
           "src": "macos",
-          "title": "403 Forbidden",
-          "note": "mq.edu.au"
+          "start": "15:59",
+          "title": "403 Forbidden"
         },
         {
-          "start": "16:09",
+          "cat": "admin",
           "end": "16:11",
-          "cat": "admin",
+          "note": "google.com",
           "src": "macos",
-          "title": "ARC grants - Google Search",
-          "note": "google.com"
+          "start": "16:09",
+          "title": "ARC grants - Google Search"
         },
         {
-          "start": "16:11",
+          "cat": "admin",
           "end": "16:16",
-          "cat": "admin",
+          "note": "google.com",
           "src": "macos",
-          "title": "ARC grants - Google Search",
-          "note": "google.com"
+          "start": "16:11",
+          "title": "ARC grants - Google Search"
         },
         {
-          "start": "16:16",
+          "cat": "research",
           "end": "16:19",
-          "cat": "research",
+          "note": "lighthouse.mq.edu.au",
           "src": "macos",
-          "title": "Macquarie University secures $17.6 million in ARC research f",
-          "note": "lighthouse.mq.edu.au"
+          "start": "16:16",
+          "title": "Macquarie University secures $17.6 million in ARC research f"
         },
         {
-          "start": "16:20",
+          "cat": "coding",
           "end": "16:22",
-          "cat": "coding",
+          "note": "xuqiongkai.github.io",
           "src": "macos",
-          "title": "Towards Trustworthy AI | Qiongkai Xu",
-          "note": "xuqiongkai.github.io"
+          "start": "16:20",
+          "title": "Towards Trustworthy AI | Qiongkai Xu"
         },
         {
-          "start": "16:22",
+          "cat": "admin",
           "end": "16:48",
-          "cat": "admin",
+          "note": "findanexpert.unimelb.edu.au",
           "src": "macos",
-          "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn",
-          "note": "findanexpert.unimelb.edu.au"
+          "start": "16:22",
+          "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn"
         },
         {
-          "start": "17:02",
+          "cat": "coding",
           "end": "17:08",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "17:02",
+          "title": "VSCode"
         },
         {
-          "start": "17:09",
+          "cat": "admin",
           "end": "17:10",
-          "cat": "admin",
+          "note": "findanexpert.unimelb.edu.au",
           "src": "macos",
-          "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn",
-          "note": "findanexpert.unimelb.edu.au"
+          "start": "17:09",
+          "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn"
         },
         {
-          "start": "17:10",
+          "cat": "coding",
           "end": "17:11",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "17:10",
+          "title": "VSCode"
         },
         {
-          "start": "17:11",
+          "cat": "admin",
           "end": "17:16",
-          "cat": "admin",
+          "note": "findanexpert.unimelb.edu.au",
           "src": "macos",
-          "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn",
-          "note": "findanexpert.unimelb.edu.au"
+          "start": "17:11",
+          "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn"
         },
         {
-          "start": "17:16",
+          "cat": "coding",
           "end": "17:17",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "17:16",
+          "title": "VSCode"
         },
         {
-          "start": "17:17",
-          "end": "17:18",
           "cat": "admin",
+          "end": "17:18",
+          "note": "findanexpert.unimelb.edu.au",
           "src": "macos",
-          "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn",
-          "note": "findanexpert.unimelb.edu.au"
+          "start": "17:17",
+          "title": "Mr Qiongkai Xu : Find an Expert : The University of Melbourn"
         },
         {
-          "start": "17:25",
+          "cat": "coding",
           "end": "17:29",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "17:25",
+          "title": "VSCode"
         },
         {
-          "start": "17:31",
+          "cat": "coding",
           "end": "17:32",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "17:31",
+          "title": "VSCode"
         },
         {
-          "start": "17:33",
+          "cat": "coding",
           "end": "17:39",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "17:33",
+          "title": "VSCode"
         },
         {
-          "start": "17:39",
+          "cat": "coding",
           "end": "17:55",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "17:39",
+          "title": "VSCode"
         },
         {
-          "start": "17:55",
+          "cat": "coding",
           "end": "17:57",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "17:55",
+          "title": "VSCode"
         },
         {
-          "start": "17:59",
+          "cat": "coding",
           "end": "18:02",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "17:59",
+          "title": "VSCode"
         },
         {
-          "start": "18:04",
-          "end": "18:17",
           "cat": "research",
+          "end": "18:17",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "Does One Question Suffice? Single-Turn Clarification for Und",
-          "note": "arxiv.org"
+          "start": "18:04",
+          "title": "Does One Question Suffice? Single-Turn Clarification for Und"
         },
         {
-          "start": "18:17",
+          "cat": "personal",
           "end": "18:46",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "CMU AI Agents 2026：20。重新排名与评论模型 - YouTube",
-          "note": "youtube.com"
+          "start": "18:17",
+          "title": "CMU AI Agents 2026：20。重新排名与评论模型 - YouTube"
         },
         {
-          "start": "18:50",
+          "cat": "personal",
           "end": "18:53",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "CMU AI Agents 2026：20。重新排名与评论模型 - YouTube",
-          "note": "youtube.com"
+          "start": "18:50",
+          "title": "CMU AI Agents 2026：20。重新排名与评论模型 - YouTube"
         },
         {
-          "start": "19:04",
-          "end": "19:26",
           "cat": "personal",
+          "end": "19:26",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "CMU AI Agents 2026：20。重新排名与评论模型 - YouTube",
-          "note": "youtube.com"
+          "start": "19:04",
+          "title": "CMU AI Agents 2026：20。重新排名与评论模型 - YouTube"
         }
       ],
+      "key": "2026-12-26",
       "logged": 357,
-      "real": 116,
-      "deep": 116,
       "ratio": 0.32589817870555626,
+      "real": 116,
       "stats": {
         "contextSwitches": 32,
-        "tabsOpened": 0,
+        "justOneMoreThing": 5,
         "longestFocus": "45m",
-        "justOneMoreThing": 5
-      }
+        "tabsOpened": 0
+      },
+      "weekend": true
     },
     {
       "key": "2026-12-27",
@@ -126936,11 +126953,49 @@
       "dateShort": "Sun, Dec 27",
       "dateLong": "Sunday, December 27",
       "dayStart": "09:39",
-      "dayEnd": "09:41",
+      "dayEnd": "09:59",
       "events": [
         {
           "start": "09:39",
-          "end": "09:41",
+          "end": "09:42",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "09:44",
+          "end": "09:59",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        }
+      ],
+      "logged": 17,
+      "real": 17,
+      "deep": 17,
+      "ratio": 1.0,
+      "stats": {
+        "contextSwitches": 0,
+        "tabsOpened": 0,
+        "longestFocus": "17m",
+        "justOneMoreThing": 0
+      }
+    },
+    {
+      "key": "2026-12-28",
+      "dayNum": 28,
+      "dow": 1,
+      "weekend": false,
+      "dateShort": "Mon, Dec 28",
+      "dateLong": "Monday, December 28",
+      "dayStart": "07:09",
+      "dayEnd": "07:12",
+      "events": [
+        {
+          "start": "07:09",
+          "end": "07:12",
           "cat": "coding",
           "src": "macos",
           "title": "VSCode",
@@ -126955,27 +127010,6 @@
         "contextSwitches": 0,
         "tabsOpened": 0,
         "longestFocus": "2m",
-        "justOneMoreThing": 0
-      }
-    },
-    {
-      "key": "2026-12-28",
-      "dayNum": 28,
-      "dow": 1,
-      "weekend": false,
-      "dateShort": "Mon, Dec 28",
-      "dateLong": "Monday, December 28",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
-      "stats": {
-        "contextSwitches": 0,
-        "tabsOpened": 0,
-        "longestFocus": "0m",
         "justOneMoreThing": 0
       }
     },
