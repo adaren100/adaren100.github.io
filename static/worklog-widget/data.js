@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-28T10:22:21+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-29T10:20:46+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -118153,42 +118153,42 @@
         "weekend": true
       },
       {
-        "key": "2026-12-27",
-        "dayNum": 27,
-        "dow": 0,
-        "weekend": true,
-        "dateShort": "Sun, Dec 27",
         "dateLong": "Sunday, December 27",
-        "dayStart": "09:39",
+        "dateShort": "Sun, Dec 27",
         "dayEnd": "09:59",
+        "dayNum": 27,
+        "dayStart": "09:39",
+        "deep": 17,
+        "dow": 0,
         "events": [
           {
-            "start": "09:39",
-            "end": "09:42",
             "cat": "coding",
+            "end": "09:42",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "09:39",
+            "title": "VSCode"
           },
           {
-            "start": "09:44",
-            "end": "09:59",
             "cat": "coding",
+            "end": "09:59",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "09:44",
+            "title": "VSCode"
           }
         ],
+        "key": "2026-12-27",
         "logged": 17,
-        "real": 17,
-        "deep": 17,
         "ratio": 1.0,
+        "real": 17,
         "stats": {
           "contextSwitches": 0,
-          "tabsOpened": 0,
+          "justOneMoreThing": 0,
           "longestFocus": "17m",
-          "justOneMoreThing": 0
-        }
+          "tabsOpened": 0
+        },
+        "weekend": true
       },
       {
         "key": "2026-12-28",
@@ -118198,7 +118198,7 @@
         "dateShort": "Mon, Dec 28",
         "dateLong": "Monday, December 28",
         "dayStart": "07:09",
-        "dayEnd": "07:12",
+        "dayEnd": "19:30",
         "events": [
           {
             "start": "07:09",
@@ -118207,17 +118207,185 @@
             "src": "macos",
             "title": "VSCode",
             "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "14:49",
+            "end": "15:09",
+            "cat": "personal",
+            "src": "macos",
+            "title": "CMU AI Agents 2026: 20. Reranking and Critic Models - YouTub",
+            "note": "youtube.com"
+          },
+          {
+            "start": "15:13",
+            "end": "15:19",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "15:20",
+            "end": "15:25",
+            "cat": "research",
+            "src": "macos",
+            "title": "解释 verification 的工作原理 - Grok",
+            "note": "grok.com"
+          },
+          {
+            "start": "15:26",
+            "end": "15:27",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[ARR May; Ada] MinorAgentBench - Online LaTeX Editor Overlea",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "15:27",
+            "end": "15:30",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "15:30",
+            "end": "15:31",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "15:31",
+            "end": "15:32",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "15:34",
+            "end": "15:39",
+            "cat": "admin",
+            "src": "macos",
+            "title": "uniqlo - Google Maps",
+            "note": "google.com"
+          },
+          {
+            "start": "15:40",
+            "end": "15:49",
+            "cat": "research",
+            "src": "macos",
+            "title": "NCAA一级男子篮球锦标赛 - 维基百科，自由的百科全书",
+            "note": "zh.wikipedia.org"
+          },
+          {
+            "start": "15:49",
+            "end": "15:51",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "15:51",
+            "end": "15:57",
+            "cat": "research",
+            "src": "macos",
+            "title": "NCAA一级男子篮球锦标赛 - 维基百科，自由的百科全书",
+            "note": "zh.wikipedia.org"
+          },
+          {
+            "start": "16:14",
+            "end": "16:20",
+            "cat": "research",
+            "src": "macos",
+            "title": "NCAA一级男子篮球锦标赛 - 维基百科，自由的百科全书",
+            "note": "zh.wikipedia.org"
+          },
+          {
+            "start": "16:20",
+            "end": "16:22",
+            "cat": "research",
+            "src": "macos",
+            "title": "WHALE: A Simple Recipe for Joint Harness-Weight Optimization",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "16:23",
+            "end": "16:24",
+            "cat": "research",
+            "src": "macos",
+            "title": "WHALE: A SIMPLE RECIPE FOR JOINT HARNESS-WEIGHT OPTIMIZATION",
+            "note": "openreview.net"
+          },
+          {
+            "start": "16:24",
+            "end": "16:27",
+            "cat": "personal",
+            "src": "macos",
+            "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "16:27",
+            "end": "16:46",
+            "cat": "personal",
+            "src": "macos",
+            "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "18:19",
+            "end": "18:39",
+            "cat": "personal",
+            "src": "macos",
+            "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "18:39",
+            "end": "18:42",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Outlook",
+            "note": "com.microsoft.Outlook"
+          },
+          {
+            "start": "18:42",
+            "end": "18:53",
+            "cat": "personal",
+            "src": "macos",
+            "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "19:06",
+            "end": "19:25",
+            "cat": "personal",
+            "src": "macos",
+            "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "19:27",
+            "end": "19:30",
+            "cat": "personal",
+            "src": "macos",
+            "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
+            "note": "youtube.com"
           }
         ],
-        "logged": 2,
-        "real": 2,
-        "deep": 2,
-        "ratio": 1.0,
+        "logged": 146,
+        "real": 44,
+        "deep": 44,
+        "ratio": 0.2984163945008716,
         "stats": {
-          "contextSwitches": 0,
+          "contextSwitches": 13,
           "tabsOpened": 0,
-          "longestFocus": "2m",
-          "justOneMoreThing": 0
+          "longestFocus": "25m",
+          "justOneMoreThing": 1
         }
       },
       {
@@ -118227,17 +118395,26 @@
         "weekend": false,
         "dateShort": "Tue, Dec 29",
         "dateLong": "Tuesday, December 29",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "10:15",
+        "dayEnd": "10:20",
+        "events": [
+          {
+            "start": "10:15",
+            "end": "10:20",
+            "cat": "writing",
+            "src": "local",
+            "title": "2026-12-28-dedicated-cryptanalysis-safeguards-for-gemini.md",
+            "note": "1 hit"
+          }
+        ],
+        "logged": 5,
+        "real": 5,
+        "deep": 5,
+        "ratio": 1.0,
         "stats": {
           "contextSwitches": 0,
           "tabsOpened": 0,
-          "longestFocus": "0m",
+          "longestFocus": "5m",
           "justOneMoreThing": 0
         }
       },
@@ -126946,42 +127123,42 @@
       "weekend": true
     },
     {
-      "key": "2026-12-27",
-      "dayNum": 27,
-      "dow": 0,
-      "weekend": true,
-      "dateShort": "Sun, Dec 27",
       "dateLong": "Sunday, December 27",
-      "dayStart": "09:39",
+      "dateShort": "Sun, Dec 27",
       "dayEnd": "09:59",
+      "dayNum": 27,
+      "dayStart": "09:39",
+      "deep": 17,
+      "dow": 0,
       "events": [
         {
-          "start": "09:39",
-          "end": "09:42",
           "cat": "coding",
+          "end": "09:42",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "09:39",
+          "title": "VSCode"
         },
         {
-          "start": "09:44",
-          "end": "09:59",
           "cat": "coding",
+          "end": "09:59",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "09:44",
+          "title": "VSCode"
         }
       ],
+      "key": "2026-12-27",
       "logged": 17,
-      "real": 17,
-      "deep": 17,
       "ratio": 1.0,
+      "real": 17,
       "stats": {
         "contextSwitches": 0,
-        "tabsOpened": 0,
+        "justOneMoreThing": 0,
         "longestFocus": "17m",
-        "justOneMoreThing": 0
-      }
+        "tabsOpened": 0
+      },
+      "weekend": true
     },
     {
       "key": "2026-12-28",
@@ -126991,7 +127168,7 @@
       "dateShort": "Mon, Dec 28",
       "dateLong": "Monday, December 28",
       "dayStart": "07:09",
-      "dayEnd": "07:12",
+      "dayEnd": "19:30",
       "events": [
         {
           "start": "07:09",
@@ -127000,17 +127177,185 @@
           "src": "macos",
           "title": "VSCode",
           "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "14:49",
+          "end": "15:09",
+          "cat": "personal",
+          "src": "macos",
+          "title": "CMU AI Agents 2026: 20. Reranking and Critic Models - YouTub",
+          "note": "youtube.com"
+        },
+        {
+          "start": "15:13",
+          "end": "15:19",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "15:20",
+          "end": "15:25",
+          "cat": "research",
+          "src": "macos",
+          "title": "解释 verification 的工作原理 - Grok",
+          "note": "grok.com"
+        },
+        {
+          "start": "15:26",
+          "end": "15:27",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[ARR May; Ada] MinorAgentBench - Online LaTeX Editor Overlea",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "15:27",
+          "end": "15:30",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "15:30",
+          "end": "15:31",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "15:31",
+          "end": "15:32",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "15:34",
+          "end": "15:39",
+          "cat": "admin",
+          "src": "macos",
+          "title": "uniqlo - Google Maps",
+          "note": "google.com"
+        },
+        {
+          "start": "15:40",
+          "end": "15:49",
+          "cat": "research",
+          "src": "macos",
+          "title": "NCAA一级男子篮球锦标赛 - 维基百科，自由的百科全书",
+          "note": "zh.wikipedia.org"
+        },
+        {
+          "start": "15:49",
+          "end": "15:51",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "15:51",
+          "end": "15:57",
+          "cat": "research",
+          "src": "macos",
+          "title": "NCAA一级男子篮球锦标赛 - 维基百科，自由的百科全书",
+          "note": "zh.wikipedia.org"
+        },
+        {
+          "start": "16:14",
+          "end": "16:20",
+          "cat": "research",
+          "src": "macos",
+          "title": "NCAA一级男子篮球锦标赛 - 维基百科，自由的百科全书",
+          "note": "zh.wikipedia.org"
+        },
+        {
+          "start": "16:20",
+          "end": "16:22",
+          "cat": "research",
+          "src": "macos",
+          "title": "WHALE: A Simple Recipe for Joint Harness-Weight Optimization",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "16:23",
+          "end": "16:24",
+          "cat": "research",
+          "src": "macos",
+          "title": "WHALE: A SIMPLE RECIPE FOR JOINT HARNESS-WEIGHT OPTIMIZATION",
+          "note": "openreview.net"
+        },
+        {
+          "start": "16:24",
+          "end": "16:27",
+          "cat": "personal",
+          "src": "macos",
+          "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "16:27",
+          "end": "16:46",
+          "cat": "personal",
+          "src": "macos",
+          "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "18:19",
+          "end": "18:39",
+          "cat": "personal",
+          "src": "macos",
+          "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "18:39",
+          "end": "18:42",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Outlook",
+          "note": "com.microsoft.Outlook"
+        },
+        {
+          "start": "18:42",
+          "end": "18:53",
+          "cat": "personal",
+          "src": "macos",
+          "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "19:06",
+          "end": "19:25",
+          "cat": "personal",
+          "src": "macos",
+          "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "19:27",
+          "end": "19:30",
+          "cat": "personal",
+          "src": "macos",
+          "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
+          "note": "youtube.com"
         }
       ],
-      "logged": 2,
-      "real": 2,
-      "deep": 2,
-      "ratio": 1.0,
+      "logged": 146,
+      "real": 44,
+      "deep": 44,
+      "ratio": 0.2984163945008716,
       "stats": {
-        "contextSwitches": 0,
+        "contextSwitches": 13,
         "tabsOpened": 0,
-        "longestFocus": "2m",
-        "justOneMoreThing": 0
+        "longestFocus": "25m",
+        "justOneMoreThing": 1
       }
     },
     {
@@ -127020,17 +127365,26 @@
       "weekend": false,
       "dateShort": "Tue, Dec 29",
       "dateLong": "Tuesday, December 29",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "10:15",
+      "dayEnd": "10:20",
+      "events": [
+        {
+          "start": "10:15",
+          "end": "10:20",
+          "cat": "writing",
+          "src": "local",
+          "title": "2026-12-28-dedicated-cryptanalysis-safeguards-for-gemini.md",
+          "note": "1 hit"
+        }
+      ],
+      "logged": 5,
+      "real": 5,
+      "deep": 5,
+      "ratio": 1.0,
       "stats": {
         "contextSwitches": 0,
         "tabsOpened": 0,
-        "longestFocus": "0m",
+        "longestFocus": "5m",
         "justOneMoreThing": 0
       }
     },
