@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-29T10:20:46+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-30T10:22:52+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -118191,202 +118191,202 @@
         "weekend": true
       },
       {
-        "key": "2026-12-28",
-        "dayNum": 28,
-        "dow": 1,
-        "weekend": false,
-        "dateShort": "Mon, Dec 28",
         "dateLong": "Monday, December 28",
-        "dayStart": "07:09",
+        "dateShort": "Mon, Dec 28",
         "dayEnd": "19:30",
+        "dayNum": 28,
+        "dayStart": "07:09",
+        "deep": 44,
+        "dow": 1,
         "events": [
           {
-            "start": "07:09",
+            "cat": "coding",
             "end": "07:12",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "07:09",
+            "title": "VSCode"
           },
           {
-            "start": "14:49",
+            "cat": "personal",
             "end": "15:09",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "CMU AI Agents 2026: 20. Reranking and Critic Models - YouTub",
-            "note": "youtube.com"
+            "start": "14:49",
+            "title": "CMU AI Agents 2026: 20. Reranking and Critic Models - YouTub"
           },
           {
-            "start": "15:13",
+            "cat": "coding",
             "end": "15:19",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "15:13",
+            "title": "codex"
           },
           {
-            "start": "15:20",
+            "cat": "research",
             "end": "15:25",
-            "cat": "research",
+            "note": "grok.com",
             "src": "macos",
-            "title": "解释 verification 的工作原理 - Grok",
-            "note": "grok.com"
+            "start": "15:20",
+            "title": "解释 verification 的工作原理 - Grok"
           },
           {
-            "start": "15:26",
+            "cat": "writing",
             "end": "15:27",
-            "cat": "writing",
+            "note": "overleaf.com",
             "src": "macos",
-            "title": "[ARR May; Ada] MinorAgentBench - Online LaTeX Editor Overlea",
-            "note": "overleaf.com"
+            "start": "15:26",
+            "title": "[ARR May; Ada] MinorAgentBench - Online LaTeX Editor Overlea"
           },
           {
-            "start": "15:27",
+            "cat": "writing",
             "end": "15:30",
-            "cat": "writing",
+            "note": "overleaf.com",
             "src": "macos",
-            "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf",
-            "note": "overleaf.com"
+            "start": "15:27",
+            "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf"
           },
           {
-            "start": "15:30",
+            "cat": "coding",
             "end": "15:31",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "15:30",
+            "title": "VSCode"
           },
           {
-            "start": "15:31",
-            "end": "15:32",
             "cat": "writing",
+            "end": "15:32",
+            "note": "overleaf.com",
             "src": "macos",
-            "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf",
-            "note": "overleaf.com"
+            "start": "15:31",
+            "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf"
           },
           {
-            "start": "15:34",
+            "cat": "admin",
             "end": "15:39",
-            "cat": "admin",
+            "note": "google.com",
             "src": "macos",
-            "title": "uniqlo - Google Maps",
-            "note": "google.com"
+            "start": "15:34",
+            "title": "uniqlo - Google Maps"
           },
           {
-            "start": "15:40",
+            "cat": "research",
             "end": "15:49",
-            "cat": "research",
+            "note": "zh.wikipedia.org",
             "src": "macos",
-            "title": "NCAA一级男子篮球锦标赛 - 维基百科，自由的百科全书",
-            "note": "zh.wikipedia.org"
+            "start": "15:40",
+            "title": "NCAA一级男子篮球锦标赛 - 维基百科，自由的百科全书"
           },
           {
-            "start": "15:49",
-            "end": "15:51",
             "cat": "coding",
+            "end": "15:51",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "15:49",
+            "title": "VSCode"
           },
           {
-            "start": "15:51",
+            "cat": "research",
             "end": "15:57",
-            "cat": "research",
+            "note": "zh.wikipedia.org",
             "src": "macos",
-            "title": "NCAA一级男子篮球锦标赛 - 维基百科，自由的百科全书",
-            "note": "zh.wikipedia.org"
+            "start": "15:51",
+            "title": "NCAA一级男子篮球锦标赛 - 维基百科，自由的百科全书"
           },
           {
-            "start": "16:14",
+            "cat": "research",
             "end": "16:20",
-            "cat": "research",
+            "note": "zh.wikipedia.org",
             "src": "macos",
-            "title": "NCAA一级男子篮球锦标赛 - 维基百科，自由的百科全书",
-            "note": "zh.wikipedia.org"
+            "start": "16:14",
+            "title": "NCAA一级男子篮球锦标赛 - 维基百科，自由的百科全书"
           },
           {
-            "start": "16:20",
+            "cat": "research",
             "end": "16:22",
-            "cat": "research",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "WHALE: A Simple Recipe for Joint Harness-Weight Optimization",
-            "note": "arxiv.org"
+            "start": "16:20",
+            "title": "WHALE: A Simple Recipe for Joint Harness-Weight Optimization"
           },
           {
-            "start": "16:23",
+            "cat": "research",
             "end": "16:24",
-            "cat": "research",
+            "note": "openreview.net",
             "src": "macos",
-            "title": "WHALE: A SIMPLE RECIPE FOR JOINT HARNESS-WEIGHT OPTIMIZATION",
-            "note": "openreview.net"
+            "start": "16:23",
+            "title": "WHALE: A SIMPLE RECIPE FOR JOINT HARNESS-WEIGHT OPTIMIZATION"
           },
           {
-            "start": "16:24",
+            "cat": "personal",
             "end": "16:27",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
-            "note": "youtube.com"
+            "start": "16:24",
+            "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube"
           },
           {
-            "start": "16:27",
+            "cat": "personal",
             "end": "16:46",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
-            "note": "youtube.com"
+            "start": "16:27",
+            "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube"
           },
           {
-            "start": "18:19",
+            "cat": "personal",
             "end": "18:39",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
-            "note": "youtube.com"
+            "start": "18:19",
+            "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube"
           },
           {
-            "start": "18:39",
-            "end": "18:42",
             "cat": "admin",
+            "end": "18:42",
+            "note": "com.microsoft.Outlook",
             "src": "macos",
-            "title": "Outlook",
-            "note": "com.microsoft.Outlook"
+            "start": "18:39",
+            "title": "Outlook"
           },
           {
-            "start": "18:42",
+            "cat": "personal",
             "end": "18:53",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
-            "note": "youtube.com"
+            "start": "18:42",
+            "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube"
           },
           {
-            "start": "19:06",
+            "cat": "personal",
             "end": "19:25",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
-            "note": "youtube.com"
+            "start": "19:06",
+            "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube"
           },
           {
-            "start": "19:27",
-            "end": "19:30",
             "cat": "personal",
+            "end": "19:30",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
-            "note": "youtube.com"
+            "start": "19:27",
+            "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube"
           }
         ],
+        "key": "2026-12-28",
         "logged": 146,
-        "real": 44,
-        "deep": 44,
         "ratio": 0.2984163945008716,
+        "real": 44,
         "stats": {
           "contextSwitches": 13,
-          "tabsOpened": 0,
+          "justOneMoreThing": 1,
           "longestFocus": "25m",
-          "justOneMoreThing": 1
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
         "key": "2026-12-29",
@@ -118395,27 +118395,459 @@
         "weekend": false,
         "dateShort": "Tue, Dec 29",
         "dateLong": "Tuesday, December 29",
-        "dayStart": "10:15",
-        "dayEnd": "10:20",
+        "dayStart": "10:21",
+        "dayEnd": "20:48",
         "events": [
           {
-            "start": "10:15",
-            "end": "10:20",
-            "cat": "writing",
-            "src": "local",
-            "title": "2026-12-28-dedicated-cryptanalysis-safeguards-for-gemini.md",
-            "note": "1 hit"
+            "start": "10:21",
+            "end": "10:22",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Post | LinkedIn",
+            "note": "linkedin.com"
+          },
+          {
+            "start": "10:23",
+            "end": "10:25",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Feed | LinkedIn",
+            "note": "linkedin.com"
+          },
+          {
+            "start": "10:26",
+            "end": "10:30",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Feed | LinkedIn",
+            "note": "linkedin.com"
+          },
+          {
+            "start": "10:31",
+            "end": "10:36",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,716) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "10:36",
+            "end": "10:45",
+            "cat": "research",
+            "src": "macos",
+            "title": "COS 597C AI Agents · Princeton University",
+            "note": "princeton-nlp.github.io"
+          },
+          {
+            "start": "10:45",
+            "end": "10:52",
+            "cat": "research",
+            "src": "macos",
+            "title": "‪Karthik Narasimhan‬ - ‪Google Scholar‬",
+            "note": "scholar.google.com"
+          },
+          {
+            "start": "10:57",
+            "end": "11:03",
+            "cat": "personal",
+            "src": "macos",
+            "title": "主页 / X",
+            "note": "x.com"
+          },
+          {
+            "start": "11:04",
+            "end": "11:14",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+            "note": "sport.mq.edu.au"
+          },
+          {
+            "start": "11:14",
+            "end": "11:16",
+            "cat": "personal",
+            "src": "macos",
+            "title": "X 上的 Yann LeCun：“For people who said that I claimed to never",
+            "note": "x.com"
+          },
+          {
+            "start": "11:20",
+            "end": "11:26",
+            "cat": "personal",
+            "src": "macos",
+            "title": "主页 / X",
+            "note": "x.com"
+          },
+          {
+            "start": "11:27",
+            "end": "11:46",
+            "cat": "research",
+            "src": "macos",
+            "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
+            "note": "journals.sagepub.com"
+          },
+          {
+            "start": "11:49",
+            "end": "11:55",
+            "cat": "research",
+            "src": "macos",
+            "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
+            "note": "journals.sagepub.com"
+          },
+          {
+            "start": "11:57",
+            "end": "12:02",
+            "cat": "research",
+            "src": "macos",
+            "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
+            "note": "journals.sagepub.com"
+          },
+          {
+            "start": "12:05",
+            "end": "12:10",
+            "cat": "research",
+            "src": "macos",
+            "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
+            "note": "journals.sagepub.com"
+          },
+          {
+            "start": "12:12",
+            "end": "12:14",
+            "cat": "research",
+            "src": "macos",
+            "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
+            "note": "journals.sagepub.com"
+          },
+          {
+            "start": "13:41",
+            "end": "13:44",
+            "cat": "research",
+            "src": "macos",
+            "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
+            "note": "journals.sagepub.com"
+          },
+          {
+            "start": "14:20",
+            "end": "14:27",
+            "cat": "personal",
+            "src": "macos",
+            "title": "X 上的 紫云：“ARR 居然禁止本科生和硕士生做 reviewer 了么，看起来 review quality 要提高",
+            "note": "x.com"
+          },
+          {
+            "start": "14:28",
+            "end": "14:32",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Search | LinkedIn",
+            "note": "linkedin.com"
+          },
+          {
+            "start": "14:33",
+            "end": "14:34",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+            "note": "sport.mq.edu.au"
+          },
+          {
+            "start": "14:34",
+            "end": "14:44",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,716) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "14:44",
+            "end": "14:46",
+            "cat": "personal",
+            "src": "macos",
+            "title": "這笑話後勁好強! 居然連大S都笑歪了! 【康熙來了 #shorts 】 - YouTube",
+            "note": "youtube.com"
+          },
+          {
+            "start": "14:47",
+            "end": "14:49",
+            "cat": "personal",
+            "src": "macos",
+            "title": "测测女儿中文多烂 别笑 Testing How Bad My Daughter’s Chinese Is — Try N",
+            "note": "youtube.com"
+          },
+          {
+            "start": "14:49",
+            "end": "14:53",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Google Translate",
+            "note": "translate.google.com"
+          },
+          {
+            "start": "14:53",
+            "end": "14:59",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Google Translate",
+            "note": "translate.google.com"
+          },
+          {
+            "start": "15:01",
+            "end": "15:03",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Google Translate",
+            "note": "translate.google.com"
+          },
+          {
+            "start": "15:03",
+            "end": "15:05",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "15:05",
+            "end": "15:28",
+            "cat": "admin",
+            "src": "macos",
+            "title": "notes.docx",
+            "note": "mqoutlook-my.sharepoint.com"
+          },
+          {
+            "start": "15:34",
+            "end": "15:43",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Google Translate",
+            "note": "translate.google.com"
+          },
+          {
+            "start": "15:43",
+            "end": "15:45",
+            "cat": "research",
+            "src": "macos",
+            "title": "2027 Conference",
+            "note": "icml.cc"
+          },
+          {
+            "start": "15:45",
+            "end": "15:49",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Anita's Theatre | On Sale Now - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "15:49",
+            "end": "15:51",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "15:51",
+            "end": "15:59",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Anita's Theatre | On Sale Now - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "16:01",
+            "end": "16:10",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Anita's Theatre | On Sale Now - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "16:10",
+            "end": "16:12",
+            "cat": "research",
+            "src": "macos",
+            "title": "Venues | OpenReview",
+            "note": "openreview.net"
+          },
+          {
+            "start": "16:20",
+            "end": "16:21",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,716) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "16:22",
+            "end": "16:42",
+            "cat": "personal",
+            "src": "macos",
+            "title": "主页 / X",
+            "note": "x.com"
+          },
+          {
+            "start": "16:45",
+            "end": "16:46",
+            "cat": "personal",
+            "src": "macos",
+            "title": "主页 / X",
+            "note": "x.com"
+          },
+          {
+            "start": "16:46",
+            "end": "16:48",
+            "cat": "admin",
+            "src": "macos",
+            "title": "slackmacgap",
+            "note": "com.tinyspeck.slackmacgap"
+          },
+          {
+            "start": "16:48",
+            "end": "17:01",
+            "cat": "personal",
+            "src": "macos",
+            "title": "主页 / X",
+            "note": "x.com"
+          },
+          {
+            "start": "17:01",
+            "end": "17:02",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "17:03",
+            "end": "17:12",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "17:14",
+            "end": "17:16",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Claude",
+            "note": "claude.ai"
+          },
+          {
+            "start": "17:16",
+            "end": "17:18",
+            "cat": "research",
+            "src": "macos",
+            "title": "ChatGPT Space",
+            "note": "chatgpt.com"
+          },
+          {
+            "start": "17:18",
+            "end": "18:42",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "18:46",
+            "end": "18:48",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Human Validation 打分工具 — sample_100.csv",
+            "note": "file:///Users/ada/Documents/MQ/repo/agen"
+          },
+          {
+            "start": "18:52",
+            "end": "18:53",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Human Validation 打分工具 — sample_100.csv",
+            "note": "file:///Users/ada/Documents/MQ/repo/agen"
+          },
+          {
+            "start": "18:55",
+            "end": "18:56",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Human Validation 打分工具 — sample_100.csv",
+            "note": "file:///Users/ada/Documents/MQ/repo/agen"
+          },
+          {
+            "start": "19:02",
+            "end": "19:24",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Human Validation 打分工具 — sample_100.csv",
+            "note": "file:///Users/ada/Documents/MQ/repo/agen"
+          },
+          {
+            "start": "19:30",
+            "end": "19:32",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Human Validation 打分工具 — sample_100.csv",
+            "note": "file:///Users/ada/Documents/MQ/repo/agen"
+          },
+          {
+            "start": "19:37",
+            "end": "20:02",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Human Validation 打分工具 — sample_100.csv",
+            "note": "file:///Users/ada/Documents/MQ/repo/agen"
+          },
+          {
+            "start": "20:02",
+            "end": "20:04",
+            "cat": "research",
+            "src": "macos",
+            "title": "OpenThoughts-Agent: Data Recipes for Agentic Models",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "20:05",
+            "end": "20:10",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "20:10",
+            "end": "20:25",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "20:27",
+            "end": "20:33",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "20:34",
+            "end": "20:48",
+            "cat": "coding",
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
           }
         ],
-        "logged": 5,
-        "real": 5,
-        "deep": 5,
-        "ratio": 1.0,
+        "logged": 418,
+        "real": 254,
+        "deep": 254,
+        "ratio": 0.6070011239486014,
         "stats": {
-          "contextSwitches": 0,
+          "contextSwitches": 25,
           "tabsOpened": 0,
-          "longestFocus": "5m",
-          "justOneMoreThing": 0
+          "longestFocus": "3h 11m",
+          "justOneMoreThing": 1
         }
       },
       {
@@ -127161,202 +127593,202 @@
       "weekend": true
     },
     {
-      "key": "2026-12-28",
-      "dayNum": 28,
-      "dow": 1,
-      "weekend": false,
-      "dateShort": "Mon, Dec 28",
       "dateLong": "Monday, December 28",
-      "dayStart": "07:09",
+      "dateShort": "Mon, Dec 28",
       "dayEnd": "19:30",
+      "dayNum": 28,
+      "dayStart": "07:09",
+      "deep": 44,
+      "dow": 1,
       "events": [
         {
-          "start": "07:09",
+          "cat": "coding",
           "end": "07:12",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "07:09",
+          "title": "VSCode"
         },
         {
-          "start": "14:49",
+          "cat": "personal",
           "end": "15:09",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "CMU AI Agents 2026: 20. Reranking and Critic Models - YouTub",
-          "note": "youtube.com"
+          "start": "14:49",
+          "title": "CMU AI Agents 2026: 20. Reranking and Critic Models - YouTub"
         },
         {
-          "start": "15:13",
+          "cat": "coding",
           "end": "15:19",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "15:13",
+          "title": "codex"
         },
         {
-          "start": "15:20",
+          "cat": "research",
           "end": "15:25",
-          "cat": "research",
+          "note": "grok.com",
           "src": "macos",
-          "title": "解释 verification 的工作原理 - Grok",
-          "note": "grok.com"
+          "start": "15:20",
+          "title": "解释 verification 的工作原理 - Grok"
         },
         {
-          "start": "15:26",
+          "cat": "writing",
           "end": "15:27",
-          "cat": "writing",
+          "note": "overleaf.com",
           "src": "macos",
-          "title": "[ARR May; Ada] MinorAgentBench - Online LaTeX Editor Overlea",
-          "note": "overleaf.com"
+          "start": "15:26",
+          "title": "[ARR May; Ada] MinorAgentBench - Online LaTeX Editor Overlea"
         },
         {
-          "start": "15:27",
+          "cat": "writing",
           "end": "15:30",
-          "cat": "writing",
+          "note": "overleaf.com",
           "src": "macos",
-          "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf",
-          "note": "overleaf.com"
+          "start": "15:27",
+          "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf"
         },
         {
-          "start": "15:30",
+          "cat": "coding",
           "end": "15:31",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "15:30",
+          "title": "VSCode"
         },
         {
-          "start": "15:31",
-          "end": "15:32",
           "cat": "writing",
+          "end": "15:32",
+          "note": "overleaf.com",
           "src": "macos",
-          "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf",
-          "note": "overleaf.com"
+          "start": "15:31",
+          "title": "[ARR OCT; Ada] - Online LaTeX Editor Overleaf"
         },
         {
-          "start": "15:34",
+          "cat": "admin",
           "end": "15:39",
-          "cat": "admin",
+          "note": "google.com",
           "src": "macos",
-          "title": "uniqlo - Google Maps",
-          "note": "google.com"
+          "start": "15:34",
+          "title": "uniqlo - Google Maps"
         },
         {
-          "start": "15:40",
+          "cat": "research",
           "end": "15:49",
-          "cat": "research",
+          "note": "zh.wikipedia.org",
           "src": "macos",
-          "title": "NCAA一级男子篮球锦标赛 - 维基百科，自由的百科全书",
-          "note": "zh.wikipedia.org"
+          "start": "15:40",
+          "title": "NCAA一级男子篮球锦标赛 - 维基百科，自由的百科全书"
         },
         {
-          "start": "15:49",
-          "end": "15:51",
           "cat": "coding",
+          "end": "15:51",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "15:49",
+          "title": "VSCode"
         },
         {
-          "start": "15:51",
+          "cat": "research",
           "end": "15:57",
-          "cat": "research",
+          "note": "zh.wikipedia.org",
           "src": "macos",
-          "title": "NCAA一级男子篮球锦标赛 - 维基百科，自由的百科全书",
-          "note": "zh.wikipedia.org"
+          "start": "15:51",
+          "title": "NCAA一级男子篮球锦标赛 - 维基百科，自由的百科全书"
         },
         {
-          "start": "16:14",
+          "cat": "research",
           "end": "16:20",
-          "cat": "research",
+          "note": "zh.wikipedia.org",
           "src": "macos",
-          "title": "NCAA一级男子篮球锦标赛 - 维基百科，自由的百科全书",
-          "note": "zh.wikipedia.org"
+          "start": "16:14",
+          "title": "NCAA一级男子篮球锦标赛 - 维基百科，自由的百科全书"
         },
         {
-          "start": "16:20",
+          "cat": "research",
           "end": "16:22",
-          "cat": "research",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "WHALE: A Simple Recipe for Joint Harness-Weight Optimization",
-          "note": "arxiv.org"
+          "start": "16:20",
+          "title": "WHALE: A Simple Recipe for Joint Harness-Weight Optimization"
         },
         {
-          "start": "16:23",
+          "cat": "research",
           "end": "16:24",
-          "cat": "research",
+          "note": "openreview.net",
           "src": "macos",
-          "title": "WHALE: A SIMPLE RECIPE FOR JOINT HARNESS-WEIGHT OPTIMIZATION",
-          "note": "openreview.net"
+          "start": "16:23",
+          "title": "WHALE: A SIMPLE RECIPE FOR JOINT HARNESS-WEIGHT OPTIMIZATION"
         },
         {
-          "start": "16:24",
+          "cat": "personal",
           "end": "16:27",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
-          "note": "youtube.com"
+          "start": "16:24",
+          "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube"
         },
         {
-          "start": "16:27",
+          "cat": "personal",
           "end": "16:46",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
-          "note": "youtube.com"
+          "start": "16:27",
+          "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube"
         },
         {
-          "start": "18:19",
+          "cat": "personal",
           "end": "18:39",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
-          "note": "youtube.com"
+          "start": "18:19",
+          "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube"
         },
         {
-          "start": "18:39",
-          "end": "18:42",
           "cat": "admin",
+          "end": "18:42",
+          "note": "com.microsoft.Outlook",
           "src": "macos",
-          "title": "Outlook",
-          "note": "com.microsoft.Outlook"
+          "start": "18:39",
+          "title": "Outlook"
         },
         {
-          "start": "18:42",
+          "cat": "personal",
           "end": "18:53",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
-          "note": "youtube.com"
+          "start": "18:42",
+          "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube"
         },
         {
-          "start": "19:06",
+          "cat": "personal",
           "end": "19:25",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
-          "note": "youtube.com"
+          "start": "19:06",
+          "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube"
         },
         {
-          "start": "19:27",
-          "end": "19:30",
           "cat": "personal",
+          "end": "19:30",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube",
-          "note": "youtube.com"
+          "start": "19:27",
+          "title": "CMU AI Agents 2026: 21. Search and Planning - YouTube"
         }
       ],
+      "key": "2026-12-28",
       "logged": 146,
-      "real": 44,
-      "deep": 44,
       "ratio": 0.2984163945008716,
+      "real": 44,
       "stats": {
         "contextSwitches": 13,
-        "tabsOpened": 0,
+        "justOneMoreThing": 1,
         "longestFocus": "25m",
-        "justOneMoreThing": 1
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
       "key": "2026-12-29",
@@ -127365,27 +127797,459 @@
       "weekend": false,
       "dateShort": "Tue, Dec 29",
       "dateLong": "Tuesday, December 29",
-      "dayStart": "10:15",
-      "dayEnd": "10:20",
+      "dayStart": "10:21",
+      "dayEnd": "20:48",
       "events": [
         {
-          "start": "10:15",
-          "end": "10:20",
-          "cat": "writing",
-          "src": "local",
-          "title": "2026-12-28-dedicated-cryptanalysis-safeguards-for-gemini.md",
-          "note": "1 hit"
+          "start": "10:21",
+          "end": "10:22",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Post | LinkedIn",
+          "note": "linkedin.com"
+        },
+        {
+          "start": "10:23",
+          "end": "10:25",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Feed | LinkedIn",
+          "note": "linkedin.com"
+        },
+        {
+          "start": "10:26",
+          "end": "10:30",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Feed | LinkedIn",
+          "note": "linkedin.com"
+        },
+        {
+          "start": "10:31",
+          "end": "10:36",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,716) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "10:36",
+          "end": "10:45",
+          "cat": "research",
+          "src": "macos",
+          "title": "COS 597C AI Agents · Princeton University",
+          "note": "princeton-nlp.github.io"
+        },
+        {
+          "start": "10:45",
+          "end": "10:52",
+          "cat": "research",
+          "src": "macos",
+          "title": "‪Karthik Narasimhan‬ - ‪Google Scholar‬",
+          "note": "scholar.google.com"
+        },
+        {
+          "start": "10:57",
+          "end": "11:03",
+          "cat": "personal",
+          "src": "macos",
+          "title": "主页 / X",
+          "note": "x.com"
+        },
+        {
+          "start": "11:04",
+          "end": "11:14",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+          "note": "sport.mq.edu.au"
+        },
+        {
+          "start": "11:14",
+          "end": "11:16",
+          "cat": "personal",
+          "src": "macos",
+          "title": "X 上的 Yann LeCun：“For people who said that I claimed to never",
+          "note": "x.com"
+        },
+        {
+          "start": "11:20",
+          "end": "11:26",
+          "cat": "personal",
+          "src": "macos",
+          "title": "主页 / X",
+          "note": "x.com"
+        },
+        {
+          "start": "11:27",
+          "end": "11:46",
+          "cat": "research",
+          "src": "macos",
+          "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
+          "note": "journals.sagepub.com"
+        },
+        {
+          "start": "11:49",
+          "end": "11:55",
+          "cat": "research",
+          "src": "macos",
+          "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
+          "note": "journals.sagepub.com"
+        },
+        {
+          "start": "11:57",
+          "end": "12:02",
+          "cat": "research",
+          "src": "macos",
+          "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
+          "note": "journals.sagepub.com"
+        },
+        {
+          "start": "12:05",
+          "end": "12:10",
+          "cat": "research",
+          "src": "macos",
+          "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
+          "note": "journals.sagepub.com"
+        },
+        {
+          "start": "12:12",
+          "end": "12:14",
+          "cat": "research",
+          "src": "macos",
+          "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
+          "note": "journals.sagepub.com"
+        },
+        {
+          "start": "13:41",
+          "end": "13:44",
+          "cat": "research",
+          "src": "macos",
+          "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
+          "note": "journals.sagepub.com"
+        },
+        {
+          "start": "14:20",
+          "end": "14:27",
+          "cat": "personal",
+          "src": "macos",
+          "title": "X 上的 紫云：“ARR 居然禁止本科生和硕士生做 reviewer 了么，看起来 review quality 要提高",
+          "note": "x.com"
+        },
+        {
+          "start": "14:28",
+          "end": "14:32",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Search | LinkedIn",
+          "note": "linkedin.com"
+        },
+        {
+          "start": "14:33",
+          "end": "14:34",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+          "note": "sport.mq.edu.au"
+        },
+        {
+          "start": "14:34",
+          "end": "14:44",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,716) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "14:44",
+          "end": "14:46",
+          "cat": "personal",
+          "src": "macos",
+          "title": "這笑話後勁好強! 居然連大S都笑歪了! 【康熙來了 #shorts 】 - YouTube",
+          "note": "youtube.com"
+        },
+        {
+          "start": "14:47",
+          "end": "14:49",
+          "cat": "personal",
+          "src": "macos",
+          "title": "测测女儿中文多烂 别笑 Testing How Bad My Daughter’s Chinese Is — Try N",
+          "note": "youtube.com"
+        },
+        {
+          "start": "14:49",
+          "end": "14:53",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Google Translate",
+          "note": "translate.google.com"
+        },
+        {
+          "start": "14:53",
+          "end": "14:59",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Google Translate",
+          "note": "translate.google.com"
+        },
+        {
+          "start": "15:01",
+          "end": "15:03",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Google Translate",
+          "note": "translate.google.com"
+        },
+        {
+          "start": "15:03",
+          "end": "15:05",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "15:05",
+          "end": "15:28",
+          "cat": "admin",
+          "src": "macos",
+          "title": "notes.docx",
+          "note": "mqoutlook-my.sharepoint.com"
+        },
+        {
+          "start": "15:34",
+          "end": "15:43",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Google Translate",
+          "note": "translate.google.com"
+        },
+        {
+          "start": "15:43",
+          "end": "15:45",
+          "cat": "research",
+          "src": "macos",
+          "title": "2027 Conference",
+          "note": "icml.cc"
+        },
+        {
+          "start": "15:45",
+          "end": "15:49",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Anita's Theatre | On Sale Now - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "15:49",
+          "end": "15:51",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "15:51",
+          "end": "15:59",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Anita's Theatre | On Sale Now - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "16:01",
+          "end": "16:10",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Anita's Theatre | On Sale Now - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "16:10",
+          "end": "16:12",
+          "cat": "research",
+          "src": "macos",
+          "title": "Venues | OpenReview",
+          "note": "openreview.net"
+        },
+        {
+          "start": "16:20",
+          "end": "16:21",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,716) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "16:22",
+          "end": "16:42",
+          "cat": "personal",
+          "src": "macos",
+          "title": "主页 / X",
+          "note": "x.com"
+        },
+        {
+          "start": "16:45",
+          "end": "16:46",
+          "cat": "personal",
+          "src": "macos",
+          "title": "主页 / X",
+          "note": "x.com"
+        },
+        {
+          "start": "16:46",
+          "end": "16:48",
+          "cat": "admin",
+          "src": "macos",
+          "title": "slackmacgap",
+          "note": "com.tinyspeck.slackmacgap"
+        },
+        {
+          "start": "16:48",
+          "end": "17:01",
+          "cat": "personal",
+          "src": "macos",
+          "title": "主页 / X",
+          "note": "x.com"
+        },
+        {
+          "start": "17:01",
+          "end": "17:02",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "17:03",
+          "end": "17:12",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "17:14",
+          "end": "17:16",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Claude",
+          "note": "claude.ai"
+        },
+        {
+          "start": "17:16",
+          "end": "17:18",
+          "cat": "research",
+          "src": "macos",
+          "title": "ChatGPT Space",
+          "note": "chatgpt.com"
+        },
+        {
+          "start": "17:18",
+          "end": "18:42",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "18:46",
+          "end": "18:48",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Human Validation 打分工具 — sample_100.csv",
+          "note": "file:///Users/ada/Documents/MQ/repo/agen"
+        },
+        {
+          "start": "18:52",
+          "end": "18:53",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Human Validation 打分工具 — sample_100.csv",
+          "note": "file:///Users/ada/Documents/MQ/repo/agen"
+        },
+        {
+          "start": "18:55",
+          "end": "18:56",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Human Validation 打分工具 — sample_100.csv",
+          "note": "file:///Users/ada/Documents/MQ/repo/agen"
+        },
+        {
+          "start": "19:02",
+          "end": "19:24",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Human Validation 打分工具 — sample_100.csv",
+          "note": "file:///Users/ada/Documents/MQ/repo/agen"
+        },
+        {
+          "start": "19:30",
+          "end": "19:32",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Human Validation 打分工具 — sample_100.csv",
+          "note": "file:///Users/ada/Documents/MQ/repo/agen"
+        },
+        {
+          "start": "19:37",
+          "end": "20:02",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Human Validation 打分工具 — sample_100.csv",
+          "note": "file:///Users/ada/Documents/MQ/repo/agen"
+        },
+        {
+          "start": "20:02",
+          "end": "20:04",
+          "cat": "research",
+          "src": "macos",
+          "title": "OpenThoughts-Agent: Data Recipes for Agentic Models",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "20:05",
+          "end": "20:10",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "20:10",
+          "end": "20:25",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "20:27",
+          "end": "20:33",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "20:34",
+          "end": "20:48",
+          "cat": "coding",
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
         }
       ],
-      "logged": 5,
-      "real": 5,
-      "deep": 5,
-      "ratio": 1.0,
+      "logged": 418,
+      "real": 254,
+      "deep": 254,
+      "ratio": 0.6070011239486014,
       "stats": {
-        "contextSwitches": 0,
+        "contextSwitches": 25,
         "tabsOpened": 0,
-        "longestFocus": "5m",
-        "justOneMoreThing": 0
+        "longestFocus": "3h 11m",
+        "justOneMoreThing": 1
       }
     },
     {
