@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-30T10:22:52+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2026-12-31T10:20:44+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -118389,466 +118389,466 @@
         "weekend": false
       },
       {
-        "key": "2026-12-29",
-        "dayNum": 29,
-        "dow": 2,
-        "weekend": false,
-        "dateShort": "Tue, Dec 29",
         "dateLong": "Tuesday, December 29",
-        "dayStart": "10:21",
+        "dateShort": "Tue, Dec 29",
         "dayEnd": "20:48",
+        "dayNum": 29,
+        "dayStart": "10:21",
+        "deep": 254,
+        "dow": 2,
         "events": [
           {
-            "start": "10:21",
+            "cat": "admin",
             "end": "10:22",
-            "cat": "admin",
+            "note": "linkedin.com",
             "src": "macos",
-            "title": "Post | LinkedIn",
-            "note": "linkedin.com"
+            "start": "10:21",
+            "title": "Post | LinkedIn"
           },
           {
-            "start": "10:23",
+            "cat": "admin",
             "end": "10:25",
-            "cat": "admin",
+            "note": "linkedin.com",
             "src": "macos",
-            "title": "Feed | LinkedIn",
-            "note": "linkedin.com"
+            "start": "10:23",
+            "title": "Feed | LinkedIn"
           },
           {
-            "start": "10:26",
+            "cat": "admin",
             "end": "10:30",
-            "cat": "admin",
+            "note": "linkedin.com",
             "src": "macos",
-            "title": "Feed | LinkedIn",
-            "note": "linkedin.com"
+            "start": "10:26",
+            "title": "Feed | LinkedIn"
           },
           {
-            "start": "10:31",
+            "cat": "admin",
             "end": "10:36",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,716) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "10:31",
+            "title": "Inbox (3,716) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "10:36",
+            "cat": "research",
             "end": "10:45",
-            "cat": "research",
+            "note": "princeton-nlp.github.io",
             "src": "macos",
-            "title": "COS 597C AI Agents · Princeton University",
-            "note": "princeton-nlp.github.io"
+            "start": "10:36",
+            "title": "COS 597C AI Agents · Princeton University"
           },
           {
-            "start": "10:45",
+            "cat": "research",
             "end": "10:52",
-            "cat": "research",
+            "note": "scholar.google.com",
             "src": "macos",
-            "title": "‪Karthik Narasimhan‬ - ‪Google Scholar‬",
-            "note": "scholar.google.com"
+            "start": "10:45",
+            "title": "‪Karthik Narasimhan‬ - ‪Google Scholar‬"
           },
           {
-            "start": "10:57",
+            "cat": "personal",
             "end": "11:03",
-            "cat": "personal",
+            "note": "x.com",
             "src": "macos",
-            "title": "主页 / X",
-            "note": "x.com"
+            "start": "10:57",
+            "title": "主页 / X"
           },
           {
-            "start": "11:04",
+            "cat": "admin",
             "end": "11:14",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-            "note": "sport.mq.edu.au"
+            "start": "11:04",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
           },
           {
-            "start": "11:14",
+            "cat": "personal",
             "end": "11:16",
-            "cat": "personal",
+            "note": "x.com",
             "src": "macos",
-            "title": "X 上的 Yann LeCun：“For people who said that I claimed to never",
-            "note": "x.com"
+            "start": "11:14",
+            "title": "X 上的 Yann LeCun：“For people who said that I claimed to never"
           },
           {
-            "start": "11:20",
+            "cat": "personal",
             "end": "11:26",
-            "cat": "personal",
+            "note": "x.com",
             "src": "macos",
-            "title": "主页 / X",
-            "note": "x.com"
+            "start": "11:20",
+            "title": "主页 / X"
           },
           {
-            "start": "11:27",
+            "cat": "research",
             "end": "11:46",
-            "cat": "research",
+            "note": "journals.sagepub.com",
             "src": "macos",
-            "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
-            "note": "journals.sagepub.com"
+            "start": "11:27",
+            "title": "Trust in Automation: Designing for Appropriate Reliance - Jo"
           },
           {
-            "start": "11:49",
+            "cat": "research",
             "end": "11:55",
-            "cat": "research",
+            "note": "journals.sagepub.com",
             "src": "macos",
-            "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
-            "note": "journals.sagepub.com"
+            "start": "11:49",
+            "title": "Trust in Automation: Designing for Appropriate Reliance - Jo"
           },
           {
-            "start": "11:57",
+            "cat": "research",
             "end": "12:02",
-            "cat": "research",
+            "note": "journals.sagepub.com",
             "src": "macos",
-            "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
-            "note": "journals.sagepub.com"
+            "start": "11:57",
+            "title": "Trust in Automation: Designing for Appropriate Reliance - Jo"
           },
           {
-            "start": "12:05",
+            "cat": "research",
             "end": "12:10",
-            "cat": "research",
+            "note": "journals.sagepub.com",
             "src": "macos",
-            "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
-            "note": "journals.sagepub.com"
+            "start": "12:05",
+            "title": "Trust in Automation: Designing for Appropriate Reliance - Jo"
           },
           {
-            "start": "12:12",
+            "cat": "research",
             "end": "12:14",
-            "cat": "research",
+            "note": "journals.sagepub.com",
             "src": "macos",
-            "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
-            "note": "journals.sagepub.com"
+            "start": "12:12",
+            "title": "Trust in Automation: Designing for Appropriate Reliance - Jo"
           },
           {
-            "start": "13:41",
+            "cat": "research",
             "end": "13:44",
-            "cat": "research",
+            "note": "journals.sagepub.com",
             "src": "macos",
-            "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
-            "note": "journals.sagepub.com"
+            "start": "13:41",
+            "title": "Trust in Automation: Designing for Appropriate Reliance - Jo"
           },
           {
-            "start": "14:20",
+            "cat": "personal",
             "end": "14:27",
-            "cat": "personal",
+            "note": "x.com",
             "src": "macos",
-            "title": "X 上的 紫云：“ARR 居然禁止本科生和硕士生做 reviewer 了么，看起来 review quality 要提高",
-            "note": "x.com"
+            "start": "14:20",
+            "title": "X 上的 紫云：“ARR 居然禁止本科生和硕士生做 reviewer 了么，看起来 review quality 要提高"
           },
           {
-            "start": "14:28",
+            "cat": "admin",
             "end": "14:32",
-            "cat": "admin",
+            "note": "linkedin.com",
             "src": "macos",
-            "title": "Search | LinkedIn",
-            "note": "linkedin.com"
+            "start": "14:28",
+            "title": "Search | LinkedIn"
           },
           {
-            "start": "14:33",
+            "cat": "admin",
             "end": "14:34",
-            "cat": "admin",
+            "note": "sport.mq.edu.au",
             "src": "macos",
-            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-            "note": "sport.mq.edu.au"
+            "start": "14:33",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
           },
           {
-            "start": "14:34",
+            "cat": "admin",
             "end": "14:44",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,716) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "14:34",
+            "title": "Inbox (3,716) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "14:44",
+            "cat": "personal",
             "end": "14:46",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "這笑話後勁好強! 居然連大S都笑歪了! 【康熙來了 #shorts 】 - YouTube",
-            "note": "youtube.com"
+            "start": "14:44",
+            "title": "這笑話後勁好強! 居然連大S都笑歪了! 【康熙來了 #shorts 】 - YouTube"
           },
           {
-            "start": "14:47",
+            "cat": "personal",
             "end": "14:49",
-            "cat": "personal",
+            "note": "youtube.com",
             "src": "macos",
-            "title": "测测女儿中文多烂 别笑 Testing How Bad My Daughter’s Chinese Is — Try N",
-            "note": "youtube.com"
+            "start": "14:47",
+            "title": "测测女儿中文多烂 别笑 Testing How Bad My Daughter’s Chinese Is — Try N"
           },
           {
-            "start": "14:49",
+            "cat": "admin",
             "end": "14:53",
-            "cat": "admin",
+            "note": "translate.google.com",
             "src": "macos",
-            "title": "Google Translate",
-            "note": "translate.google.com"
+            "start": "14:49",
+            "title": "Google Translate"
           },
           {
-            "start": "14:53",
+            "cat": "admin",
             "end": "14:59",
-            "cat": "admin",
+            "note": "translate.google.com",
             "src": "macos",
-            "title": "Google Translate",
-            "note": "translate.google.com"
+            "start": "14:53",
+            "title": "Google Translate"
           },
           {
-            "start": "15:01",
+            "cat": "admin",
             "end": "15:03",
-            "cat": "admin",
+            "note": "translate.google.com",
             "src": "macos",
-            "title": "Google Translate",
-            "note": "translate.google.com"
+            "start": "15:01",
+            "title": "Google Translate"
           },
           {
-            "start": "15:03",
+            "cat": "coding",
             "end": "15:05",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "15:03",
+            "title": "codex"
           },
           {
-            "start": "15:05",
+            "cat": "admin",
             "end": "15:28",
-            "cat": "admin",
+            "note": "mqoutlook-my.sharepoint.com",
             "src": "macos",
-            "title": "notes.docx",
-            "note": "mqoutlook-my.sharepoint.com"
+            "start": "15:05",
+            "title": "notes.docx"
           },
           {
-            "start": "15:34",
+            "cat": "admin",
             "end": "15:43",
-            "cat": "admin",
+            "note": "translate.google.com",
             "src": "macos",
-            "title": "Google Translate",
-            "note": "translate.google.com"
+            "start": "15:34",
+            "title": "Google Translate"
           },
           {
-            "start": "15:43",
+            "cat": "research",
             "end": "15:45",
-            "cat": "research",
+            "note": "icml.cc",
             "src": "macos",
-            "title": "2027 Conference",
-            "note": "icml.cc"
+            "start": "15:43",
+            "title": "2027 Conference"
           },
           {
-            "start": "15:45",
+            "cat": "admin",
             "end": "15:49",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Anita's Theatre | On Sale Now - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "15:45",
+            "title": "Anita's Theatre | On Sale Now - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "15:49",
+            "cat": "coding",
             "end": "15:51",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "15:49",
+            "title": "codex"
           },
           {
-            "start": "15:51",
+            "cat": "admin",
             "end": "15:59",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Anita's Theatre | On Sale Now - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "15:51",
+            "title": "Anita's Theatre | On Sale Now - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "16:01",
+            "cat": "admin",
             "end": "16:10",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Anita's Theatre | On Sale Now - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "16:01",
+            "title": "Anita's Theatre | On Sale Now - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "16:10",
+            "cat": "research",
             "end": "16:12",
-            "cat": "research",
+            "note": "openreview.net",
             "src": "macos",
-            "title": "Venues | OpenReview",
-            "note": "openreview.net"
+            "start": "16:10",
+            "title": "Venues | OpenReview"
           },
           {
-            "start": "16:20",
+            "cat": "admin",
             "end": "16:21",
-            "cat": "admin",
+            "note": "mail.google.com",
             "src": "macos",
-            "title": "Inbox (3,716) - ada.ren.cn@gmail.com - Gmail",
-            "note": "mail.google.com"
+            "start": "16:20",
+            "title": "Inbox (3,716) - ada.ren.cn@gmail.com - Gmail"
           },
           {
-            "start": "16:22",
+            "cat": "personal",
             "end": "16:42",
-            "cat": "personal",
+            "note": "x.com",
             "src": "macos",
-            "title": "主页 / X",
-            "note": "x.com"
+            "start": "16:22",
+            "title": "主页 / X"
           },
           {
-            "start": "16:45",
+            "cat": "personal",
             "end": "16:46",
-            "cat": "personal",
+            "note": "x.com",
             "src": "macos",
-            "title": "主页 / X",
-            "note": "x.com"
+            "start": "16:45",
+            "title": "主页 / X"
           },
           {
-            "start": "16:46",
-            "end": "16:48",
             "cat": "admin",
+            "end": "16:48",
+            "note": "com.tinyspeck.slackmacgap",
             "src": "macos",
-            "title": "slackmacgap",
-            "note": "com.tinyspeck.slackmacgap"
+            "start": "16:46",
+            "title": "slackmacgap"
           },
           {
-            "start": "16:48",
-            "end": "17:01",
             "cat": "personal",
+            "end": "17:01",
+            "note": "x.com",
             "src": "macos",
-            "title": "主页 / X",
-            "note": "x.com"
+            "start": "16:48",
+            "title": "主页 / X"
           },
           {
-            "start": "17:01",
+            "cat": "coding",
             "end": "17:02",
-            "cat": "coding",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "17:01",
+            "title": "codex"
           },
           {
-            "start": "17:03",
+            "cat": "coding",
             "end": "17:12",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "17:03",
+            "title": "VSCode"
           },
           {
-            "start": "17:14",
+            "cat": "coding",
             "end": "17:16",
-            "cat": "coding",
+            "note": "claude.ai",
             "src": "macos",
-            "title": "Claude",
-            "note": "claude.ai"
+            "start": "17:14",
+            "title": "Claude"
           },
           {
-            "start": "17:16",
+            "cat": "research",
             "end": "17:18",
-            "cat": "research",
+            "note": "chatgpt.com",
             "src": "macos",
-            "title": "ChatGPT Space",
-            "note": "chatgpt.com"
+            "start": "17:16",
+            "title": "ChatGPT Space"
           },
           {
-            "start": "17:18",
+            "cat": "coding",
             "end": "18:42",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "17:18",
+            "title": "VSCode"
           },
           {
-            "start": "18:46",
+            "cat": "coding",
             "end": "18:48",
-            "cat": "coding",
+            "note": "file:///Users/ada/Documents/MQ/repo/agen",
             "src": "macos",
-            "title": "Human Validation 打分工具 — sample_100.csv",
-            "note": "file:///Users/ada/Documents/MQ/repo/agen"
+            "start": "18:46",
+            "title": "Human Validation 打分工具 — sample_100.csv"
           },
           {
-            "start": "18:52",
+            "cat": "coding",
             "end": "18:53",
-            "cat": "coding",
+            "note": "file:///Users/ada/Documents/MQ/repo/agen",
             "src": "macos",
-            "title": "Human Validation 打分工具 — sample_100.csv",
-            "note": "file:///Users/ada/Documents/MQ/repo/agen"
+            "start": "18:52",
+            "title": "Human Validation 打分工具 — sample_100.csv"
           },
           {
-            "start": "18:55",
+            "cat": "coding",
             "end": "18:56",
-            "cat": "coding",
+            "note": "file:///Users/ada/Documents/MQ/repo/agen",
             "src": "macos",
-            "title": "Human Validation 打分工具 — sample_100.csv",
-            "note": "file:///Users/ada/Documents/MQ/repo/agen"
+            "start": "18:55",
+            "title": "Human Validation 打分工具 — sample_100.csv"
           },
           {
-            "start": "19:02",
+            "cat": "coding",
             "end": "19:24",
-            "cat": "coding",
+            "note": "file:///Users/ada/Documents/MQ/repo/agen",
             "src": "macos",
-            "title": "Human Validation 打分工具 — sample_100.csv",
-            "note": "file:///Users/ada/Documents/MQ/repo/agen"
+            "start": "19:02",
+            "title": "Human Validation 打分工具 — sample_100.csv"
           },
           {
-            "start": "19:30",
+            "cat": "coding",
             "end": "19:32",
-            "cat": "coding",
+            "note": "file:///Users/ada/Documents/MQ/repo/agen",
             "src": "macos",
-            "title": "Human Validation 打分工具 — sample_100.csv",
-            "note": "file:///Users/ada/Documents/MQ/repo/agen"
+            "start": "19:30",
+            "title": "Human Validation 打分工具 — sample_100.csv"
           },
           {
-            "start": "19:37",
+            "cat": "coding",
             "end": "20:02",
-            "cat": "coding",
+            "note": "file:///Users/ada/Documents/MQ/repo/agen",
             "src": "macos",
-            "title": "Human Validation 打分工具 — sample_100.csv",
-            "note": "file:///Users/ada/Documents/MQ/repo/agen"
+            "start": "19:37",
+            "title": "Human Validation 打分工具 — sample_100.csv"
           },
           {
-            "start": "20:02",
-            "end": "20:04",
             "cat": "research",
+            "end": "20:04",
+            "note": "arxiv.org",
             "src": "macos",
-            "title": "OpenThoughts-Agent: Data Recipes for Agentic Models",
-            "note": "arxiv.org"
+            "start": "20:02",
+            "title": "OpenThoughts-Agent: Data Recipes for Agentic Models"
           },
           {
-            "start": "20:05",
+            "cat": "coding",
             "end": "20:10",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "20:05",
+            "title": "VSCode"
           },
           {
-            "start": "20:10",
+            "cat": "coding",
             "end": "20:25",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "20:10",
+            "title": "VSCode"
           },
           {
-            "start": "20:27",
+            "cat": "coding",
             "end": "20:33",
-            "cat": "coding",
+            "note": "com.microsoft.VSCode",
             "src": "macos",
-            "title": "VSCode",
-            "note": "com.microsoft.VSCode"
+            "start": "20:27",
+            "title": "VSCode"
           },
           {
-            "start": "20:34",
-            "end": "20:48",
             "cat": "coding",
+            "end": "20:48",
+            "note": "com.openai.codex",
             "src": "macos",
-            "title": "codex",
-            "note": "com.openai.codex"
+            "start": "20:34",
+            "title": "codex"
           }
         ],
+        "key": "2026-12-29",
         "logged": 418,
-        "real": 254,
-        "deep": 254,
         "ratio": 0.6070011239486014,
+        "real": 254,
         "stats": {
           "contextSwitches": 25,
-          "tabsOpened": 0,
+          "justOneMoreThing": 1,
           "longestFocus": "3h 11m",
-          "justOneMoreThing": 1
-        }
+          "tabsOpened": 0
+        },
+        "weekend": false
       },
       {
         "key": "2026-12-30",
@@ -118857,17 +118857,186 @@
         "weekend": false,
         "dateShort": "Wed, Dec 30",
         "dateLong": "Wednesday, December 30",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "10:30",
+        "dayEnd": "19:40",
+        "events": [
+          {
+            "start": "10:30",
+            "end": "10:32",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "10:34",
+            "end": "10:38",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "10:43",
+            "end": "11:01",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+            "note": "sport.mq.edu.au"
+          },
+          {
+            "start": "11:01",
+            "end": "11:04",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "11:04",
+            "end": "11:31",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+            "note": "sport.mq.edu.au"
+          },
+          {
+            "start": "11:31",
+            "end": "11:41",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "11:41",
+            "end": "11:53",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+            "note": "sport.mq.edu.au"
+          },
+          {
+            "start": "11:54",
+            "end": "12:04",
+            "cat": "research",
+            "src": "macos",
+            "title": "Open-Source Agent Evaluation Platform - METR",
+            "note": "metr.org"
+          },
+          {
+            "start": "13:42",
+            "end": "13:56",
+            "cat": "research",
+            "src": "macos",
+            "title": "Open-Source Agent Evaluation Platform - METR",
+            "note": "metr.org"
+          },
+          {
+            "start": "13:56",
+            "end": "13:57",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "14:13",
+            "end": "14:16",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "14:17",
+            "end": "14:37",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,867) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "14:37",
+            "end": "14:54",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Weekly Paper Recs - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "14:55",
+            "end": "15:00",
+            "cat": "personal",
+            "src": "macos",
+            "title": "女儿纠正我的中式英语 My Daughter Corrects My Chinglish#生活 #美国 #口语 #英语 ",
+            "note": "youtube.com"
+          },
+          {
+            "start": "15:01",
+            "end": "15:29",
+            "cat": "personal",
+            "src": "macos",
+            "title": "Vivian 徐若瑄《莫等以後 Before It’s Too Late feat. 蕭煌奇 Ricky Hsiao》O",
+            "note": "youtube.com"
+          },
+          {
+            "start": "15:32",
+            "end": "15:57",
+            "cat": "personal",
+            "src": "macos",
+            "title": "Vivian 徐若瑄《莫等以後 Before It’s Too Late feat. 蕭煌奇 Ricky Hsiao》O",
+            "note": "youtube.com"
+          },
+          {
+            "start": "16:00",
+            "end": "16:20",
+            "cat": "personal",
+            "src": "macos",
+            "title": "Vivian 徐若瑄《莫等以後 Before It’s Too Late feat. 蕭煌奇 Ricky Hsiao》O",
+            "note": "youtube.com"
+          },
+          {
+            "start": "16:20",
+            "end": "17:25",
+            "cat": "admin",
+            "src": "macos",
+            "title": "shark tank - Google Search",
+            "note": "google.com"
+          },
+          {
+            "start": "17:32",
+            "end": "17:44",
+            "cat": "admin",
+            "src": "macos",
+            "title": "shark tank - Google Search",
+            "note": "google.com"
+          },
+          {
+            "start": "17:49",
+            "end": "18:49",
+            "cat": "admin",
+            "src": "macos",
+            "title": "shark tank - Google Search",
+            "note": "google.com"
+          },
+          {
+            "start": "18:53",
+            "end": "19:40",
+            "cat": "admin",
+            "src": "macos",
+            "title": "shark tank - Google Search",
+            "note": "google.com"
+          }
+        ],
+        "logged": 403,
+        "real": 43,
+        "deep": 43,
+        "ratio": 0.10647652278363688,
         "stats": {
-          "contextSwitches": 0,
+          "contextSwitches": 9,
           "tabsOpened": 0,
-          "longestFocus": "0m",
+          "longestFocus": "25m",
           "justOneMoreThing": 0
         }
       },
@@ -118878,17 +119047,26 @@
         "weekend": false,
         "dateShort": "Thu, Dec 31",
         "dateLong": "Thursday, December 31",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
-        "real": 0,
-        "deep": 0,
-        "ratio": 0,
+        "dayStart": "10:01",
+        "dayEnd": "10:10",
+        "events": [
+          {
+            "start": "10:01",
+            "end": "10:10",
+            "cat": "writing",
+            "src": "chrome",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          }
+        ],
+        "logged": 9,
+        "real": 9,
+        "deep": 9,
+        "ratio": 1.0,
         "stats": {
           "contextSwitches": 0,
-          "tabsOpened": 0,
-          "longestFocus": "0m",
+          "tabsOpened": 3,
+          "longestFocus": "9m",
           "justOneMoreThing": 0
         }
       }
@@ -127791,466 +127969,466 @@
       "weekend": false
     },
     {
-      "key": "2026-12-29",
-      "dayNum": 29,
-      "dow": 2,
-      "weekend": false,
-      "dateShort": "Tue, Dec 29",
       "dateLong": "Tuesday, December 29",
-      "dayStart": "10:21",
+      "dateShort": "Tue, Dec 29",
       "dayEnd": "20:48",
+      "dayNum": 29,
+      "dayStart": "10:21",
+      "deep": 254,
+      "dow": 2,
       "events": [
         {
-          "start": "10:21",
+          "cat": "admin",
           "end": "10:22",
-          "cat": "admin",
+          "note": "linkedin.com",
           "src": "macos",
-          "title": "Post | LinkedIn",
-          "note": "linkedin.com"
+          "start": "10:21",
+          "title": "Post | LinkedIn"
         },
         {
-          "start": "10:23",
+          "cat": "admin",
           "end": "10:25",
-          "cat": "admin",
+          "note": "linkedin.com",
           "src": "macos",
-          "title": "Feed | LinkedIn",
-          "note": "linkedin.com"
+          "start": "10:23",
+          "title": "Feed | LinkedIn"
         },
         {
-          "start": "10:26",
+          "cat": "admin",
           "end": "10:30",
-          "cat": "admin",
+          "note": "linkedin.com",
           "src": "macos",
-          "title": "Feed | LinkedIn",
-          "note": "linkedin.com"
+          "start": "10:26",
+          "title": "Feed | LinkedIn"
         },
         {
-          "start": "10:31",
+          "cat": "admin",
           "end": "10:36",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,716) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "10:31",
+          "title": "Inbox (3,716) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "10:36",
+          "cat": "research",
           "end": "10:45",
-          "cat": "research",
+          "note": "princeton-nlp.github.io",
           "src": "macos",
-          "title": "COS 597C AI Agents · Princeton University",
-          "note": "princeton-nlp.github.io"
+          "start": "10:36",
+          "title": "COS 597C AI Agents · Princeton University"
         },
         {
-          "start": "10:45",
+          "cat": "research",
           "end": "10:52",
-          "cat": "research",
+          "note": "scholar.google.com",
           "src": "macos",
-          "title": "‪Karthik Narasimhan‬ - ‪Google Scholar‬",
-          "note": "scholar.google.com"
+          "start": "10:45",
+          "title": "‪Karthik Narasimhan‬ - ‪Google Scholar‬"
         },
         {
-          "start": "10:57",
+          "cat": "personal",
           "end": "11:03",
-          "cat": "personal",
+          "note": "x.com",
           "src": "macos",
-          "title": "主页 / X",
-          "note": "x.com"
+          "start": "10:57",
+          "title": "主页 / X"
         },
         {
-          "start": "11:04",
+          "cat": "admin",
           "end": "11:14",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-          "note": "sport.mq.edu.au"
+          "start": "11:04",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
         },
         {
-          "start": "11:14",
+          "cat": "personal",
           "end": "11:16",
-          "cat": "personal",
+          "note": "x.com",
           "src": "macos",
-          "title": "X 上的 Yann LeCun：“For people who said that I claimed to never",
-          "note": "x.com"
+          "start": "11:14",
+          "title": "X 上的 Yann LeCun：“For people who said that I claimed to never"
         },
         {
-          "start": "11:20",
+          "cat": "personal",
           "end": "11:26",
-          "cat": "personal",
+          "note": "x.com",
           "src": "macos",
-          "title": "主页 / X",
-          "note": "x.com"
+          "start": "11:20",
+          "title": "主页 / X"
         },
         {
-          "start": "11:27",
+          "cat": "research",
           "end": "11:46",
-          "cat": "research",
+          "note": "journals.sagepub.com",
           "src": "macos",
-          "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
-          "note": "journals.sagepub.com"
+          "start": "11:27",
+          "title": "Trust in Automation: Designing for Appropriate Reliance - Jo"
         },
         {
-          "start": "11:49",
+          "cat": "research",
           "end": "11:55",
-          "cat": "research",
+          "note": "journals.sagepub.com",
           "src": "macos",
-          "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
-          "note": "journals.sagepub.com"
+          "start": "11:49",
+          "title": "Trust in Automation: Designing for Appropriate Reliance - Jo"
         },
         {
-          "start": "11:57",
+          "cat": "research",
           "end": "12:02",
-          "cat": "research",
+          "note": "journals.sagepub.com",
           "src": "macos",
-          "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
-          "note": "journals.sagepub.com"
+          "start": "11:57",
+          "title": "Trust in Automation: Designing for Appropriate Reliance - Jo"
         },
         {
-          "start": "12:05",
+          "cat": "research",
           "end": "12:10",
-          "cat": "research",
+          "note": "journals.sagepub.com",
           "src": "macos",
-          "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
-          "note": "journals.sagepub.com"
+          "start": "12:05",
+          "title": "Trust in Automation: Designing for Appropriate Reliance - Jo"
         },
         {
-          "start": "12:12",
+          "cat": "research",
           "end": "12:14",
-          "cat": "research",
+          "note": "journals.sagepub.com",
           "src": "macos",
-          "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
-          "note": "journals.sagepub.com"
+          "start": "12:12",
+          "title": "Trust in Automation: Designing for Appropriate Reliance - Jo"
         },
         {
-          "start": "13:41",
+          "cat": "research",
           "end": "13:44",
-          "cat": "research",
+          "note": "journals.sagepub.com",
           "src": "macos",
-          "title": "Trust in Automation: Designing for Appropriate Reliance - Jo",
-          "note": "journals.sagepub.com"
+          "start": "13:41",
+          "title": "Trust in Automation: Designing for Appropriate Reliance - Jo"
         },
         {
-          "start": "14:20",
+          "cat": "personal",
           "end": "14:27",
-          "cat": "personal",
+          "note": "x.com",
           "src": "macos",
-          "title": "X 上的 紫云：“ARR 居然禁止本科生和硕士生做 reviewer 了么，看起来 review quality 要提高",
-          "note": "x.com"
+          "start": "14:20",
+          "title": "X 上的 紫云：“ARR 居然禁止本科生和硕士生做 reviewer 了么，看起来 review quality 要提高"
         },
         {
-          "start": "14:28",
+          "cat": "admin",
           "end": "14:32",
-          "cat": "admin",
+          "note": "linkedin.com",
           "src": "macos",
-          "title": "Search | LinkedIn",
-          "note": "linkedin.com"
+          "start": "14:28",
+          "title": "Search | LinkedIn"
         },
         {
-          "start": "14:33",
+          "cat": "admin",
           "end": "14:34",
-          "cat": "admin",
+          "note": "sport.mq.edu.au",
           "src": "macos",
-          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
-          "note": "sport.mq.edu.au"
+          "start": "14:33",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni"
         },
         {
-          "start": "14:34",
+          "cat": "admin",
           "end": "14:44",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,716) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "14:34",
+          "title": "Inbox (3,716) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "14:44",
+          "cat": "personal",
           "end": "14:46",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "這笑話後勁好強! 居然連大S都笑歪了! 【康熙來了 #shorts 】 - YouTube",
-          "note": "youtube.com"
+          "start": "14:44",
+          "title": "這笑話後勁好強! 居然連大S都笑歪了! 【康熙來了 #shorts 】 - YouTube"
         },
         {
-          "start": "14:47",
+          "cat": "personal",
           "end": "14:49",
-          "cat": "personal",
+          "note": "youtube.com",
           "src": "macos",
-          "title": "测测女儿中文多烂 别笑 Testing How Bad My Daughter’s Chinese Is — Try N",
-          "note": "youtube.com"
+          "start": "14:47",
+          "title": "测测女儿中文多烂 别笑 Testing How Bad My Daughter’s Chinese Is — Try N"
         },
         {
-          "start": "14:49",
+          "cat": "admin",
           "end": "14:53",
-          "cat": "admin",
+          "note": "translate.google.com",
           "src": "macos",
-          "title": "Google Translate",
-          "note": "translate.google.com"
+          "start": "14:49",
+          "title": "Google Translate"
         },
         {
-          "start": "14:53",
+          "cat": "admin",
           "end": "14:59",
-          "cat": "admin",
+          "note": "translate.google.com",
           "src": "macos",
-          "title": "Google Translate",
-          "note": "translate.google.com"
+          "start": "14:53",
+          "title": "Google Translate"
         },
         {
-          "start": "15:01",
+          "cat": "admin",
           "end": "15:03",
-          "cat": "admin",
+          "note": "translate.google.com",
           "src": "macos",
-          "title": "Google Translate",
-          "note": "translate.google.com"
+          "start": "15:01",
+          "title": "Google Translate"
         },
         {
-          "start": "15:03",
+          "cat": "coding",
           "end": "15:05",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "15:03",
+          "title": "codex"
         },
         {
-          "start": "15:05",
+          "cat": "admin",
           "end": "15:28",
-          "cat": "admin",
+          "note": "mqoutlook-my.sharepoint.com",
           "src": "macos",
-          "title": "notes.docx",
-          "note": "mqoutlook-my.sharepoint.com"
+          "start": "15:05",
+          "title": "notes.docx"
         },
         {
-          "start": "15:34",
+          "cat": "admin",
           "end": "15:43",
-          "cat": "admin",
+          "note": "translate.google.com",
           "src": "macos",
-          "title": "Google Translate",
-          "note": "translate.google.com"
+          "start": "15:34",
+          "title": "Google Translate"
         },
         {
-          "start": "15:43",
+          "cat": "research",
           "end": "15:45",
-          "cat": "research",
+          "note": "icml.cc",
           "src": "macos",
-          "title": "2027 Conference",
-          "note": "icml.cc"
+          "start": "15:43",
+          "title": "2027 Conference"
         },
         {
-          "start": "15:45",
+          "cat": "admin",
           "end": "15:49",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Anita's Theatre | On Sale Now - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "15:45",
+          "title": "Anita's Theatre | On Sale Now - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "15:49",
+          "cat": "coding",
           "end": "15:51",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "15:49",
+          "title": "codex"
         },
         {
-          "start": "15:51",
+          "cat": "admin",
           "end": "15:59",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Anita's Theatre | On Sale Now - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "15:51",
+          "title": "Anita's Theatre | On Sale Now - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "16:01",
+          "cat": "admin",
           "end": "16:10",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Anita's Theatre | On Sale Now - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "16:01",
+          "title": "Anita's Theatre | On Sale Now - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "16:10",
+          "cat": "research",
           "end": "16:12",
-          "cat": "research",
+          "note": "openreview.net",
           "src": "macos",
-          "title": "Venues | OpenReview",
-          "note": "openreview.net"
+          "start": "16:10",
+          "title": "Venues | OpenReview"
         },
         {
-          "start": "16:20",
+          "cat": "admin",
           "end": "16:21",
-          "cat": "admin",
+          "note": "mail.google.com",
           "src": "macos",
-          "title": "Inbox (3,716) - ada.ren.cn@gmail.com - Gmail",
-          "note": "mail.google.com"
+          "start": "16:20",
+          "title": "Inbox (3,716) - ada.ren.cn@gmail.com - Gmail"
         },
         {
-          "start": "16:22",
+          "cat": "personal",
           "end": "16:42",
-          "cat": "personal",
+          "note": "x.com",
           "src": "macos",
-          "title": "主页 / X",
-          "note": "x.com"
+          "start": "16:22",
+          "title": "主页 / X"
         },
         {
-          "start": "16:45",
+          "cat": "personal",
           "end": "16:46",
-          "cat": "personal",
+          "note": "x.com",
           "src": "macos",
-          "title": "主页 / X",
-          "note": "x.com"
+          "start": "16:45",
+          "title": "主页 / X"
         },
         {
-          "start": "16:46",
-          "end": "16:48",
           "cat": "admin",
+          "end": "16:48",
+          "note": "com.tinyspeck.slackmacgap",
           "src": "macos",
-          "title": "slackmacgap",
-          "note": "com.tinyspeck.slackmacgap"
+          "start": "16:46",
+          "title": "slackmacgap"
         },
         {
-          "start": "16:48",
-          "end": "17:01",
           "cat": "personal",
+          "end": "17:01",
+          "note": "x.com",
           "src": "macos",
-          "title": "主页 / X",
-          "note": "x.com"
+          "start": "16:48",
+          "title": "主页 / X"
         },
         {
-          "start": "17:01",
+          "cat": "coding",
           "end": "17:02",
-          "cat": "coding",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "17:01",
+          "title": "codex"
         },
         {
-          "start": "17:03",
+          "cat": "coding",
           "end": "17:12",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "17:03",
+          "title": "VSCode"
         },
         {
-          "start": "17:14",
+          "cat": "coding",
           "end": "17:16",
-          "cat": "coding",
+          "note": "claude.ai",
           "src": "macos",
-          "title": "Claude",
-          "note": "claude.ai"
+          "start": "17:14",
+          "title": "Claude"
         },
         {
-          "start": "17:16",
+          "cat": "research",
           "end": "17:18",
-          "cat": "research",
+          "note": "chatgpt.com",
           "src": "macos",
-          "title": "ChatGPT Space",
-          "note": "chatgpt.com"
+          "start": "17:16",
+          "title": "ChatGPT Space"
         },
         {
-          "start": "17:18",
+          "cat": "coding",
           "end": "18:42",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "17:18",
+          "title": "VSCode"
         },
         {
-          "start": "18:46",
+          "cat": "coding",
           "end": "18:48",
-          "cat": "coding",
+          "note": "file:///Users/ada/Documents/MQ/repo/agen",
           "src": "macos",
-          "title": "Human Validation 打分工具 — sample_100.csv",
-          "note": "file:///Users/ada/Documents/MQ/repo/agen"
+          "start": "18:46",
+          "title": "Human Validation 打分工具 — sample_100.csv"
         },
         {
-          "start": "18:52",
+          "cat": "coding",
           "end": "18:53",
-          "cat": "coding",
+          "note": "file:///Users/ada/Documents/MQ/repo/agen",
           "src": "macos",
-          "title": "Human Validation 打分工具 — sample_100.csv",
-          "note": "file:///Users/ada/Documents/MQ/repo/agen"
+          "start": "18:52",
+          "title": "Human Validation 打分工具 — sample_100.csv"
         },
         {
-          "start": "18:55",
+          "cat": "coding",
           "end": "18:56",
-          "cat": "coding",
+          "note": "file:///Users/ada/Documents/MQ/repo/agen",
           "src": "macos",
-          "title": "Human Validation 打分工具 — sample_100.csv",
-          "note": "file:///Users/ada/Documents/MQ/repo/agen"
+          "start": "18:55",
+          "title": "Human Validation 打分工具 — sample_100.csv"
         },
         {
-          "start": "19:02",
+          "cat": "coding",
           "end": "19:24",
-          "cat": "coding",
+          "note": "file:///Users/ada/Documents/MQ/repo/agen",
           "src": "macos",
-          "title": "Human Validation 打分工具 — sample_100.csv",
-          "note": "file:///Users/ada/Documents/MQ/repo/agen"
+          "start": "19:02",
+          "title": "Human Validation 打分工具 — sample_100.csv"
         },
         {
-          "start": "19:30",
+          "cat": "coding",
           "end": "19:32",
-          "cat": "coding",
+          "note": "file:///Users/ada/Documents/MQ/repo/agen",
           "src": "macos",
-          "title": "Human Validation 打分工具 — sample_100.csv",
-          "note": "file:///Users/ada/Documents/MQ/repo/agen"
+          "start": "19:30",
+          "title": "Human Validation 打分工具 — sample_100.csv"
         },
         {
-          "start": "19:37",
+          "cat": "coding",
           "end": "20:02",
-          "cat": "coding",
+          "note": "file:///Users/ada/Documents/MQ/repo/agen",
           "src": "macos",
-          "title": "Human Validation 打分工具 — sample_100.csv",
-          "note": "file:///Users/ada/Documents/MQ/repo/agen"
+          "start": "19:37",
+          "title": "Human Validation 打分工具 — sample_100.csv"
         },
         {
-          "start": "20:02",
-          "end": "20:04",
           "cat": "research",
+          "end": "20:04",
+          "note": "arxiv.org",
           "src": "macos",
-          "title": "OpenThoughts-Agent: Data Recipes for Agentic Models",
-          "note": "arxiv.org"
+          "start": "20:02",
+          "title": "OpenThoughts-Agent: Data Recipes for Agentic Models"
         },
         {
-          "start": "20:05",
+          "cat": "coding",
           "end": "20:10",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "20:05",
+          "title": "VSCode"
         },
         {
-          "start": "20:10",
+          "cat": "coding",
           "end": "20:25",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "20:10",
+          "title": "VSCode"
         },
         {
-          "start": "20:27",
+          "cat": "coding",
           "end": "20:33",
-          "cat": "coding",
+          "note": "com.microsoft.VSCode",
           "src": "macos",
-          "title": "VSCode",
-          "note": "com.microsoft.VSCode"
+          "start": "20:27",
+          "title": "VSCode"
         },
         {
-          "start": "20:34",
-          "end": "20:48",
           "cat": "coding",
+          "end": "20:48",
+          "note": "com.openai.codex",
           "src": "macos",
-          "title": "codex",
-          "note": "com.openai.codex"
+          "start": "20:34",
+          "title": "codex"
         }
       ],
+      "key": "2026-12-29",
       "logged": 418,
-      "real": 254,
-      "deep": 254,
       "ratio": 0.6070011239486014,
+      "real": 254,
       "stats": {
         "contextSwitches": 25,
-        "tabsOpened": 0,
+        "justOneMoreThing": 1,
         "longestFocus": "3h 11m",
-        "justOneMoreThing": 1
-      }
+        "tabsOpened": 0
+      },
+      "weekend": false
     },
     {
       "key": "2026-12-30",
@@ -128259,17 +128437,186 @@
       "weekend": false,
       "dateShort": "Wed, Dec 30",
       "dateLong": "Wednesday, December 30",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "10:30",
+      "dayEnd": "19:40",
+      "events": [
+        {
+          "start": "10:30",
+          "end": "10:32",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "10:34",
+          "end": "10:38",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "10:43",
+          "end": "11:01",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+          "note": "sport.mq.edu.au"
+        },
+        {
+          "start": "11:01",
+          "end": "11:04",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "11:04",
+          "end": "11:31",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+          "note": "sport.mq.edu.au"
+        },
+        {
+          "start": "11:31",
+          "end": "11:41",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "11:41",
+          "end": "11:53",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+          "note": "sport.mq.edu.au"
+        },
+        {
+          "start": "11:54",
+          "end": "12:04",
+          "cat": "research",
+          "src": "macos",
+          "title": "Open-Source Agent Evaluation Platform - METR",
+          "note": "metr.org"
+        },
+        {
+          "start": "13:42",
+          "end": "13:56",
+          "cat": "research",
+          "src": "macos",
+          "title": "Open-Source Agent Evaluation Platform - METR",
+          "note": "metr.org"
+        },
+        {
+          "start": "13:56",
+          "end": "13:57",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "14:13",
+          "end": "14:16",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Shuttle Transfer Inquiry - Booking #366120532 (Juan Ren / Lu",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "14:17",
+          "end": "14:37",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,867) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "14:37",
+          "end": "14:54",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Weekly Paper Recs - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "14:55",
+          "end": "15:00",
+          "cat": "personal",
+          "src": "macos",
+          "title": "女儿纠正我的中式英语 My Daughter Corrects My Chinglish#生活 #美国 #口语 #英语 ",
+          "note": "youtube.com"
+        },
+        {
+          "start": "15:01",
+          "end": "15:29",
+          "cat": "personal",
+          "src": "macos",
+          "title": "Vivian 徐若瑄《莫等以後 Before It’s Too Late feat. 蕭煌奇 Ricky Hsiao》O",
+          "note": "youtube.com"
+        },
+        {
+          "start": "15:32",
+          "end": "15:57",
+          "cat": "personal",
+          "src": "macos",
+          "title": "Vivian 徐若瑄《莫等以後 Before It’s Too Late feat. 蕭煌奇 Ricky Hsiao》O",
+          "note": "youtube.com"
+        },
+        {
+          "start": "16:00",
+          "end": "16:20",
+          "cat": "personal",
+          "src": "macos",
+          "title": "Vivian 徐若瑄《莫等以後 Before It’s Too Late feat. 蕭煌奇 Ricky Hsiao》O",
+          "note": "youtube.com"
+        },
+        {
+          "start": "16:20",
+          "end": "17:25",
+          "cat": "admin",
+          "src": "macos",
+          "title": "shark tank - Google Search",
+          "note": "google.com"
+        },
+        {
+          "start": "17:32",
+          "end": "17:44",
+          "cat": "admin",
+          "src": "macos",
+          "title": "shark tank - Google Search",
+          "note": "google.com"
+        },
+        {
+          "start": "17:49",
+          "end": "18:49",
+          "cat": "admin",
+          "src": "macos",
+          "title": "shark tank - Google Search",
+          "note": "google.com"
+        },
+        {
+          "start": "18:53",
+          "end": "19:40",
+          "cat": "admin",
+          "src": "macos",
+          "title": "shark tank - Google Search",
+          "note": "google.com"
+        }
+      ],
+      "logged": 403,
+      "real": 43,
+      "deep": 43,
+      "ratio": 0.10647652278363688,
       "stats": {
-        "contextSwitches": 0,
+        "contextSwitches": 9,
         "tabsOpened": 0,
-        "longestFocus": "0m",
+        "longestFocus": "25m",
         "justOneMoreThing": 0
       }
     },
@@ -128280,17 +128627,26 @@
       "weekend": false,
       "dateShort": "Thu, Dec 31",
       "dateLong": "Thursday, December 31",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
-      "real": 0,
-      "deep": 0,
-      "ratio": 0,
+      "dayStart": "10:01",
+      "dayEnd": "10:10",
+      "events": [
+        {
+          "start": "10:01",
+          "end": "10:10",
+          "cat": "writing",
+          "src": "chrome",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        }
+      ],
+      "logged": 9,
+      "real": 9,
+      "deep": 9,
+      "ratio": 1.0,
       "stats": {
         "contextSwitches": 0,
-        "tabsOpened": 0,
-        "longestFocus": "0m",
+        "tabsOpened": 3,
+        "longestFocus": "9m",
         "justOneMoreThing": 0
       }
     }
