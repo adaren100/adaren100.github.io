@@ -1,4 +1,4 @@
-/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2027-01-01T11:37:28+11:00 */
+/* Built from real Claude sessions + Chrome history. Source: build_data.py · TZ: Australia/Sydney · 2027-01-02T10:20:59+11:00 */
 (function () {
   window.WL_REAL = ["research", "coding", "writing", "meeting"];
   window.WORKLOG_MONTHS = {
@@ -119245,27 +119245,203 @@
         "weekend": false,
         "dateShort": "Fri, Jan 1",
         "dateLong": "Friday, January 1",
-        "dayStart": "10:51",
-        "dayEnd": "10:56",
+        "dayStart": "19:55",
+        "dayEnd": "23:23",
         "events": [
           {
-            "start": "10:51",
-            "end": "10:56",
+            "start": "19:55",
+            "end": "20:00",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Your projects - Overleaf, Online LaTeX Editor",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "20:05",
+            "end": "20:07",
+            "cat": "writing",
+            "src": "macos",
+            "title": "Your projects - Overleaf, Online LaTeX Editor",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "20:08",
+            "end": "20:16",
+            "cat": "admin",
+            "src": "macos",
+            "title": "The State of LLMs 2026: What Changed, What Worked, and What’",
+            "note": "mail.google.com"
+          },
+          {
+            "start": "20:17",
+            "end": "20:26",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+            "note": "sport.mq.edu.au"
+          },
+          {
+            "start": "20:28",
+            "end": "20:32",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+            "note": "sport.mq.edu.au"
+          },
+          {
+            "start": "20:32",
+            "end": "20:34",
             "cat": "coding",
-            "src": "local",
-            "title": "domain_cats.json",
-            "note": "2 hits"
+            "src": "macos",
+            "title": "codex",
+            "note": "com.openai.codex"
+          },
+          {
+            "start": "20:37",
+            "end": "20:55",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+            "note": "sport.mq.edu.au"
+          },
+          {
+            "start": "21:01",
+            "end": "21:18",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+            "note": "sport.mq.edu.au"
+          },
+          {
+            "start": "21:20",
+            "end": "21:22",
+            "cat": "writing",
+            "src": "macos",
+            "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+            "note": "overleaf.com"
+          },
+          {
+            "start": "21:23",
+            "end": "21:28",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Temporal Platform Documentation",
+            "note": "docs.temporal.io"
+          },
+          {
+            "start": "21:31",
+            "end": "21:46",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Temporal Platform Documentation",
+            "note": "docs.temporal.io"
+          },
+          {
+            "start": "21:46",
+            "end": "21:52",
+            "cat": "research",
+            "src": "macos",
+            "title": "Shepherd: Enabling Programmable Meta-Agents via Reversible A",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "21:54",
+            "end": "21:56",
+            "cat": "research",
+            "src": "macos",
+            "title": "Shepherd: Enabling Programmable Meta-Agents via Reversible A",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "21:59",
+            "end": "22:06",
+            "cat": "research",
+            "src": "macos",
+            "title": "Shepherd: Enabling Programmable Meta-Agents via Reversible A",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "22:13",
+            "end": "22:17",
+            "cat": "research",
+            "src": "macos",
+            "title": "Shepherd: Enabling Programmable Meta-Agents via Reversible A",
+            "note": "arxiv.org"
+          },
+          {
+            "start": "22:30",
+            "end": "22:34",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "22:34",
+            "end": "22:34",
+            "cat": "personal",
+            "src": "macos",
+            "title": "(5) 主页 / X",
+            "note": "x.com"
+          },
+          {
+            "start": "22:34",
+            "end": "22:40",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Report Blocker 快速盲评工具（80 题）",
+            "note": "file:///Users/ada/Documents/MQ/repo/agen"
+          },
+          {
+            "start": "22:40",
+            "end": "22:47",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "22:53",
+            "end": "22:59",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "23:09",
+            "end": "23:13",
+            "cat": "coding",
+            "src": "macos",
+            "title": "Credits | OpenRouter",
+            "note": "openrouter.ai"
+          },
+          {
+            "start": "23:13",
+            "end": "23:14",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
+          },
+          {
+            "start": "23:15",
+            "end": "23:23",
+            "cat": "coding",
+            "src": "macos",
+            "title": "VSCode",
+            "note": "com.microsoft.VSCode"
           }
         ],
-        "logged": 5,
-        "real": 5,
-        "deep": 5,
-        "ratio": 1.0,
+        "logged": 141,
+        "real": 85,
+        "deep": 85,
+        "ratio": 0.6016540338198165,
         "stats": {
-          "contextSwitches": 0,
+          "contextSwitches": 9,
           "tabsOpened": 0,
-          "longestFocus": "5m",
-          "justOneMoreThing": 0
+          "longestFocus": "45m",
+          "justOneMoreThing": 1
         }
       },
       {
@@ -119275,13 +119451,22 @@
         "weekend": true,
         "dateShort": "Sat, Jan 2",
         "dateLong": "Saturday, January 2",
-        "dayStart": "09:00",
-        "dayEnd": "17:00",
-        "events": [],
-        "logged": 0,
+        "dayStart": "09:44",
+        "dayEnd": "09:49",
+        "events": [
+          {
+            "start": "09:44",
+            "end": "09:49",
+            "cat": "admin",
+            "src": "macos",
+            "title": "Inbox (3,880) - ada.ren.cn@gmail.com - Gmail",
+            "note": "mail.google.com"
+          }
+        ],
+        "logged": 5,
         "real": 0,
         "deep": 0,
-        "ratio": 0,
+        "ratio": 0.0,
         "stats": {
           "contextSwitches": 0,
           "tabsOpened": 0,
@@ -119947,27 +120132,203 @@
       "weekend": false,
       "dateShort": "Fri, Jan 1",
       "dateLong": "Friday, January 1",
-      "dayStart": "10:51",
-      "dayEnd": "10:56",
+      "dayStart": "19:55",
+      "dayEnd": "23:23",
       "events": [
         {
-          "start": "10:51",
-          "end": "10:56",
+          "start": "19:55",
+          "end": "20:00",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Your projects - Overleaf, Online LaTeX Editor",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "20:05",
+          "end": "20:07",
+          "cat": "writing",
+          "src": "macos",
+          "title": "Your projects - Overleaf, Online LaTeX Editor",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "20:08",
+          "end": "20:16",
+          "cat": "admin",
+          "src": "macos",
+          "title": "The State of LLMs 2026: What Changed, What Worked, and What’",
+          "note": "mail.google.com"
+        },
+        {
+          "start": "20:17",
+          "end": "20:26",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+          "note": "sport.mq.edu.au"
+        },
+        {
+          "start": "20:28",
+          "end": "20:32",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+          "note": "sport.mq.edu.au"
+        },
+        {
+          "start": "20:32",
+          "end": "20:34",
           "cat": "coding",
-          "src": "local",
-          "title": "domain_cats.json",
-          "note": "2 hits"
+          "src": "macos",
+          "title": "codex",
+          "note": "com.openai.codex"
+        },
+        {
+          "start": "20:37",
+          "end": "20:55",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+          "note": "sport.mq.edu.au"
+        },
+        {
+          "start": "21:01",
+          "end": "21:18",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Group fitness | Sport and Aquatic Centre | Macquarie Uni",
+          "note": "sport.mq.edu.au"
+        },
+        {
+          "start": "21:20",
+          "end": "21:22",
+          "cat": "writing",
+          "src": "macos",
+          "title": "[Arr Jan; Ada] Monitorability - Online LaTeX Editor Overleaf",
+          "note": "overleaf.com"
+        },
+        {
+          "start": "21:23",
+          "end": "21:28",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Temporal Platform Documentation",
+          "note": "docs.temporal.io"
+        },
+        {
+          "start": "21:31",
+          "end": "21:46",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Temporal Platform Documentation",
+          "note": "docs.temporal.io"
+        },
+        {
+          "start": "21:46",
+          "end": "21:52",
+          "cat": "research",
+          "src": "macos",
+          "title": "Shepherd: Enabling Programmable Meta-Agents via Reversible A",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "21:54",
+          "end": "21:56",
+          "cat": "research",
+          "src": "macos",
+          "title": "Shepherd: Enabling Programmable Meta-Agents via Reversible A",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "21:59",
+          "end": "22:06",
+          "cat": "research",
+          "src": "macos",
+          "title": "Shepherd: Enabling Programmable Meta-Agents via Reversible A",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "22:13",
+          "end": "22:17",
+          "cat": "research",
+          "src": "macos",
+          "title": "Shepherd: Enabling Programmable Meta-Agents via Reversible A",
+          "note": "arxiv.org"
+        },
+        {
+          "start": "22:30",
+          "end": "22:34",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "22:34",
+          "end": "22:34",
+          "cat": "personal",
+          "src": "macos",
+          "title": "(5) 主页 / X",
+          "note": "x.com"
+        },
+        {
+          "start": "22:34",
+          "end": "22:40",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Report Blocker 快速盲评工具（80 题）",
+          "note": "file:///Users/ada/Documents/MQ/repo/agen"
+        },
+        {
+          "start": "22:40",
+          "end": "22:47",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "22:53",
+          "end": "22:59",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "23:09",
+          "end": "23:13",
+          "cat": "coding",
+          "src": "macos",
+          "title": "Credits | OpenRouter",
+          "note": "openrouter.ai"
+        },
+        {
+          "start": "23:13",
+          "end": "23:14",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
+        },
+        {
+          "start": "23:15",
+          "end": "23:23",
+          "cat": "coding",
+          "src": "macos",
+          "title": "VSCode",
+          "note": "com.microsoft.VSCode"
         }
       ],
-      "logged": 5,
-      "real": 5,
-      "deep": 5,
-      "ratio": 1.0,
+      "logged": 141,
+      "real": 85,
+      "deep": 85,
+      "ratio": 0.6016540338198165,
       "stats": {
-        "contextSwitches": 0,
+        "contextSwitches": 9,
         "tabsOpened": 0,
-        "longestFocus": "5m",
-        "justOneMoreThing": 0
+        "longestFocus": "45m",
+        "justOneMoreThing": 1
       }
     },
     {
@@ -119977,13 +120338,22 @@
       "weekend": true,
       "dateShort": "Sat, Jan 2",
       "dateLong": "Saturday, January 2",
-      "dayStart": "09:00",
-      "dayEnd": "17:00",
-      "events": [],
-      "logged": 0,
+      "dayStart": "09:44",
+      "dayEnd": "09:49",
+      "events": [
+        {
+          "start": "09:44",
+          "end": "09:49",
+          "cat": "admin",
+          "src": "macos",
+          "title": "Inbox (3,880) - ada.ren.cn@gmail.com - Gmail",
+          "note": "mail.google.com"
+        }
+      ],
+      "logged": 5,
       "real": 0,
       "deep": 0,
-      "ratio": 0,
+      "ratio": 0.0,
       "stats": {
         "contextSwitches": 0,
         "tabsOpened": 0,
